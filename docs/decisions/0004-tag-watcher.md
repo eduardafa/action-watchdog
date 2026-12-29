@@ -16,6 +16,7 @@
 | Unreachable means "no news" | treat as deleted | an outage would raise thousands of false alerts |
 | Save hourly only if something changed, else daily | commit every run | readable history that still keeps the schedule alive |
 | Test before every run | only when code changes | takes two seconds, and a broken watcher looks like a quiet one |
+| Publish without raw build logs and diffs | publish everything | large, unreviewed, and contained local paths |
 
 **Known gaps:** tags moved before the first look; a tag moved and moved back between two checks; attackers who
 publish a *new* version instead (that is what rebuilding is for); named tags like `latest`; branches used as versions.

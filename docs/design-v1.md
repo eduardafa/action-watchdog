@@ -1,6 +1,6 @@
 # Version 1 design
 
-Status: approved on 2026-12-29. The tag watcher (milestone 1) is built and tested locally; its two-week run has not started. "action-watchdog" is a placeholder name.
+Status: approved on 2026-12-29. The tag watcher (milestone 1) is built and tested locally; its two-week run started the same day and ends on 2027-01-12.
 
 ## What it does
 A public page that answers two questions about popular GitHub Actions:
