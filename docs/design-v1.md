@@ -1,6 +1,6 @@
 # Version 1 design
 
-Status: approved on 2026-12-29. The tag watcher (milestone 1) is built and tested locally; its two-week run started the same day and ends on 2027-01-12.
+Status: approved on 2026-12-29. The tag watcher (milestone 1) is built and tested locally; its two-week run started the same day and ends on 2027-01-12. Milestone 2 passed its test on 2026-12-29: 44 of 50 match on GitHub, and no planted change does.
 
 ## What it does
 A public page that answers two questions about popular GitHub Actions:
@@ -54,10 +54,10 @@ versions move for innocent reasons is **unknown**. Milestone 1 measures it befor
 The first list is trusted as it stands: a tag moved before we started watching won't be noticed.
 
 ### Build and compare
-Reuses `lib.ts`, with these changes:
+Uses `lib.ts`, with these changes from the experiments:
 - **Build and compare on separate machines.** The build hands over only the files it made. A clean machine
   downloads the release again and compares, so a hostile build can't edit its own verdict.
-- **Remove `.git` before building.** Today a build could copy the released file out of git history and fake a match.
+- **Remove `.git` before building.** Otherwise a build could copy the released file out of git history and fake a match.
 - **Pick lock files by how the project builds.** This is what went wrong with `setup-bun`.
 
 Rebuilds took 26 seconds at the median and 165 at most.
