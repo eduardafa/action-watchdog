@@ -1,14 +1,14 @@
 // Shared parts: Node versions, the sandbox, and comparing a rebuild with a release.
 import { execFile, spawn } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { closeSync, existsSync, mkdirSync, openSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs'
+import { closeSync, existsSync, lstatSync, mkdirSync, openSync, readFileSync, readdirSync, realpathSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs'
 import { homedir } from 'node:os'
-import { join, posix } from 'node:path'
+import { join, posix, sep } from 'node:path'
 import { promisify } from 'node:util'
 
 export const run = promisify(execFile)
 export const sha256 = (b: Buffer) => createHash('sha256').update(b).digest('hex')
-export const recipes = JSON.parse(readFileSync('recipes.json', 'utf8'))
+export const recipes = JSON.parse(readFileSync(join(import.meta.dirname, 'recipes.json'), 'utf8'))
 
 export type Action = {
   name: string; repo: string; dir: string; tag: string; sha: string; using: string; entries: string[]; root: string
@@ -17,8 +17,21 @@ export type Action = {
 export type Verdict = 'exact match' | 'whitespace only' | 'order only' | 'folder path' | 'different' | 'not rebuilt' | 'build failed' | 'install failed' | 'error'
 export const BEST_FIRST: Verdict[] = ['exact match', 'whitespace only', 'order only', 'folder path', 'different', 'not rebuilt', 'build failed', 'install failed', 'error']
 
+const LOCKS: Record<string, string> = {
+  'package-lock.json': 'npm', 'npm-shrinkwrap.json': 'npm', 'pnpm-lock.yaml': 'pnpm', 'yarn.lock': 'yarn', 'bun.lock': 'bun', 'bun.lockb': 'bun',
+}
+/** Some projects keep an outdated second lock file, so go by the tool their package.json and workflows use. */
+function pickLock(repo: string, root: string, pkg: any): string | null {
+  const found = Object.keys(LOCKS).filter((l) => existsSync(join(repo, root, l)))
+  if (new Set(found.map((l) => LOCKS[l])).size < 2) return found[0] ?? null
+  const dir = join(repo, '.github/workflows')
+  const workflows = existsSync(dir) ? readdirSync(dir).filter((f) => /\.ya?ml$/.test(f)).map((f) => readFileSync(join(dir, f), 'utf8')).join('\n') : ''
+  const uses = (l: string) => (workflows.match(new RegExp(`\\b${LOCKS[l]} (install|ci|i)\\b`, 'g')) ?? []).length
+  return found.find((l) => pkg?.packageManager?.startsWith(`${LOCKS[l]}@`)) ?? found.sort((a, b) => uses(b) - uses(a))[0]
+}
+
 /** Reads how to rebuild an action from a checked-out release. Returns a reason if it can't be tested. */
-export function inspect(repo: string, dir: string): Omit<Action, 'name' | 'repo' | 'dir' | 'tag' | 'sha'> | string {
+export function inspect(repo: string, dir: string, recipe: any = {}): Omit<Action, 'name' | 'repo' | 'dir' | 'tag' | 'sha'> | string {
   const read = (f: string) => (existsSync(join(repo, f)) ? readFileSync(join(repo, f), 'utf8') : null)
   const at = (f: string) => posix.normalize(posix.join(dir, f))
   const yml = read(at('action.yml')) ?? read(at('action.yaml'))
@@ -31,13 +44,12 @@ export function inspect(repo: string, dir: string): Omit<Action, 'name' | 'repo'
     .filter((f) => f !== undefined)
     .map((f) => [at(f), at(f) + '.js', posix.join(at(f), 'index.js')].find(isFile) ?? null)
   if (!entries.length || entries.includes(null)) return 'the compiled file is not in the release'
-  const root = existsSync(join(repo, at('package.json'))) ? dir : ''
+  const root = recipe.root ?? (existsSync(join(repo, at('package.json'))) ? dir : '')
   const pkg = JSON.parse(read(posix.join(root, 'package.json')) ?? 'null')
-  const locks = ['package-lock.json', 'npm-shrinkwrap.json', 'pnpm-lock.yaml', 'yarn.lock', 'bun.lock', 'bun.lockb']
   const versionFile = ['.nvmrc', '.node-version', '.tool-versions'].find((f) => existsSync(join(repo, f)))
   return {
     using, entries: [...new Set(entries as string[])], root,
-    lock: locks.find((l) => existsSync(join(repo, root, l))) ?? null,
+    lock: recipe.lock ?? pickLock(repo, root, pkg),
     packageManager: pkg?.packageManager, engines: pkg?.engines?.node,
     nodeFile: versionFile && `${versionFile}: ${read(versionFile)?.trim()}`, scripts: pkg?.scripts ?? null,
   }
@@ -118,11 +130,38 @@ export function compare(old: Buffer, now: Buffer): Verdict {
 }
 
 export type Attempt = { scripts: string[]; node: number }
+const BUNDLER = /\b(ncc|esbuild|rollup|webpack|tsup|vite|rolldown|parcel|microbundle)\b|build[\w-]*\.m?js/
+/** Script combinations worth trying, best guess first. */
+export function guesses(a: Action): string[][] {
+  const scripts = a.scripts ?? {}
+  const has = (list: string[]) => list.every((s) => scripts[s])
+  const bundles = Object.keys(scripts).filter((s) => BUNDLER.test(scripts[s]) && !/watch|debug|test|start|dev/.test(s))
+  const tsc = scripts.build && !BUNDLER.test(scripts.build)
+  const all = [
+    recipes[a.name]?.build ?? ['build'],
+    ...['build', 'package', 'release', 'prepare', 'bundle', 'dist'].filter((s) => bundles.includes(s)).flatMap((s) => (tsc && s !== 'build' ? [['build', s], [s]] : [[s]])),
+    ...bundles.map((s) => [s]),
+    ['build'],
+  ].filter(has)
+  return [...new Map(all.map((s) => [s.join(' '), s])).values()]
+}
+
+const MAX_FILE = 50 * 1024 * 1024
+/** Reads a file that untrusted code may have made. Refuses links that lead out of `root`, and huge files. */
+export function readInside(root: string, file: string): Buffer {
+  const path = realpathSync(join(root, file))
+  if (!path.startsWith(realpathSync(root) + sep)) throw new Error(`${file} leads outside the folder`)
+  const s = lstatSync(path)
+  if (!s.isFile() || s.size > MAX_FILE) throw new Error(`${file} is not a normal file`)
+  return readFileSync(path)
+}
+
+export type Built = { failed?: Verdict; buildExit?: number; released: Map<string, Buffer>; files: Map<string, Buffer>; notWritten: string[] }
 /**
- * One attempt in a fresh checkout. `lane` keeps downloads between releases of the same repo. Only the
- * install step can write to it; the untrusted build sees it read-only.
+ * Builds a release once, in a fresh checkout. `lane` keeps downloads between releases of the same repo. Only
+ * the install step can write to it; the untrusted build sees it read-only.
  */
-export async function attempt(work: string, lane: string, a: Action, t: Attempt, log: string, diffPrefix: string) {
+export async function build(work: string, lane: string, a: Action, t: Attempt, log: string): Promise<Built> {
   const r = recipes[a.name] ?? {}
   const job = join(lane, 'job')
   const repo = join(job, 'repo')
@@ -132,46 +171,56 @@ export async function attempt(work: string, lane: string, a: Action, t: Attempt,
   await checkout(repo, a.repo, a.sha)
   const nodeDir = await node(work, t.node)
 
-  // Remember the released files, then delete the main ones: a build that does nothing must not look like
-  // a match. Git isn't used here again, because the build could have tampered with its settings.
   const top = (e: string) => {
     const parts = e.split('/')
     return parts.slice(0, parts.findIndex((p) => /^(dist|lib|bin)$/.test(p)) + 1).join('/') || posix.dirname(e)
   }
   const { stdout } = await run('git', ['-C', repo, 'ls-files', '--', ...new Set(a.entries.map(top))], { maxBuffer: 1 << 26 })
   const listed = stdout.split('\n').filter((f) => /\.[cm]?js$/.test(f))
-  const before = new Map(listed.map((f) => [f, readFileSync(join(repo, f))]))
+  const released = new Map(a.entries.map((e) => [e, readInside(repo, e)]))
+  // Take away the released files and the git history they could be copied from. A build that does nothing,
+  // or that cheats, must not look like a match.
   for (const e of a.entries) rmSync(join(repo, e))
+  rmSync(join(repo, '.git'), { recursive: true, force: true })
   for (const f of listed) if (existsSync(join(repo, f))) utimesSync(join(repo, f), 1, 1)
 
-  const base = { cwd: join(repo, r.root ?? a.root), nodeDir, tools, corepack: join(home, 'corepack') }
-  const [install, build] = commands(a, r.lock, t.scripts)
-  if (await sandbox({ ...base, home, write: [home, tools, job], readOnly: [], network: true }, install, log)) return { verdict: 'install failed' as Verdict }
+  const base = { cwd: join(repo, a.root), nodeDir, tools, corepack: join(home, 'corepack') }
+  const [install, steps] = commands(a, undefined, t.scripts)
+  const none = { released, files: new Map(), notWritten: [] }
+  if (await sandbox({ ...base, home, write: [home, tools, job], readOnly: [], network: true }, install, log)) return { ...none, failed: 'install failed' }
   const after = r.after ? [r.after] : []
-  const buildExit = await sandbox({ ...base, home: buildHome, write: [job], readOnly: [home, tools], network: false }, [...build, ...after].join('\n'), log)
-  if (a.entries.some((e) => !existsSync(join(repo, e)))) return { verdict: (buildExit ? 'build failed' : 'not rebuilt') as Verdict, buildExit }
-
-  let verdict: Verdict = 'exact match'
-  const differing: any[] = []
-  for (const e of a.entries) {
-    const [old, now] = [before.get(e)!, readFileSync(join(repo, e))]
-    const v = compare(old, now)
-    if (BEST_FIRST.indexOf(v) > BEST_FIRST.indexOf(verdict)) verdict = v
-    if (v === 'exact match') continue
-    writeFileSync(join(job, 'a'), old)
-    writeFileSync(join(job, 'b'), now)
-    const patch = await run('diff', ['-u', '--label', `released/${e}`, '--label', `rebuilt/${e}`, join(job, 'a'), join(job, 'b')], { maxBuffer: 1 << 29 }).catch((x) => x)
-    if (v === 'different') writeFileSync(`${diffPrefix}__${e.replaceAll('/', '_')}.diff`, patch.stdout)
-    differing.push({ file: e, kind: v, released: old.length, rebuilt: now.length, changedLines: patch.stdout.split('\n').filter((l: string) => /^[+-](?![+-]{2} )/.test(l)).length })
-  }
+  const buildExit = await sandbox({ ...base, home: buildHome, write: [job], readOnly: [home, tools], network: false }, [...steps, ...after].join('\n'), log)
+  if (a.entries.some((e) => !existsSync(join(repo, e)))) return { ...none, failed: buildExit ? 'build failed' : 'not rebuilt', buildExit }
+  const files = new Map(a.entries.map((e) => [e, readInside(repo, e)]))
   const notWritten = listed.filter((f) => existsSync(join(repo, f)) && statSync(join(repo, f)).mtimeMs === 1000)
-  return { verdict, buildExit, differing, notWritten }
+  return { buildExit, released, files, notWritten }
+}
+
+export const worst = (list: Verdict[]) => list.reduce((a, b) => (BEST_FIRST.indexOf(b) > BEST_FIRST.indexOf(a) ? b : a), 'exact match')
+
+/** Builds and compares on one machine, saving diffs. For experiments; the service compares elsewhere. */
+export async function attempt(work: string, lane: string, a: Action, t: Attempt, log: string, diffPrefix: string) {
+  const b = await build(work, lane, a, t, log)
+  if (b.failed) return { verdict: b.failed, buildExit: b.buildExit }
+  const differing: any[] = []
+  for (const [e, now] of b.files) {
+    const old = b.released.get(e)!
+    const kind = compare(old, now)
+    if (kind === 'exact match') continue
+    const [x, y] = [join(lane, 'a'), join(lane, 'b')]
+    writeFileSync(x, old)
+    writeFileSync(y, now)
+    const patch = await run('diff', ['-u', '--label', `released/${e}`, '--label', `rebuilt/${e}`, x, y], { maxBuffer: 1 << 29 }).catch((err) => err)
+    if (kind === 'different') writeFileSync(`${diffPrefix}__${e.replaceAll('/', '_')}.diff`, patch.stdout)
+    differing.push({ file: e, kind, released: old.length, rebuilt: now.length, changedLines: patch.stdout.split('\n').filter((l: string) => /^[+-](?![+-]{2} )/.test(l)).length })
+  }
+  return { verdict: worst(differing.map((d) => d.kind)), buildExit: b.buildExit, differing, notWritten: b.notWritten }
 }
 
 export async function checkout(repo: string, name: string, sha: string) {
   const git = (...args: string[]) => run('git', ['-C', repo, '-c', 'core.hooksPath=/dev/null', ...args])
   await git('init', '-q')
-  await git('fetch', '-q', '--depth=1', `https://github.com/${name}`, sha)
+  await git('fetch', '-q', '--depth=1', `${process.env.GIT_BASE ?? 'https://github.com'}/${name}`, sha)
   await git('checkout', '-q', 'FETCH_HEAD')
   return (await git('log', '-1', '--format=%cI')).stdout.trim()
 }

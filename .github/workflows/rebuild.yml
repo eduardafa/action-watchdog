@@ -1,0 +1,131 @@
+name: Rebuild releases
+on:
+  schedule:
+    - cron: '37 * * * *' # after the hourly tag check
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "new, baseline, or action names separated by commas"
+        default: new
+      plant:
+        description: "Self-test: change every release first, so all must come out different. Saves nothing."
+        type: boolean
+        default: false
+permissions: {}
+concurrency:
+  group: rebuild${{ inputs.plant && '-self-test' || '' }}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    outputs:
+      releases: ${{ steps.plan.outputs.releases }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: plan
+        env:
+          WHAT: ${{ inputs.what || 'new' }}
+        run: |
+          releases=$(node rebuild/plan.ts "$WHAT")
+          echo "$releases"
+          echo "releases=$releases" >> "$GITHUB_OUTPUT"
+
+  # Runs strangers' code: no permissions, no secrets, no shared cache, and a machine of its own.
+  build:
+    needs: plan
+    if: needs.plan.outputs.releases != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions: {}
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        release: ${{ fromJSON(needs.plan.outputs.releases) }}
+    name: build ${{ matrix.release.id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Allow the sandbox
+        run: |
+          command -v bwrap || { sudo apt-get update -q && sudo apt-get install -yq bubblewrap; }
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Build
+        env:
+          RELEASE: ${{ toJSON(matrix.release) }}
+        run: node rebuild/build.ts "$RUNNER_TEMP/work" "$RUNNER_TEMP/out" "$RELEASE"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: built-${{ matrix.release.id }}
+          path: |
+            ${{ runner.temp }}/out/build.json
+            ${{ runner.temp }}/out/files
+          retention-days: 3
+
+  # A clean machine downloads each release again and gives the verdict.
+  compare:
+    needs: [plan, build]
+    if: ${{ !cancelled() && needs.build.result != 'skipped' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: built-*
+          path: ${{ runner.temp }}/built
+      - env:
+          RELEASES: ${{ needs.plan.outputs.releases }}
+          PLANT: ${{ inputs.plant && '1' || '' }}
+        run: |
+          # A single artifact is unpacked without its own folder.
+          cd "$RUNNER_TEMP/built"
+          if [ -e build.json ]; then
+            id=$(node -p 'JSON.parse(process.env.RELEASES)[0].id')
+            mkdir "../one" && mv ./* ../one/ && mv ../one "built-$id"
+          fi
+          cd "$GITHUB_WORKSPACE"
+          node rebuild/compare.ts "$RUNNER_TEMP/built" "$RUNNER_TEMP/results" "$RELEASES"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results
+          path: ${{ runner.temp }}/results
+          retention-days: 3
+
+  # The only job that can write, and it reads nothing but our own verdicts.
+  save:
+    needs: compare
+    if: ${{ !cancelled() && needs.compare.result == 'success' && !inputs.plant }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: results
+          path: rebuild/data
+      - run: sh save.sh "Rebuild results" rebuild/data

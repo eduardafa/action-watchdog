@@ -10,6 +10,4 @@ if git diff --cached --quiet -I '^ "checked":' && [ "$last" = "$(day < "$state")
   echo 'nothing new to save'
   exit 0
 fi
-git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Tags as of $(date -u '+%Y-%m-%d %H:%M') UTC"
-git push -q
-echo saved
+exec sh "$(dirname "$0")/../save.sh" "Tags as of" watch/data

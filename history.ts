@@ -2,7 +2,7 @@
 // Usage: node history.ts WORKDIR [ACTION...]     One JSON file per release goes to data/history/.
 import { existsSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { type Action, type Attempt, BEST_FIRST, attempt, checkout, inspect, nodeMajor, recipes, run } from './lib.ts'
+import { type Action, type Attempt, BEST_FIRST, attempt, checkout, guesses, inspect, nodeMajor, recipes, run } from './lib.ts'
 
 const HOW_MANY = 10
 const AT_ONCE = 4
@@ -27,22 +27,6 @@ async function past(a: any): Promise<{ tag: string; sha: string }[]> {
     .map(([tag, sha]) => ({ tag, sha })).filter(({ sha }) => !seen.has(sha) && seen.add(sha)).slice(0, HOW_MANY)
 }
 
-const BUNDLER = /\b(ncc|esbuild|rollup|webpack|tsup|vite|rolldown|parcel|microbundle)\b|build[\w-]*\.m?js/
-/** Script combinations worth trying, best guess first. */
-function guesses(a: Action): string[][] {
-  const scripts = a.scripts ?? {}
-  const has = (list: string[]) => list.every((s) => scripts[s])
-  const bundles = Object.keys(scripts).filter((s) => BUNDLER.test(scripts[s]) && !/watch|debug|test|start|dev/.test(s))
-  const tsc = scripts.build && !BUNDLER.test(scripts.build)
-  const all = [
-    recipes[a.name]?.build ?? ['build'],
-    ...['build', 'package', 'release', 'prepare', 'bundle', 'dist'].filter((s) => bundles.includes(s)).flatMap((s) => (tsc && s !== 'build' ? [['build', s], [s]] : [[s]])),
-    ...bundles.map((s) => [s]),
-    ['build'],
-  ].filter(has)
-  return [...new Map(all.map((s) => [s.join(' '), s])).values()]
-}
-
 async function release(a: any, { tag, sha }: { tag: string; sha: string }) {
   const id = `${a.name.replaceAll('/', '__')}@${tag}`
   const file = `data/history/${id}.json`
@@ -61,7 +45,7 @@ async function release(a: any, { tag, sha }: { tag: string; sha: string }) {
     rmSync(peek, { recursive: true, force: true })
     mkdirSync(peek, { recursive: true })
     date = await checkout(peek, a.repo, sha)
-    const found = inspect(peek, a.dir)
+    const found = inspect(peek, a.dir, recipes[a.name])
     rmSync(peek, { recursive: true, force: true })
     if (typeof found === 'string') return save({ date, skip: found })
     const info: Action = { name: a.name, repo: a.repo, dir: a.dir, tag, sha, ...found }
