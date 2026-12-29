@@ -1,0 +1,18 @@
+{
+  "name": "actions/checkout",
+  "tag": "v7.0.1",
+  "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+  "usedBy": 7938484,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 48,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "b604bf1c08a471aedf51ddddbd3e8d03041683db270692d66cd1b4b097457818"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "docker/metadata-action",
+  "tag": "v6.2.0",
+  "sha": "dc802804100637a589fabce1cb79ff13a1411302",
+  "usedBy": 217841,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 54,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.cjs"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.cjs": "91b260f14a7be217e6b9145845f957ba35278448b8333bb6c82348dfe0e35694"
+  }
+}

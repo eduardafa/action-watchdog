@@ -1,0 +1,20 @@
+{
+  "name": "oven-sh/setup-bun",
+  "tag": "v2.2.0",
+  "sha": "0c5077e51419868618aeaa5fe8019c62421857d6",
+  "usedBy": 61723,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 24,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup/index.js",
+    "dist/cache-save/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/setup/index.js": "d73f090f8a0ae3e2d4e874ccc1986a87530ef7861e2cb5fccd6f9d764b3a8133",
+    "dist/cache-save/index.js": "4416c9a93a3cce86b8820433e7958f832f9f61d2b3a23e7e60c1c5742727a758"
+  }
+}

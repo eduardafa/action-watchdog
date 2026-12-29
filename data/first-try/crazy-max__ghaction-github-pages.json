@@ -1,0 +1,18 @@
+{
+  "name": "crazy-max/ghaction-github-pages",
+  "tag": "v5.1.0",
+  "sha": "80cf0dddcbee30a0e5f9da6af0402c3aef8d1856",
+  "usedBy": 155083,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 23,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.cjs"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.cjs": "d4758d2f62da1e5793bafa1a8268a23c76936aa6b0c0f42523988425d3e6dc1a"
+  }
+}

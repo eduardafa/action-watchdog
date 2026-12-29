@@ -1,0 +1,20 @@
+{
+  "name": "gradle/actions/setup-gradle",
+  "tag": "v6.5.0",
+  "sha": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+  "usedBy": 110400,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 30,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup-gradle/main/index.js",
+    "dist/setup-gradle/post/index.js"
+  ],
+  "files": 5,
+  "changed": [],
+  "hash": {
+    "dist/setup-gradle/main/index.js": "7ceb9bb6e40f18768845f3fba8a64aa6e6388dd4263f3e42803c5613a6267b4a",
+    "dist/setup-gradle/post/index.js": "53c626df329f2acd60e18cb7c576443a01045906f289f63d64b571eeb5199754"
+  }
+}

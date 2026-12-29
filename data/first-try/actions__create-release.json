@@ -1,0 +1,27 @@
+{
+  "name": "actions/create-release",
+  "tag": "v1.1.4",
+  "sha": "0cb9c9b65d5d1901c1f53e5e66eaf4afd303e70e",
+  "usedBy": 82423,
+  "node": 12,
+  "verdict": "different",
+  "seconds": 14,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [
+    {
+      "file": "dist/index.js",
+      "runs": true,
+      "released": 614570,
+      "rebuilt": 614017,
+      "changedLines": 362,
+      "onlyLineEndings": false
+    }
+  ],
+  "hash": {
+    "dist/index.js": "d3f43ecc8fdad54834cadc46b2467a49cf9b30ebeb7b6e737007d44032f93036"
+  }
+}

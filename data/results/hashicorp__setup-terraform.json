@@ -1,0 +1,19 @@
+{
+  "name": "hashicorp/setup-terraform",
+  "tag": "v4.0.1",
+  "sha": "dfe3c3f87815947d99a8997f908cb6525fc44e9e",
+  "usedBy": 56692,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 20,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 2,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/index.js": "52c9c8e12291795eebab7b0b59976eb5bce06adffe7bcd9d6177d06b6480be00"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "actions/setup-java",
+  "tag": "v6.3.0",
+  "sha": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+  "usedBy": 636176,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 34,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup/index.js",
+    "dist/cleanup/index.js"
+  ],
+  "files": 40,
+  "notWritten": [
+    "dist/cleanup/612.index.js",
+    "dist/cleanup/758.index.js",
+    "dist/cleanup/767.index.js",
+    "dist/cleanup/80.index.js",
+    "dist/setup/295.index.js",
+    "dist/setup/758.index.js",
+    "dist/setup/767.index.js",
+    "dist/setup/971.index.js"
+  ],
+  "changed": [],
+  "hash": {
+    "dist/setup/index.js": "83cc7f31a2d5ebdb3256c61eb551080320c8c13573c99406dea04ef26fe3321e",
+    "dist/cleanup/index.js": "b4f56227c71eaa07445f1c70e39090d71d51fd95d8f2e212235515d44098aaa8"
+  }
+}

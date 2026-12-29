@@ -1,0 +1,19 @@
+{
+  "name": "android-actions/setup-android",
+  "tag": "v4.0.4",
+  "sha": "be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd",
+  "usedBy": 44725,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 11,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/index.js": "055d9e00e85fcce754564698758c9c18f9d292457448e139743729c4330b6541"
+  }
+}

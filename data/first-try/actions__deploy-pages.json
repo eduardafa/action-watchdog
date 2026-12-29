@@ -1,0 +1,18 @@
+{
+  "name": "actions/deploy-pages",
+  "tag": "v5.0.1",
+  "sha": "368f82528645a54fb793d4d04e342629a3f51346",
+  "usedBy": 967721,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 32,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "63fd34d89cd23d8848618a019f978f2225880a38afe2328e6e7d72f20fc44e89"
+  }
+}

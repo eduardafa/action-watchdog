@@ -1,0 +1,1474 @@
+[
+  {
+    "rank": 1,
+    "name": "actions/checkout",
+    "repo": "actions/checkout",
+    "dir": "",
+    "usedBy": 7938484,
+    "tag": "v7.0.1",
+    "sha": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc && ncc build src/main.ts -o dist && node lib/misc/generate-docs.js",
+      "format": "prettier --write '**/*.ts'",
+      "format-check": "prettier --check '**/*.ts'",
+      "lint": "eslint src/**/*.ts",
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+      "licensed-check": "src/misc/licensed-check.sh",
+      "licensed-generate": "src/misc/licensed-generate.sh"
+    }
+  },
+  {
+    "rank": 2,
+    "name": "actions/setup-node",
+    "repo": "actions/setup-node",
+    "dir": "",
+    "usedBy": 2324186,
+    "tag": "v7.2.0",
+    "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cache-save/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "'24.x'",
+      "[22, 24, 26]",
+      "${{ matrix.node-version }}",
+      "24.x",
+      "24",
+      "[lts/*, lts/-1]",
+      "[",
+      "[26-nightly, 25-nightly, 24.0.0-nightly]",
+      "[26.0.0-rc.1, 22.14.0-rc.1, 24.0.0-rc.4]",
+      "[26.5.0, 22.0.0, 24.9.0]",
+      "[27, 27.0.0]",
+      "[21, 23]",
+      "0.12.18",
+      "'22'",
+      "[current, latest, node]"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "ncc build -o dist/setup src/setup-node.ts && ncc build -o dist/cache-save src/cache-save.ts",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --coverage",
+      "pre-checkin": "npm run format && npm run lint:fix && npm run build && npm test"
+    }
+  },
+  {
+    "rank": 3,
+    "name": "actions/upload-artifact",
+    "repo": "actions/upload-artifact",
+    "dir": "",
+    "usedBy": 1533493,
+    "tag": "v7.0.2",
+    "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "using": "node24",
+    "entries": [
+      "dist/upload/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc",
+      "release": "ncc build src/upload/index.ts -o dist/upload && ncc build src/merge/index.ts -o dist/merge",
+      "check-all": "concurrently \"npm:format-check\" \"npm:lint\" \"npm:test\" \"npm:build\"",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts",
+      "lint": "eslint **/*.ts",
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --testTimeout 10000"
+    }
+  },
+  {
+    "rank": 4,
+    "name": "actions/setup-python",
+    "repo": "actions/setup-python",
+    "dir": "",
+    "usedBy": 1351430,
+    "tag": "v7.1.0",
+    "sha": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cache-save/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "'24.x'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "ncc build -o dist/setup src/setup-python.ts && ncc build -o dist/cache-save src/cache-save.ts",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "release": "ncc build -o dist/setup src/setup-python.ts && ncc build -o dist/cache-save src/cache-save.ts && git add -f dist/",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --coverage"
+    }
+  },
+  {
+    "rank": 5,
+    "name": "actions/deploy-pages",
+    "repo": "actions/deploy-pages",
+    "dir": "",
+    "usedBy": 967721,
+    "tag": "v5.0.1",
+    "sha": "368f82528645a54fb793d4d04e342629a3f51346",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".node-version: 24.4.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml",
+      ".github/workflows/rebuild-dependabot-prs.yml"
+    ],
+    "scripts": {
+      "all": "npm run format && npm run lint && npm run prepare && npm run test && npm run coverage-badge",
+      "coverage-badge": "make-coverage-badge --output-path ./coverage_badge.svg",
+      "format": "prettier --write .",
+      "format:check": "prettier --check .",
+      "lint": "DEBUG=eslint:cli-engine eslint --fix .",
+      "lint:check": "DEBUG=eslint:cli-engine eslint .",
+      "prepare": "ncc build src/index.js -o dist --source-map --license licenses.txt",
+      "test": "jest"
+    }
+  },
+  {
+    "rank": 7,
+    "name": "actions/configure-pages",
+    "repo": "actions/configure-pages",
+    "dir": "",
+    "usedBy": 780423,
+    "tag": "v6.0.0",
+    "sha": "45bfe0192ca1faeb007ade9deae92b16b8254a0d",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".node-version: 24.4.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml",
+      ".github/workflows/rebuild-dependabot-prs.yml"
+    ],
+    "scripts": {
+      "all": "npm run format && npm run lint && npm run prepare && npm run test",
+      "format": "prettier --write .",
+      "format:check": "prettier --check .",
+      "lint": "DEBUG=eslint:cli-engine eslint --fix .",
+      "lint:check": "DEBUG=eslint:cli-engine eslint .",
+      "prepare": "ncc build src/index.js -o dist --source-map --license licenses.txt",
+      "test": "jest"
+    }
+  },
+  {
+    "rank": 8,
+    "name": "actions/cache",
+    "repo": "actions/cache",
+    "dir": "",
+    "usedBy": 762017,
+    "tag": "v6.1.0",
+    "sha": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+    "using": "node24",
+    "entries": [
+      "dist/restore/index.js",
+      "dist/save/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [
+      "\"24.x\"",
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc && ncc build -o dist/restore src/restore.ts && ncc build -o dist/save src/save.ts && ncc build -o dist/restore-only src/restoreOnly.ts && ncc build -o dist/save-only src/saveOnly.ts",
+      "test": "tsc --noEmit && node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
+      "lint": "eslint **/*.ts --cache",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts"
+    }
+  },
+  {
+    "rank": 9,
+    "name": "actions/setup-java",
+    "repo": "actions/setup-java",
+    "dir": "",
+    "usedBy": 636176,
+    "tag": "v6.3.0",
+    "sha": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cleanup/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "'24.x'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "node scripts/patch-is-unsafe.mjs && ncc build -o dist/setup src/setup-java.ts && ncc build -o dist/cleanup src/cleanup-java.ts",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "check": "npm run format-check && npm run lint && npm run build && npm test",
+      "fix": "npm run format && npm run lint:fix && npm run build",
+      "prepare": "husky install",
+      "prerelease": "npm run-script build",
+      "release": "git add -f dist/setup/*.js dist/setup/package.json dist/cleanup/*.js",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --coverage"
+    }
+  },
+  {
+    "rank": 10,
+    "name": "actions/download-artifact",
+    "repo": "actions/download-artifact",
+    "dir": "",
+    "usedBy": 576351,
+    "tag": "v8.0.2",
+    "sha": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc",
+      "release": "ncc build src/download-artifact.ts && git add -f dist/",
+      "check-all": "concurrently \"npm:format-check\" \"npm:lint\" \"npm:build\"",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts",
+      "lint": "eslint **/*.ts",
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+    }
+  },
+  {
+    "rank": 11,
+    "name": "docker/login-action",
+    "repo": "docker/login-action",
+    "dir": "",
+    "usedBy": 541225,
+    "tag": "v4.8.0",
+    "sha": "8aa5831fb8d48d8f76594c7ddde61ae58019f550",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.15.0",
+    "ciNode": [
+      "${{ env.NODE_VERSION }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify --keep-names && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "test": "vitest run",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf"
+    }
+  },
+  {
+    "rank": 12,
+    "name": "docker/build-push-action",
+    "repo": "docker/build-push-action",
+    "dir": "",
+    "usedBy": 478258,
+    "tag": "v7.4.0",
+    "sha": "c3c9e263c25d99ce0380d002d59b67737d91b0dc",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.15.0",
+    "ciNode": [
+      "${{ env.NODE_VERSION }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify --keep-names && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "test": "vitest run",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf"
+    }
+  },
+  {
+    "rank": 13,
+    "name": "docker/setup-buildx-action",
+    "repo": "docker/setup-buildx-action",
+    "dir": "",
+    "usedBy": 438413,
+    "tag": "v4.4.1",
+    "sha": "f87e5991a6d7451dcb8d9637bfbc97413f497069",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.15.0",
+    "ciNode": [
+      "${{ env.NODE_VERSION }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify --keep-names && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "test": "vitest run",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf"
+    }
+  },
+  {
+    "rank": 15,
+    "name": "actions/setup-go",
+    "repo": "actions/setup-go",
+    "dir": "",
+    "usedBy": 310866,
+    "tag": "v7.1.0",
+    "sha": "d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cache-save/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "'24.x'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc && ncc build -o dist/setup src/setup-go.ts && ncc build -o dist/cache-save src/cache-save.ts",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --coverage",
+      "pre-checkin": "npm run format && npm run lint:fix && npm run build && npm test"
+    }
+  },
+  {
+    "rank": 16,
+    "name": "softprops/action-gh-release",
+    "repo": "softprops/action-gh-release",
+    "dir": "",
+    "usedBy": 309858,
+    "tag": "v3.1.1",
+    "sha": "4b16ca36ffa01f3b44351ceb81325d21f48602d5",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "nodeFile": ".tool-versions: nodejs 24.18.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/main.yml"
+    ],
+    "scripts": {
+      "build": "node scripts/build.mjs",
+      "build-debug": "node scripts/build.mjs --debug",
+      "typecheck": "tsc --noEmit && tsc -p tsconfig.test.json",
+      "test": "vitest --coverage",
+      "fmt": "prettier --write \"src/**/*.ts\" \"__tests__/**/*.ts\"",
+      "fmtcheck": "prettier --check \"src/**/*.ts\" \"__tests__/**/*.ts\"",
+      "updatetag": "node scripts/update-tag.mjs"
+    }
+  },
+  {
+    "rank": 17,
+    "name": "github/codeql-action/analyze",
+    "repo": "github/codeql-action",
+    "dir": "analyze",
+    "usedBy": 277803,
+    "tag": "v4.39.6",
+    "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
+    "using": "node24",
+    "entries": [
+      "lib/analyze-entry.js",
+      "lib/analyze-post-entry.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [
+      "20.x",
+      "24",
+      "[20, 24]",
+      "${{ matrix.node-version }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/rebuild.yml"
+    ],
+    "scripts": {
+      "_build_comment": "echo 'Run the full build so we typecheck the project and can reuse the transpiled files in npm test'",
+      "build": "./scripts/check-node-modules.sh && npm run transpile && node build.mjs",
+      "format-yaml": "prettier --write --parser yaml '**/*.{yml,yaml}'",
+      "lint": "eslint --report-unused-disable-directives --max-warnings=0 .",
+      "lint-ci": "SARIF_ESLINT_IGNORE_SUPPRESSED=true eslint --report-unused-disable-directives --max-warnings=0 . --format @microsoft/eslint-formatter-sarif --output-file=eslint.sarif",
+      "lint-fix": "eslint --report-unused-disable-directives --max-warnings=0 . --fix",
+      "ava": "npm run transpile && ava --verbose",
+      "test": "npm run ava -- src/",
+      "test-debug": "npm run test -- --timeout=20m",
+      "transpile": "tsc --build --verbose tsconfig.json",
+      "update-pr-checks": "./pr-checks/sync.sh",
+      "typecheck": "tsc --noEmit"
+    }
+  },
+  {
+    "rank": 18,
+    "name": "actions/github-script",
+    "repo": "actions/github-script",
+    "dir": "",
+    "usedBy": 230054,
+    "tag": "v9.0.0",
+    "sha": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "npm run build:types && ncc build src/main.ts",
+      "build:types": "tsc src/async-function.ts --target es2022 --module es2022 --moduleResolution bundler --declaration --emitDeclarationOnly --outDir types",
+      "format:check": "prettier --check src __test__",
+      "format:write": "prettier --write src __test__",
+      "lint": "eslint src __test__",
+      "style:check": "run-p --continue-on-error --aggregate-output format:check lint",
+      "style:write": "run-p --continue-on-error --aggregate-output format:write lint",
+      "pre-commit": "run-s style:write test build",
+      "test": "jest",
+      "prepare": "husky"
+    }
+  },
+  {
+    "rank": 19,
+    "name": "pnpm/action-setup",
+    "repo": "pnpm/action-setup",
+    "dir": "",
+    "usedBy": 225816,
+    "tag": "v6.1.1",
+    "sha": "73e46992e05b19abd31f2f3c20e0e7370d762115",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "pnpm-lock.yaml",
+    "ciNode": [
+      "24",
+      "26"
+    ],
+    "distWorkflows": [
+      ".github/workflows/pr-check.yaml"
+    ],
+    "scripts": {
+      "build:bundle": "esbuild src/index.ts --bundle --platform=node --target=node24 --format=cjs --minify --outfile=dist/index.js --loader:.json=json",
+      "build": "pnpm run build:bundle",
+      "start": "pnpm run build && sh ./run.sh",
+      "update-bootstrap": "node scripts/update-bootstrap.mjs",
+      "test": "node --experimental-test-module-mocks --test test/*.test.mjs"
+    }
+  },
+  {
+    "rank": 20,
+    "name": "docker/metadata-action",
+    "repo": "docker/metadata-action",
+    "dir": "",
+    "usedBy": 217841,
+    "tag": "v6.2.0",
+    "sha": "dc802804100637a589fabce1cb79ff13a1411302",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.15.0",
+    "ciNode": [
+      "${{ env.NODE_VERSION }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify --keep-names && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "test": "vitest run",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf"
+    }
+  },
+  {
+    "rank": 22,
+    "name": "JamesIves/github-pages-deploy-action",
+    "repo": "JamesIves/github-pages-deploy-action",
+    "dir": "",
+    "usedBy": 212242,
+    "tag": "v4.9.0",
+    "sha": "fa24774553152dd7873cd16ebd8d959b010c5445",
+    "using": "node24",
+    "entries": [
+      "lib/main.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".node-version: v24.13.0",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "rimraf lib && tsc --declaration",
+      "test": "jest",
+      "lint": "eslint --fix .",
+      "lint:check": "eslint .",
+      "lint:format": "prettier --write .",
+      "lint:format:check": "prettier --check ."
+    }
+  },
+  {
+    "rank": 23,
+    "name": "docker/setup-qemu-action",
+    "repo": "docker/setup-qemu-action",
+    "dir": "",
+    "usedBy": 208574,
+    "tag": "v4.4.0",
+    "sha": "99012661954931238ded8c8b007157a8430204e1",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.15.0",
+    "ciNode": [
+      "${{ env.NODE_VERSION }}"
+    ],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify --keep-names && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "test": "vitest run",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf"
+    }
+  },
+  {
+    "rank": 24,
+    "name": "ruby/setup-ruby",
+    "repo": "ruby/setup-ruby",
+    "dir": "",
+    "usedBy": 202039,
+    "tag": "v1.353.0",
+    "sha": "34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "package": "ncc build index.js -o dist"
+    }
+  },
+  {
+    "rank": 25,
+    "name": "peaceiris/actions-gh-pages",
+    "repo": "peaceiris/actions-gh-pages",
+    "dir": "",
+    "usedBy": 198453,
+    "tag": "v4.1.0",
+    "sha": "84c30a85c19949d7eee79c4ff27748b70285e453",
+    "using": "node24",
+    "entries": [
+      "lib/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "nodeFile": ".nvmrc: 24",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "prepare": "husky",
+      "all": "npm run format && npm run lint && npm test",
+      "lint": "eslint ./{src,__tests__}/**/*.ts",
+      "lint:fix": "eslint --fix ./{src,__tests__}/**/*.ts",
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage --verbose --detectOpenHandles",
+      "build": "esbuild src/index.ts --bundle --platform=node --target=node24 --format=cjs --outfile=lib/index.js --minify",
+      "tsc": "tsc --noEmit",
+      "format": "prettier --write '**/*.ts'",
+      "format:check": "prettier --check '**/*.ts'",
+      "release": "standard-version"
+    }
+  },
+  {
+    "rank": 26,
+    "name": "actions/setup-dotnet",
+    "repo": "actions/setup-dotnet",
+    "dir": "",
+    "usedBy": 184829,
+    "tag": "v6.1.0",
+    "sha": "0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cache-save/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "'24'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "ncc build -o dist/setup src/setup-dotnet.ts && ncc build -o dist/cache-save src/cache-save.ts",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "prepare": "husky install",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --coverage",
+      "update-installers": "nwget https://dot.net/v1/dotnet-install.ps1 -O externals/install-dotnet.ps1 && nwget https://dot.net/v1/dotnet-install.sh -O externals/install-dotnet.sh"
+    }
+  },
+  {
+    "rank": 27,
+    "name": "crazy-max/ghaction-github-pages",
+    "repo": "crazy-max/ghaction-github-pages",
+    "dir": "",
+    "usedBy": 155083,
+    "tag": "v5.1.0",
+    "sha": "80cf0dddcbee30a0e5f9da6af0402c3aef8d1856",
+    "using": "node24",
+    "entries": [
+      "dist/index.cjs"
+    ],
+    "root": "",
+    "lock": "yarn.lock",
+    "packageManager": "yarn@4.19.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/update-dist.yml"
+    ],
+    "scripts": {
+      "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.cjs --sourcemap --minify && yarn run license",
+      "lint": "eslint --max-warnings=0 .",
+      "format": "eslint --fix .",
+      "license": "generate-license-file --input package.json --output dist/licenses.txt --overwrite --ci --no-spinner --eol lf",
+      "all": "yarn run build && yarn run format && yarn test",
+      "test": "vitest run"
+    }
+  },
+  {
+    "rank": 32,
+    "name": "aws-actions/configure-aws-credentials",
+    "repo": "aws-actions/configure-aws-credentials",
+    "dir": "",
+    "usedBy": 120384,
+    "tag": "v6.3.3",
+    "sha": "789683517d297d8e6dae7a179e3ab5483a61a739",
+    "using": "node24",
+    "entries": [
+      "dist/index.js",
+      "dist/cleanup/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">= 16.3.0",
+    "ciNode": [
+      "24",
+      "20"
+    ],
+    "distWorkflows": [
+      ".github/workflows/package-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc",
+      "lint": "biome check --error-on-warnings ./src ./test && markdownlint -i node_modules -i CHANGELOG.md '**/*.md'",
+      "lint:fix": "biome check --write ./src ./test && markdownlint -i node_modules -i CHANGELOG.md -f '**/*.md'",
+      "package": "esbuild src/index.ts --bundle --platform=node --target=node24 --outfile=dist/index.js && esbuild src/cleanup/index.ts --bundle --platform=node --target=node24 --outfile=dist/cleanup/index.js && npm run license",
+      "test": "npm run lint && vitest run && npm run build",
+      "clean": "del-cli coverage test-reports node_modules",
+      "license": "generate-license-file --config ./.generatelicensefile.json"
+    }
+  },
+  {
+    "rank": 33,
+    "name": "actions/stale",
+    "repo": "actions/stale",
+    "dir": "",
+    "usedBy": 117982,
+    "tag": "v11.0.0",
+    "sha": "4391f3da665fdf50b6810c1a66712fb9ba21aa93",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": "24",
+    "ciNode": [
+      "'24.x'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc --project tsconfig.app.json && ncc build lib/main.js",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "lint:all": "npm run format-check && npm run lint",
+      "lint:all:fix": "npm run format && npm run lint:fix",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand",
+      "test:only-errors": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --reporters jest-silent-reporter --silent",
+      "test:watch": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --watch --notify --expand",
+      "all": "npm run format && npm run lint && npm run build && npm test",
+      "all:ci": "npm run format && npm run lint && npm run build && npm run test:only-errors",
+      "prerelease": "npm run build",
+      "release": "standard-version",
+      "release:dry-run": "standard-version --dry-run"
+    }
+  },
+  {
+    "rank": 34,
+    "name": "gradle/actions/setup-gradle",
+    "repo": "gradle/actions",
+    "dir": "setup-gradle",
+    "usedBy": 110400,
+    "tag": "v6.5.0",
+    "sha": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+    "using": "node24",
+    "entries": [
+      "dist/setup-gradle/main/index.js",
+      "dist/setup-gradle/post/index.js"
+    ],
+    "root": "",
+    "lock": null,
+    "nodeFile": ".tool-versions: # Configuration file for asdf version manager\nnodejs 24.22.3\ngradle 9.7.1\njava liberica-17.0.14+10",
+    "ciNode": [
+      "24"
+    ],
+    "distWorkflows": [
+      ".github/workflows/ci-check-no-dist-update.yml",
+      ".github/workflows/ci-update-dist.yml"
+    ],
+    "scripts": null
+  },
+  {
+    "rank": 35,
+    "name": "astral-sh/setup-uv",
+    "repo": "astral-sh/setup-uv",
+    "dir": "",
+    "usedBy": 108346,
+    "tag": "v10.4.2",
+    "sha": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.cjs",
+      "dist/save-cache/index.cjs"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".nvmrc: 24.22.1",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc --noEmit",
+      "check": "biome check --write",
+      "package": "node scripts/build-dist.mjs",
+      "test:unit": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js",
+      "test": "npm run build && npm run test:unit",
+      "act": "act pull_request -W .github/workflows/test.yml --container-architecture linux/amd64 -s GITHUB_TOKEN=\"$(gh auth token)\"",
+      "update-known-checksums": "RUNNER_TEMP=known_versions node dist/update-known-checksums/index.cjs src/download/checksum/known-checksums.json",
+      "all": "npm run build && npm run check && npm run package && npm run test:unit"
+    }
+  },
+  {
+    "rank": 36,
+    "name": "Swatinem/rust-cache",
+    "repo": "Swatinem/rust-cache",
+    "dir": "",
+    "usedBy": 106580,
+    "tag": "v2.9.3",
+    "sha": "d1527c8f67ef9af357290475d4af4b0fab8f12e0",
+    "using": "node24",
+    "entries": [
+      "dist/restore.js",
+      "dist/save.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml",
+      ".github/workflows/dependabot.yml"
+    ],
+    "scripts": {
+      "clean": "node -e \"(async () => { try { await require('fs/promises').rm('dist', { recursive: true }); } catch {} })()\"",
+      "prebuild": "npm run clean",
+      "build": "tsc && rollup --config .build/rollup.config.js",
+      "prepublishOnly": "npm run test",
+      "prepare": "npm run build && linefix dist"
+    }
+  },
+  {
+    "rank": 37,
+    "name": "azure/webapps-deploy",
+    "repo": "azure/webapps-deploy",
+    "dir": "",
+    "usedBy": 94723,
+    "tag": "v3.0.8",
+    "sha": "02a81bead70021f5284939794bcec79c271ab383",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [
+      "'20.x'",
+      "'18.x'"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc",
+      "bundle": "ncc build lib/main.js -o dist",
+      "package": "npm run build && npm run bundle",
+      "test": "jest"
+    }
+  },
+  {
+    "rank": 39,
+    "name": "peter-evans/create-pull-request",
+    "repo": "peter-evans/create-pull-request",
+    "dir": "",
+    "usedBy": 92483,
+    "tag": "v8.1.4",
+    "sha": "197560e40247a4a511e4a792e6dbcfbcabd37b03",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.4.0",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc && ncc build",
+      "format": "prettier --write '**/*.ts'",
+      "format-check": "prettier --check '**/*.ts'",
+      "lint": "eslint src/**/*.ts",
+      "test:unit": "jest unit",
+      "test:int": "__test__/integration-tests.sh",
+      "test": "npm run test:unit && npm run test:int"
+    }
+  },
+  {
+    "rank": 41,
+    "name": "shivammathur/setup-php",
+    "repo": "shivammathur/setup-php",
+    "dir": "",
+    "usedBy": 86024,
+    "tag": "2.41.0",
+    "sha": "c91f2a269170e088f7ac26baf75b2ed61772ce8a",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".node-version: 20",
+    "ciNode": [
+      "24.x",
+      "'24.x'"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc",
+      "lint": "eslint **/src/*.ts **/__tests__/*.ts --cache --fix",
+      "format": "prettier --write **/src/*.ts **/__tests__/*.ts && git add -f __tests__/ ",
+      "format-check": "prettier --check **/src/*.ts **/__tests__/*.ts",
+      "release": "ncc build -m -o dist && git add -f dist/",
+      "typecheck": "tsc --project tsconfig.test.json --noEmit",
+      "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+    }
+  },
+  {
+    "rank": 44,
+    "name": "actions/create-release",
+    "repo": "actions/create-release",
+    "dir": "",
+    "usedBy": 82423,
+    "tag": "v1.1.4",
+    "sha": "0cb9c9b65d5d1901c1f53e5e66eaf4afd303e70e",
+    "using": "node12",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "lint": "eslint \"src/**.js\" \"tests/**.js\" --fix",
+      "test": "eslint \"src/**.js\" \"tests/**.js\" && jest --coverage",
+      "test:debug": "node --inspect-brk node_modules/.bin/jest --runInBand",
+      "build": "ncc build src/main.js",
+      "precommit": "npm run build && git add dist/"
+    }
+  },
+  {
+    "rank": 45,
+    "name": "education/autograding",
+    "repo": "education/autograding",
+    "dir": "",
+    "usedBy": 74557,
+    "tag": "v1",
+    "sha": "8a95faf71250cf7b1a6879a63cbe82ffb0aac7f4",
+    "using": "node16",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".nvmrc: 16.16.0",
+    "ciNode": [
+      "[16.x]",
+      "${{ matrix.node-version }}",
+      "16"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc --noEmit && ncc build src/autograding.ts -o dist",
+      "test": "tsc --noEmit && jest",
+      "lint": "eslint . --ext .ts"
+    }
+  },
+  {
+    "rank": 46,
+    "name": "azure/login",
+    "repo": "azure/login",
+    "dir": "",
+    "usedBy": 71105,
+    "tag": "v3.1.1",
+    "sha": "dd104cccd42cbd608de2c6d3d0c5822097a29b4e",
+    "using": "node24",
+    "entries": [
+      "lib/main/index.js",
+      "lib/cleanup/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [
+      "24.x",
+      "${{ steps.node.outputs.version }}   # matches action.yml runs.using"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build:main": "ncc build src/main.ts -o lib/main && node scripts/copy-ps-assets.js",
+      "build:cleanup": "ncc build src/cleanup.ts -o lib/cleanup",
+      "build": "npm run build:main && npm run build:cleanup",
+      "test": "jest"
+    }
+  },
+  {
+    "rank": 47,
+    "name": "golangci/golangci-lint-action",
+    "repo": "golangci/golangci-lint-action",
+    "dir": "",
+    "usedBy": 70156,
+    "tag": "v10.0.0",
+    "sha": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
+    "using": "node24",
+    "entries": [
+      "dist/run/index.js",
+      "dist/post_run/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "nodeFile": ".nvmrc: v16",
+    "ciNode": [
+      "24.x"
+    ],
+    "distWorkflows": [
+      ".github/workflows/test.yml"
+    ],
+    "scripts": {
+      "build": "tsc --noEmit && node esbuild.mjs",
+      "watched_build_main": "node esbuild.mjs --watch",
+      "type-check": "tsc --noEmit",
+      "lint": "eslint --max-warnings 1 **/*.ts --cache",
+      "lint-fix": "eslint **/*.ts --cache --fix",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts",
+      "all": "npm run build && npm run format-check && npm run lint",
+      "local": "npm run build && act -j test -b",
+      "local-full-version": "npm run build && act -j test-full-version -b"
+    }
+  },
+  {
+    "rank": 49,
+    "name": "actions/upload-release-asset",
+    "repo": "actions/upload-release-asset",
+    "dir": "",
+    "usedBy": 65842,
+    "tag": "v1.0.2",
+    "sha": "e8f9f06c4b078e705bd2ea027f0926603fc9b4d5",
+    "using": "node12",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "lint": "eslint 'src/**.js' 'tests/**.js' --fix",
+      "test": "eslint 'src/**.js' 'tests/**.js' && jest --coverage",
+      "build": "ncc build src/main.js",
+      "precommit": "npm run build && git add dist/"
+    }
+  },
+  {
+    "rank": 50,
+    "name": "skills/action-text-variables",
+    "repo": "skills/action-text-variables",
+    "dir": "",
+    "usedBy": 63496,
+    "tag": "v4.0.1",
+    "sha": "d277ce34621ab00a53db0517d18304a7032453c5",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "nodeFile": ".node-version: 24.14.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "bundle": "npm run format:write && npm run package",
+      "ci-test": "npx jest",
+      "coverage": "npx make-coverage-badge --output-path ./badges/coverage.svg",
+      "format:write": "npx prettier --write .",
+      "format:check": "npx prettier --check .",
+      "lint": "npx eslint . -c ./.github/linters/eslint.config.mjs",
+      "package": "npx ncc build src/index.js -o dist --source-map --license licenses.txt",
+      "package:watch": "npm run package -- --watch",
+      "test": "npx jest",
+      "all": "npm run format:write && npm run lint && npm run test && npm run coverage && npm run package"
+    }
+  },
+  {
+    "rank": 51,
+    "name": "oven-sh/setup-bun",
+    "repo": "oven-sh/setup-bun",
+    "dir": "",
+    "usedBy": 61723,
+    "tag": "v2.2.0",
+    "sha": "0c5077e51419868618aeaa5fe8019c62421857d6",
+    "using": "node24",
+    "entries": [
+      "dist/setup/index.js",
+      "dist/cache-save/index.js"
+    ],
+    "root": "",
+    "lock": "bun.lock",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "format": "prettier --write src *.yml *.json *.md",
+      "build": "esbuild --target=node24 --outfile=dist/setup/index.js --bundle --keep-names --minify --platform=node --format=cjs src/index.ts && esbuild --target=node24 --outfile=dist/cache-save/index.js --bundle --keep-names --minify --platform=node --format=cjs src/cache-save.ts",
+      "start": "npm run build && node dist/setup/index.js"
+    }
+  },
+  {
+    "rank": 53,
+    "name": "hashicorp/setup-terraform",
+    "repo": "hashicorp/setup-terraform",
+    "dir": "",
+    "usedBy": 56692,
+    "tag": "v4.0.1",
+    "sha": "dfe3c3f87815947d99a8997f908cb6525fc44e9e",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.0.0",
+    "ciNode": [
+      "24.x",
+      "24"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "test": "semistandard --env jest && jest --coverage",
+      "lint": "semistandard --env jest --fix",
+      "build": "ncc build wrapper/terraform.js --out wrapper/dist && ncc build index.js --out dist",
+      "format-check": "echo \"unimplemented for actions/reusable-workflows basic-validation\""
+    }
+  },
+  {
+    "rank": 54,
+    "name": "actions-rs/toolchain",
+    "repo": "actions-rs/toolchain",
+    "dir": "",
+    "usedBy": 56672,
+    "tag": "v1.0.7",
+    "sha": "16499b5e05bf2e26879000db0c1d13f7e13fa3af",
+    "using": "node12",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "rm -rf ./dist/* && ncc build src/main.ts --minify",
+      "format": "prettier --write 'src/**/*.ts' '__tests__/**/*.ts'",
+      "lint": "tsc --noEmit && eslint 'src/**/*.ts' '__tests__/**/*.ts'",
+      "watch": "rm -rf ./dist/* && ncc build src/main.ts --watch",
+      "test": "jest -c jest.config.json",
+      "pretest": "git config core.hooksPath .githooks"
+    }
+  },
+  {
+    "rank": 55,
+    "name": "actions/labeler",
+    "repo": "actions/labeler",
+    "dir": "",
+    "usedBy": 50463,
+    "tag": "v7.0.0",
+    "sha": "bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "ciNode": [
+      "'24.x'"
+    ],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "build": "tsc && ncc build lib/main.js",
+      "format": "prettier --no-error-on-unmatched-pattern --write \"**/*.{ts,yml,yaml}\"",
+      "format-check": "prettier --no-error-on-unmatched-pattern --check \"**/*.{ts,yml,yaml}\"",
+      "lint": "eslint \"**/*.ts\"",
+      "lint:fix": "eslint \"**/*.ts\" --fix",
+      "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand"
+    }
+  },
+  {
+    "rank": 56,
+    "name": "goreleaser/goreleaser-action",
+    "repo": "goreleaser/goreleaser-action",
+    "dir": "",
+    "usedBy": 49976,
+    "tag": "v7.3.0",
+    "sha": "a4f02ab5355a589de60d917a659ce617ed19b3de",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "nodeFile": ".node-version: 24",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/validate.yml"
+    ],
+    "scripts": {
+      "build": "ncc build src/main.ts --minify --license licenses.txt",
+      "format": "prettier --write \"**/*.ts\"",
+      "format-check": "prettier --check \"**/*.ts\"",
+      "lint": "eslint --max-warnings=0 \"**/*.ts\"",
+      "lint:fix": "eslint --fix \"**/*.ts\"",
+      "test": "NODE_OPTIONS='--experimental-vm-modules' jest --coverage",
+      "pre-checkin": "npm run format && npm run lint:fix && npm run build && npm test"
+    }
+  },
+  {
+    "rank": 57,
+    "name": "FirebaseExtended/action-hosting-deploy",
+    "repo": "FirebaseExtended/action-hosting-deploy",
+    "dir": "",
+    "usedBy": 47723,
+    "tag": "v0.12.0",
+    "sha": "29553fc0f0df023a63adbadd02d89f8e4011932a",
+    "using": "node24",
+    "entries": [
+      "bin/action.min.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "format:check": "prettier . --list-different",
+      "format": "prettier --write .",
+      "build": "microbundle --format cjs --target node --no-compress --no-sourcemap src/index.ts",
+      "build:watch": "microbundle watch --format cjs --target node --no-compress --no-sourcemap src/index.ts",
+      "test": "jest"
+    }
+  },
+  {
+    "rank": 58,
+    "name": "ncipollo/release-action",
+    "repo": "ncipollo/release-action",
+    "dir": "",
+    "usedBy": 47034,
+    "tag": "v1.21.0",
+    "sha": "339a81892b84b4eeb0f6e744e4574d79d0d9b8dd",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "pnpm-lock.yaml",
+    "engines": ">=20",
+    "ciNode": [
+      "20"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc",
+      "clean": "rm -rf lib/*",
+      "coverage": "vitest run --coverage",
+      "debug": "pnpm clean && pnpm install && pnpm build && pnpm package",
+      "format": "pnpm biome format --write .",
+      "package": "ncc build --source-map --license licenses.txt",
+      "release": "pnpm clean && pnpm install && pnpm build && pnpm package",
+      "test": "vitest run"
+    }
+  },
+  {
+    "rank": 59,
+    "name": "aws-actions/amazon-ecr-login",
+    "repo": "aws-actions/amazon-ecr-login",
+    "dir": "",
+    "usedBy": 46073,
+    "tag": "v2.2.1",
+    "sha": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
+    "using": "node24",
+    "entries": [
+      "dist/index.js",
+      "dist/cleanup/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "lint": "eslint **.js",
+      "package": "ncc build index.js -o dist && ncc build cleanup.js -o dist/cleanup",
+      "test": "eslint **.js && NODE_OPTIONS=\"$NODE_OPTIONS --experimental-vm-modules\" jest --coverage --verbose"
+    }
+  },
+  {
+    "rank": 60,
+    "name": "android-actions/setup-android",
+    "repo": "android-actions/setup-android",
+    "dir": "",
+    "usedBy": 44725,
+    "tag": "v4.0.4",
+    "sha": "be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "ciNode": [
+      "24"
+    ],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc && esbuild lib/main.js --bundle --platform=node --target=node24 --format=cjs --outfile=dist/index.js",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts",
+      "lint": "eslint src/*.ts",
+      "test": "jest",
+      "all": "npm run format && npm run lint && npm run build && npm test"
+    }
+  },
+  {
+    "rank": 61,
+    "name": "peter-evans/repository-dispatch",
+    "repo": "peter-evans/repository-dispatch",
+    "dir": "",
+    "usedBy": 43987,
+    "tag": "v4.0.1",
+    "sha": "28959ce8df70de7be546dd1250a005dd32156697",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24.4.0",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "tsc && ncc build",
+      "format": "prettier --write '**/*.ts'",
+      "format-check": "prettier --check '**/*.ts'",
+      "lint": "eslint src/**/*.ts",
+      "test": "jest --passWithNoTests"
+    }
+  },
+  {
+    "rank": 63,
+    "name": "skills/action-keyphrase-checker",
+    "repo": "skills/action-keyphrase-checker",
+    "dir": "",
+    "usedBy": 38649,
+    "tag": "v2.0.0",
+    "sha": "4771c016e1a66082db6bff148136b82689f7bd84",
+    "using": "node24",
+    "entries": [
+      "dist/index.js"
+    ],
+    "root": "",
+    "lock": "package-lock.json",
+    "engines": ">=24",
+    "nodeFile": ".node-version: 24.14.0",
+    "ciNode": [],
+    "distWorkflows": [
+      ".github/workflows/check-dist.yml"
+    ],
+    "scripts": {
+      "bundle": "npm run format:write && npm run package",
+      "ci-test": "NODE_OPTIONS=--experimental-vm-modules NODE_NO_WARNINGS=1 npx jest",
+      "coverage": "npx make-coverage-badge --output-path ./badges/coverage.svg",
+      "format:write": "npx prettier --write .",
+      "format:check": "npx prettier --check .",
+      "lint": "npx eslint .",
+      "local-action": "npx @github/local-action . src/main.ts .env",
+      "package": "npx rollup --config rollup.config.ts --configPlugin @rollup/plugin-typescript",
+      "package:watch": "npm run package -- --watch",
+      "test": "NODE_OPTIONS=--experimental-vm-modules NODE_NO_WARNINGS=1 npx jest",
+      "all": "npm run format:write && npm run lint && npm run test && npm run coverage && npm run package"
+    }
+  },
+  {
+    "rank": 64,
+    "name": "r-lib/actions/setup-r",
+    "repo": "r-lib/actions",
+    "dir": "setup-r",
+    "usedBy": 38608,
+    "tag": "v2.12.0",
+    "sha": "a51a8012b0aab7c32ef9d19bf54da93f3254335e",
+    "using": "node24",
+    "entries": [
+      "setup-r/dist/index.js"
+    ],
+    "root": "setup-r",
+    "lock": "package-lock.json",
+    "ciNode": [],
+    "distWorkflows": [],
+    "scripts": {
+      "build": "ncc build --minify",
+      "format": "prettier --write **/*.ts",
+      "format-check": "prettier --check **/*.ts"
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "actions/stale",
+  "tag": "v11.0.0",
+  "sha": "4391f3da665fdf50b6810c1a66712fb9ba21aa93",
+  "usedBy": 117982,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 32,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/index.js": "b82d1121447dd601777e30e806db7d052bffddc35ef33bd3695fa10a3ddec34b"
+  }
+}

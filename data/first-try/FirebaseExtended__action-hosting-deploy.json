@@ -1,0 +1,18 @@
+{
+  "name": "FirebaseExtended/action-hosting-deploy",
+  "tag": "v0.12.0",
+  "sha": "29553fc0f0df023a63adbadd02d89f8e4011932a",
+  "usedBy": 47723,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 19,
+  "buildExit": 0,
+  "entries": [
+    "bin/action.min.js"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "bin/action.min.js": "1156e9c65ad65ade6f806913a3f6f56cc6178aef59e19b82b10805233fc56524"
+  }
+}

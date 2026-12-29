@@ -1,0 +1,19 @@
+{
+  "name": "goreleaser/goreleaser-action",
+  "tag": "v7.3.0",
+  "sha": "a4f02ab5355a589de60d917a659ce617ed19b3de",
+  "usedBy": 49976,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 16,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/index.js": "2bdbe3eb6fad05421770b125639a02ed707ebcbe7ecc2db25b43d547904a2b3b"
+  }
+}

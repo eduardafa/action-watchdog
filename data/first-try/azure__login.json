@@ -1,0 +1,20 @@
+{
+  "name": "azure/login",
+  "tag": "v3.1.1",
+  "sha": "dd104cccd42cbd608de2c6d3d0c5822097a29b4e",
+  "usedBy": 71105,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 16,
+  "buildExit": 0,
+  "entries": [
+    "lib/main/index.js",
+    "lib/cleanup/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "lib/main/index.js": "17980cc2980bc65d3e45d77fe334e6ab9aaeb9b5dfa7d2a7bf003a12b133ca37",
+    "lib/cleanup/index.js": "db2076fa2dc94415ecf44b3d53e1f53c3197a527a190588140ed3c1ad8398a28"
+  }
+}

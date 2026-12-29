@@ -1,0 +1,19 @@
+{
+  "name": "actions/upload-artifact",
+  "tag": "v7.0.2",
+  "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+  "usedBy": 1533493,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 38,
+  "buildExit": 0,
+  "entries": [
+    "dist/upload/index.js"
+  ],
+  "files": 2,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/upload/index.js": "c0e58b240360573e6d6c82ea1bb22deff4f85883e00211a52bd27822c3a22617"
+  }
+}

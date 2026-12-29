@@ -1,0 +1,18 @@
+{
+  "name": "skills/action-text-variables",
+  "tag": "v4.0.1",
+  "sha": "d277ce34621ab00a53db0517d18304a7032453c5",
+  "usedBy": 63496,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 33,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "8b05949db2a5f4038e9afe4b8556f37ea7588febd2a6057ee40475dbdf84815e"
+  }
+}

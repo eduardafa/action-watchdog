@@ -1,0 +1,21 @@
+{
+  "name": "astral-sh/setup-uv",
+  "tag": "v10.4.2",
+  "sha": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+  "usedBy": 108346,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 23,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup/index.cjs",
+    "dist/save-cache/index.cjs"
+  ],
+  "files": 3,
+  "notWritten": [],
+  "changed": [],
+  "hash": {
+    "dist/setup/index.cjs": "bf15bb51ae7ac12d6b4f20d0a999e9ab82cf268336aaeb74c99e4327f983aefb",
+    "dist/save-cache/index.cjs": "129f78603ba7bb2a1e8ad0914a4a38110b52d06a483afdeec0597f76fb7cfe19"
+  }
+}

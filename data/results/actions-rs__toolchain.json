@@ -1,0 +1,9 @@
+{
+  "name": "actions-rs/toolchain",
+  "tag": "v1.0.7",
+  "sha": "16499b5e05bf2e26879000db0c1d13f7e13fa3af",
+  "usedBy": 56672,
+  "node": 12,
+  "verdict": "install failed",
+  "seconds": 14
+}

@@ -1,0 +1,18 @@
+{
+  "name": "actions/github-script",
+  "tag": "v9.0.0",
+  "sha": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+  "usedBy": 230054,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 30,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "a19dfa306ede723fc0f980dca2c5a81058a7acdf9dca945a1ca7acbd37376c5e"
+  }
+}

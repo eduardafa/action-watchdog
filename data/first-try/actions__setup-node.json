@@ -1,0 +1,20 @@
+{
+  "name": "actions/setup-node",
+  "tag": "v7.2.0",
+  "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+  "usedBy": 2324186,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 35,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup/index.js",
+    "dist/cache-save/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/setup/index.js": "5fa97f2955c7383c1f32b695970a57c30d9720dd6ccbfaaa7f1944eb94356eee",
+    "dist/cache-save/index.js": "a85c1f56152fed83c2e0057202a681419cf8f4e67b5c480f0ce6ed2f10e954f0"
+  }
+}

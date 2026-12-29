@@ -1,0 +1,20 @@
+{
+  "name": "golangci/golangci-lint-action",
+  "tag": "v10.0.0",
+  "sha": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
+  "usedBy": 70156,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 12,
+  "buildExit": 0,
+  "entries": [
+    "dist/run/index.js",
+    "dist/post_run/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/run/index.js": "8a7705d9435f64677d247aada60214a08ffc833777b6da563140fe8dae628199",
+    "dist/post_run/index.js": "482df2b2cd4efebc6639074744869a032239e73eda66e233a7810f7040bd0008"
+  }
+}

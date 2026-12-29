@@ -1,0 +1,20 @@
+{
+  "name": "actions/setup-go",
+  "tag": "v7.1.0",
+  "sha": "d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+  "usedBy": 310866,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 33,
+  "buildExit": 0,
+  "entries": [
+    "dist/setup/index.js",
+    "dist/cache-save/index.js"
+  ],
+  "files": 2,
+  "changed": [],
+  "hash": {
+    "dist/setup/index.js": "cf7efad9eca7e6167ffd7d25559105c36df6c70dfcac6f39d329aa9f5afd4fdc",
+    "dist/cache-save/index.js": "31f48b1fa3bcf0f38f6effd8c3a1a7c8fe344a1db3297a76f680aaba79847da7"
+  }
+}

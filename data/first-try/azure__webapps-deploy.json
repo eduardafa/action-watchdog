@@ -1,0 +1,27 @@
+{
+  "name": "azure/webapps-deploy",
+  "tag": "v3.0.8",
+  "sha": "02a81bead70021f5284939794bcec79c271ab383",
+  "usedBy": 94723,
+  "node": 24,
+  "verdict": "different",
+  "seconds": 20,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 4,
+  "changed": [
+    {
+      "file": "dist/index.js",
+      "runs": true,
+      "released": 4034753,
+      "rebuilt": 4048563,
+      "changedLines": 27666,
+      "onlyLineEndings": false
+    }
+  ],
+  "hash": {
+    "dist/index.js": "f84110b630fc47fa20dd8acbe39996ef0fe78057dfe823e27c0cad8bfcc46a64"
+  }
+}

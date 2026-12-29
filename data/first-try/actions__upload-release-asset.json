@@ -1,0 +1,27 @@
+{
+  "name": "actions/upload-release-asset",
+  "tag": "v1.0.2",
+  "sha": "e8f9f06c4b078e705bd2ea027f0926603fc9b4d5",
+  "usedBy": 65842,
+  "node": 12,
+  "verdict": "different",
+  "seconds": 12,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [
+    {
+      "file": "dist/index.js",
+      "runs": true,
+      "released": 424211,
+      "rebuilt": 422817,
+      "changedLines": 4,
+      "onlyLineEndings": false
+    }
+  ],
+  "hash": {
+    "dist/index.js": "1b5eb332b5a6c974c32d077f27093d9132f4d67b446f897c7759f1a4f046807c"
+  }
+}

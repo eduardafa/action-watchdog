@@ -1,0 +1,18 @@
+{
+  "name": "softprops/action-gh-release",
+  "tag": "v3.1.1",
+  "sha": "4b16ca36ffa01f3b44351ceb81325d21f48602d5",
+  "usedBy": 309858,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 7,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "2e3cc39bec85a3225c3e8aa0f689b01a2b50fe578c555ba76de99527308fe3cd"
+  }
+}

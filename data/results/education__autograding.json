@@ -1,0 +1,28 @@
+{
+  "name": "education/autograding",
+  "tag": "v1",
+  "sha": "8a95faf71250cf7b1a6879a63cbe82ffb0aac7f4",
+  "usedBy": 74557,
+  "node": 16,
+  "verdict": "different",
+  "seconds": 18,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "notWritten": [],
+  "changed": [
+    {
+      "file": "dist/index.js",
+      "runs": true,
+      "released": 669815,
+      "rebuilt": 669799,
+      "changedLines": 2,
+      "onlyWhitespace": false
+    }
+  ],
+  "hash": {
+    "dist/index.js": "5369451f610ba4badc9609b5111ec90df375f28810b1b8d8470c50f1913380e8"
+  }
+}

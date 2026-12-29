@@ -1,0 +1,20 @@
+{
+  "name": "github/codeql-action/analyze",
+  "tag": "v4.39.6",
+  "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
+  "usedBy": 277803,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 24,
+  "buildExit": 0,
+  "entries": [
+    "lib/analyze-entry.js",
+    "lib/analyze-post-entry.js"
+  ],
+  "files": 13,
+  "changed": [],
+  "hash": {
+    "lib/analyze-entry.js": "25cd00e7856ad446c5fb6400f5b50cd98963e732efbb6b9ec350707a97ad6a80",
+    "lib/analyze-post-entry.js": "5ddb3cd47ace0f5c59e971bf41aaa400d567f1e874cc3f87897017ae3d24046a"
+  }
+}

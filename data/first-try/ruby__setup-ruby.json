@@ -1,0 +1,18 @@
+{
+  "name": "ruby/setup-ruby",
+  "tag": "v1.353.0",
+  "sha": "34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b",
+  "usedBy": 202039,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 38,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 1,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "f59d5c0846760ab9c76d3c22e3dd0be3f78ab6aabadc5996df3eeb67d5de5e56"
+  }
+}

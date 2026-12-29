@@ -1,0 +1,18 @@
+{
+  "name": "JamesIves/github-pages-deploy-action",
+  "tag": "v4.9.0",
+  "sha": "fa24774553152dd7873cd16ebd8d959b010c5445",
+  "usedBy": 212242,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 28,
+  "buildExit": 0,
+  "entries": [
+    "lib/main.js"
+  ],
+  "files": 8,
+  "changed": [],
+  "hash": {
+    "lib/main.js": "b0cdb31bea73a0db30f34a5877475660d94888c0ebd1ce2c7a579bc54586db8d"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "actions/configure-pages",
+  "tag": "v6.0.0",
+  "sha": "45bfe0192ca1faeb007ade9deae92b16b8254a0d",
+  "usedBy": 780423,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 19,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 6,
+  "changed": [],
+  "hash": {
+    "dist/index.js": "b352cfb063ad37a25d3dfb882ca65bb00b654ca011d25b5a84ddd5b59561f5c5"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "shivammathur/setup-php",
+  "tag": "2.41.0",
+  "sha": "c91f2a269170e088f7ac26baf75b2ed61772ce8a",
+  "usedBy": 86024,
+  "node": 20,
+  "verdict": "install failed",
+  "seconds": 3
+}

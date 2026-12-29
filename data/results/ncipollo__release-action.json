@@ -1,0 +1,21 @@
+{
+  "name": "ncipollo/release-action",
+  "tag": "v1.21.0",
+  "sha": "339a81892b84b4eeb0f6e744e4574d79d0d9b8dd",
+  "usedBy": 47034,
+  "node": 24,
+  "verdict": "exact match",
+  "seconds": 20,
+  "buildExit": 0,
+  "entries": [
+    "dist/index.js"
+  ],
+  "files": 3,
+  "notWritten": [
+    "dist/sourcemap-register.js"
+  ],
+  "changed": [],
+  "hash": {
+    "dist/index.js": "b273bcdd6cd583fcc6f9eff5f84a37b7da6ca5d744b330379ee66ae1866de3f6"
+  }
+}
