@@ -7,6 +7,14 @@ export type Result = Release & {
   checked: string; verdict: string; reason?: string; node?: number; scripts?: string[]; attempts?: number
   files?: { file: string; kind: string; released: string; rebuilt: string }[]; leftUntouched?: number
 }
+/** The highest plain version, like v1.2.3. Betas and odd names don't count. */
+export function newest(tags: Record<string, string>): string | undefined {
+  const parts = (t: string) => t.match(/^v?(\d+)\.(\d+)\.(\d+)$/)?.slice(1).map(Number)
+  return Object.keys(tags).filter(parts).sort((a, b) => {
+    const [x, y] = [parts(a)!, parts(b)!]
+    return y[0] - x[0] || y[1] - x[1] || y[2] - x[2]
+  })[0]
+}
 const SAFE = /^[\w.@+-]+$/
 /** Folder-safe name. Tags can contain slashes; anything stranger is refused. */
 export function idOf({ name, tag, sha }: Release): string {

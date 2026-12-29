@@ -1,0 +1,46 @@
+name: Publish page
+on:
+  # Commits made by the other two workflows don't trigger `push`, so follow their runs instead.
+  workflow_run:
+    workflows: [Watch tags, Rebuild releases]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ['page/**', '.github/workflows/page.yml']
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: page
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read # to see when the last tag check succeeded
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node --test page/page.test.ts
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          LAST_CHECK=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/watch.yml/runs?status=success&branch=main&per_page=1" --jq '.workflow_runs[0].updated_at')
+          export LAST_CHECK
+          node page/build.ts "$RUNNER_TEMP/page"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/page
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

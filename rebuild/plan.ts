@@ -1,10 +1,10 @@
 // Lists the releases to rebuild, as JSON. Usage: node rebuild/plan.ts new|baseline|ACTION,ACTION
-//   new:      versions the watcher saw appear or move in the last 7 days that have no result yet
+//   new:      versions without a result: each action's newest, and any that appeared or moved in the last 7 days
 //   baseline: the 50 releases from the first experiment
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Event } from '../watch/rules.ts'
-import { type Release, type Result, idOf } from './release.ts'
+import { type Release, type Result, idOf, newest } from './release.ts'
 
 const MOST = 20
 const root = join(import.meta.dirname, '..')
@@ -20,11 +20,16 @@ function done(r: Release): boolean {
   return old.sha === r.sha && old.verdict !== 'error'
 }
 function fresh(): Release[] {
-  const file = join(root, 'watch/data/events.jsonl')
-  if (!existsSync(file)) return []
-  const since = new Date(Date.now() - 7 * 24 * 3600_000).toISOString()
   const latest = new Map<string, Release>()
-  for (const line of readFileSync(file, 'utf8').trim().split('\n')) {
+  const { repos } = JSON.parse(readFileSync(join(root, 'watch/data/state.json'), 'utf8'))
+  for (const a of actions) {
+    const tags = repos[a.repo]?.tags ?? {}
+    const tag = newest(tags)
+    if (tag) latest.set(`${a.name}@${tag}`, { name: a.name, tag, sha: tags[tag] })
+  }
+  const file = join(root, 'watch/data/events.jsonl')
+  const since = new Date(Date.now() - 7 * 24 * 3600_000).toISOString()
+  for (const line of existsSync(file) ? readFileSync(file, 'utf8').split('\n').filter(Boolean) : []) {
     const e: Event = JSON.parse(line)
     if (e.kind !== 'version' || !e.to || e.time < since) continue
     for (const a of actions.filter((x) => x.repo === e.repo)) latest.set(`${a.name}@${e.tag}`, { name: a.name, tag: e.tag, sha: e.to })

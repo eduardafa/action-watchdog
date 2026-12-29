@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict'
+import { execFileSync } from 'node:child_process'
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { test } from 'node:test'
+import { codeStatus, latestStatus, tagStatus } from './status.ts'
+
+const sha = 'a'.repeat(40)
+const result = (verdict: string): any => ({ name: 'o/r', tag: 'v1.0.0', sha, checked: '2026-12-29T00:00:00Z', verdict })
+const event = (more: any): any => ({ time: '2026-12-30T00:00:00Z', repo: 'o/r', tag: 'v1.0.0', what: 'moved', kind: 'version', level: 'alert', from: sha, to: 'b'.repeat(40), ...more })
+
+test('statuses', () => {
+  assert.equal(codeStatus(undefined, {}).label, 'Tags only')
+  assert.equal(codeStatus(result('exact match'), {}).label, 'Matches')
+  assert.equal(codeStatus(result('order only'), {}).label, 'Matches except formatting')
+  assert.equal(codeStatus(result('different'), {}).label, 'Under review')
+  assert.equal(codeStatus(result('different'), { [`o/r@${sha}`]: { text: 'x' } }).label, 'Explained')
+  assert.equal(codeStatus(result('different'), { [`o/r@${'b'.repeat(40)}`]: { text: 'x' } }).label, 'Under review', 'a note covers one commit only')
+  assert.equal(codeStatus(result('build failed'), {}).label, 'Can’t check')
+  assert.equal(tagStatus([]).label, 'No versions moved')
+  assert.equal(tagStatus([event({ level: 'info', kind: 'short', tag: 'v1' })]).label, 'No versions moved')
+  assert.equal(tagStatus([event({}), event({}), event({ tag: 'v1.0.1' })]).label, '2 versions moved')
+  assert.equal(tagStatus([event({ what: 'deleted' })]).label, '1 version deleted')
+})
+test('an older result never speaks for a newer version', () => {
+  const old = [result('exact match')]
+  assert.equal(latestStatus('v1.0.0', sha, old, {}).label, 'Matches')
+  assert.equal(latestStatus('v1.1.0', sha, old, {}).label, 'Waiting for rebuild')
+  assert.equal(latestStatus('v1.0.0', 'b'.repeat(40), old, {}).label, 'Waiting for rebuild', 'same version, moved')
+  assert.equal(latestStatus('v1.0.0', sha, [], {}).label, 'Tags only')
+})
+test('names from strangers cannot add code to the page', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'page-'))
+  try {
+    const evil = `v1.0.0"><script>alert(1)</script>'`
+    const put = (f: string, x: any) => { mkdirSync(join(dir, f, '..'), { recursive: true }); writeFileSync(join(dir, f), typeof x === 'string' ? x : JSON.stringify(x)) }
+    put('watch/data/repos.json', ['o/r', 'o/quiet'])
+    put('watch/data/state.json', { checked: '2026-12-30T00:00:00Z', unreachable: { 'o/quiet': '2026-12-30T00:00:00Z' }, repos: { 'o/r': { tags: { [evil]: sha } }, 'o/quiet': { tags: {} } } })
+    put('watch/data/events.jsonl', JSON.stringify(event({ tag: evil, note: evil })) + '\n')
+    put('rebuild/data/x.json', { ...result('different'), tag: evil, files: [{ file: evil, kind: 'different', released: evil, rebuilt: evil }] })
+    put('page/notes.json', {})
+    execFileSync(process.execPath, [join(import.meta.dirname, 'build.ts'), join(dir, 'out'), dir])
+    const pages = ['index.html', 'a/o__r.html', 'a/o__quiet.html'].map((f) => readFileSync(join(dir, 'out', f), 'utf8'))
+    for (const p of pages) assert.ok(!p.includes('<script>') && !p.includes(evil))
+    assert.match(pages[1], /1 version moved/)
+    assert.match(pages[1], /Under review/)
+    assert.match(pages[2], /haven’t been able to reach/)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+})

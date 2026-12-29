@@ -13,7 +13,7 @@
 | Choose between two lock files by the tool the project uses | fixed order; hand-written list | fixed order was wrong for `setup-bun` |
 | Turn off Ubuntu's sandbox restriction on the build machine | load an AppArmor profile; use Docker | one line, on a machine that is thrown away |
 | Hourly check of the watcher's log | start a rebuild from the watcher | no extra permissions, and a missed run catches up by itself |
-| At most 20 releases per run, from the last 7 days | no limit | a mass tag move shouldn't start hundreds of builds |
+| At most 20 releases per run: each action's newest, plus changes from the last 7 days | no limit | a mass tag move shouldn't start hundreds of builds |
 | Publish hashes and the kind of difference, not the diff | publish diffs | diffs are unreviewed |
 | Watch only the 50 test actions for now | all JavaScript actions in the 100 | their build commands are known to work |
 

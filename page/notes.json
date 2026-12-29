@@ -1,0 +1,10 @@
+{
+  "_": "Reviewed explanations for releases that differ. Each applies to one commit only.",
+  "r-lib/actions/setup-r@a51a8012b0aab7c32ef9d19bf54da93f3254335e": {
+    "text": "A change to how containers are detected was made in the source without rebuilding the compiled file. The project has since fixed this.",
+    "link": "https://github.com/r-lib/actions/pull/1075"
+  },
+  "actions-rs/toolchain@16499b5e05bf2e26879000db0c1d13f7e13fa3af": {
+    "text": "One of its packages is only available with a GitHub login. We never give a login to code we're checking."
+  }
+}

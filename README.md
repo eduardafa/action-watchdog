@@ -11,6 +11,7 @@ ones and compares.
 **Now:** building [version 1](docs/design-v1.md). The tag watcher in `watch/` works locally:
 `node watch/watch.ts` to check, `node --test watch/watch.test.ts` to test.
 `rebuild/` rebuilds new versions on GitHub; verdicts are in `rebuild/data/`.
+`page/` makes the [public page](https://eduardafa.github.io/action-watchdog/): `node page/build.ts OUTDIR`.
 
 Run it with `node rebuild.ts WORKDIR`. It needs Linux, Node 24 or later, and `bwrap`.
 
