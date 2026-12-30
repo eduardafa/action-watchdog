@@ -12,3 +12,4 @@
 | [0008](0008-replay-and-write-up.md) | The attack replay and the past-release write-up |
 | [0009](0009-outside-timer.md) | An outside timer for the hourly runs |
 | [0010](0010-more-attack-replays.md) | Six attack replays instead of one |
+| [0011](0011-thousand-projects.md) | Watch 1,000 projects |

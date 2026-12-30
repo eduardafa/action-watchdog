@@ -55,7 +55,7 @@ test('the write-ups are published, and their numbers match the data', () => {
     assert.match(home, /href="releases.html"/)
     assert.match(replay, /not new warnings/)
     assert.match(replay, /<dd>4 <small>of 6/)
-    assert.match(replay, /We watch only two of these six/)
+    assert.match(replay, /we watched only two of the six/)
     assert.match(releases, /<td>Identical<\/td><td>316<\/td><td>68.5%/)
     const rows = [...releases.matchAll(/<tr><td>[^<]+<\/td><td>(\d+)<\/td>/g)].map((m) => Number(m[1]))
     assert.equal(rows.reduce((a, b) => a + b), 461)

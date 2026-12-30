@@ -40,6 +40,16 @@ test('adding v0.1.0 does not excuse moving v0.1', () =>
   assert.deepEqual(brief(go(repo({ 'v0.1': 'a' }), { 'v0.1': 'x', 'v0.1.0': 'x' })), ['alert moved v0.1', 'info new v0.1.0']))
 test('odd tag names are safe', () => assert.deepEqual(brief(go(repo({}), JSON.parse('{"__proto__":"a","constructor":"b"}'))).length, 2))
 
+test('the watch list has no repeats and includes every replayed project', () => {
+  const read = (f: string) => JSON.parse(readFileSync(join(import.meta.dirname, f), 'utf8'))
+  const list: string[] = read('data/repos.json').map((r: string) => r.toLowerCase())
+  assert.ok(list.length >= 1000)
+  assert.equal(new Set(list).size, list.length)
+  for (const { repo } of read('../replay/cases.json')) assert.ok(list.includes(repo.toLowerCase()), repo)
+  assert.ok(list.includes('checkmarx/ast-github-action'))
+  for (const { repo } of read('../data/actions.json')) assert.ok(list.includes(repo.toLowerCase()), repo)
+})
+
 test('end to end with real git repositories', () => {
   const dir = mkdtempSync(join(tmpdir(), 'watch-'))
   try {
@@ -59,7 +69,11 @@ test('end to end with real git repositories', () => {
     git('push', '-q', '--tags', 'origin')
     writeFileSync(join(data, 'repos.json'), '["o/r","o/quiet"]')
     assert.match(watch(), /first look +o\/r: 76 tags/)
+    const firstSeen = () => JSON.parse(readFileSync(join(data, 'state.json'), 'utf8')).repos['o/r'].since
+    const since = firstSeen()
+    assert.ok(Date.parse(since))
     assert.match(watch(), /76 tags: 0 alerts, 0 to review, 0 normal/)
+    assert.equal(firstSeen(), since)
 
     // Re-tagging the same commit changes the tag object but not the code.
     git('tag', '-f', '-a', '-m', 'signed again', 'v0.75.0', 'v0.75.0^{}')

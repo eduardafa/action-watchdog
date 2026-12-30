@@ -4,7 +4,7 @@ export type Kind = 'version' | 'short' | 'named'
 export type Level = 'alert' | 'review' | 'info'
 export type Event = { time: string; repo: string; tag: string; what: 'new' | 'moved' | 'deleted' | 'restored'; kind: Kind; level: Level; from?: string; to?: string; note?: string }
 /** `waiting`: short tags seen away from any version. `deleted`: where removed tags used to point. */
-export type Repo = { tags: Tags; waiting: Tags; deleted: Tags }
+export type Repo = { tags: Tags; waiting: Tags; deleted: Tags; since?: string }
 
 /**
  * version: a release that should never change, like v1.2.3 or v1.2.3-beta.
@@ -51,5 +51,5 @@ export function check(repo: string, before: Repo, now: Tags, time: string): { ev
     add({ tag, what: 'deleted', kind, level: kind === 'version' ? 'alert' : 'info', from })
     deleted[tag] = from
   }
-  return { events, after: { tags: now, waiting, deleted } }
+  return { events, after: { tags: now, waiting, deleted, since: before.since } }
 }

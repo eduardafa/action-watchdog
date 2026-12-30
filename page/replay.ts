@@ -51,7 +51,7 @@ ${all.map((r) => `<tr><td><strong>${h(r.repo).replace('/', '/<wbr>')}</strong><b
 <section>
 <h2>What this doesn’t prove</h2>
 <ul>
-<li><strong>We watch only ${word(watchedToday)} of these ${word(all.length)} projects today.</strong> For the others, we’d have seen nothing.</li>
+<li><strong>When we first ran these, we watched only two of the ${word(all.length)} projects.</strong> We now watch ${watchedToday === all.length ? `all ${word(all.length)}` : word(watchedToday)}, but adding past victims doesn’t show that we’d have been watching the next one.</li>
 <li>We knew the answers when we built this. An attack that works differently could still get past us.</li>
 <li>We don’t send alerts yet, so someone would have had to look at this site.</li>
 <li>The cleanup after an attack looks the same to us as the attack. Moving the versions back raises alerts too.</li>

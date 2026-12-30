@@ -45,7 +45,7 @@ await Promise.all(Array.from({ length: AT_ONCE }, async () => {
       continue
     }
     if (!before) {
-      next.repos[repo] = { tags: now, waiting: {}, deleted: {} }
+      next.repos[repo] = { tags: now, waiting: {}, deleted: {}, since: time }
       console.log(`first look   ${repo}: ${Object.keys(now).length} tags`)
       continue
     }
