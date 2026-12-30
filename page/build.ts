@@ -2,6 +2,8 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync,
 import { join } from 'node:path'
 import { type Result, newest } from '../rebuild/release.ts'
 import { type Event, kindOf } from '../watch/rules.ts'
+import { releasesBody } from './releases.ts'
+import { replayBody } from './replay.ts'
 import { type Status, codeStatus, latestStatus, tagStatus } from './status.ts'
 
 const out = process.argv[2]
@@ -12,7 +14,10 @@ const read = (f: string) => JSON.parse(readFileSync(join(root, f), 'utf8'))
 
 const h = (s: unknown) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
 const url = (s: string) => s.split('/').map(encodeURIComponent).join('/')
-const github = (repo: string, sha: string) => `<a class="mono" href="https://github.com/${url(repo)}/commit/${h(sha)}">${h(sha.slice(0, 8))}</a>`
+const renamedFile = join(root, 'page/renamed.json')
+const renamed: Record<string, string> = existsSync(renamedFile) ? read('page/renamed.json') : {}
+const currentName = (repo: string) => renamed[repo] ?? repo
+const github = (repo: string, sha: string) => `<a class="mono" href="https://github.com/${url(currentName(repo))}/commit/${h(sha)}">${h(sha.slice(0, 8))}</a>`
 const when = (iso: string) => `<time datetime="${h(iso)}">${h(new Date(iso).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }))} UTC</time>`
 const day = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { dateStyle: 'long', timeZone: 'UTC' })
 const badge = (s: Status) => `<span class="status ${s.tone}">${h(s.label)}</span>`
@@ -68,11 +73,13 @@ type Row = (typeof repos)[number]
 const urgency = (r: Row) => (r.tags.tone === 'bad' ? 0 : r.tags.tone === 'look' || r.code.label === 'Under review' ? 1 : 2)
 const rows = [...repos].sort((a, b) => urgency(a) - urgency(b) || a.rank - b.rank)
 
+const replayFile = join(root, 'replay/result.json')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
 const rebuilt = repos.filter((r) => r.results.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
 <p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${repos.length} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
+${existsSync(replayFile) ? '<ul class="more"><li><a href="replay.html">See it catch a replay of the tj-actions attack</a></li><li><a href="releases.html">What we learned from rebuilding past releases</a></li></ul>' : ''}
 ${lateNotice}
 <dl class="totals">
 <div><dt>Projects with a moved version</dt><dd class="${moved ? 'bad' : ''}">${moved} <small>of ${repos.length}</small></dd></div>
@@ -114,7 +121,8 @@ function detail(r: Row): string {
   const more = (s: Status) => `${badge(s)}<p>${h(s.detail)}${s.link ? ` <a href="${h(s.link)}">See the change</a>` : ''}</p>`
   return page(`${r.repo} · Action Watchdog`, `<p class="back"><a href="../index.html">All actions</a></p>
 <h1 class="name">${h(r.repo)}</h1>
-<p><a href="https://github.com/${url(r.repo)}">View on GitHub</a></p>
+<p><a href="https://github.com/${url(currentName(r.repo))}">View on GitHub</a></p>
+${renamed[r.repo] ? `<p class="notice">This project has moved to ${h(renamed[r.repo])}. The old name still works in workflows, but its web page doesn’t.</p>` : ''}
 ${r.down ? `<p class="notice">We haven’t been able to reach this project since ${when(r.down)}. What follows may be out of date.</p>` : ''}
 ${lateNotice}
 <div class="pair">
@@ -137,5 +145,7 @@ rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, 'a'), { recursive: true })
 writeFileSync(join(out, 'index.html'), index)
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
+if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying the tj-actions attack · Action Watchdog', replayBody(read('replay/result.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE })))
+if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
 for (const f of ['style.css', 'search.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
 console.log(`${repos.length} actions, ${moved} with moved versions, ${matching} of ${rebuilt.length} match`)

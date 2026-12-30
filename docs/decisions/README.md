@@ -8,3 +8,5 @@
 | [0004](0004-tag-watcher.md) | How the tag watcher judges changes |
 | [0005](0005-rebuild-service.md) | How releases are rebuilt on GitHub |
 | [0006](0006-public-page.md) | The public page |
+| [0007](0007-late-checks.md) | What the page says when checks are late |
+| [0008](0008-replay-and-write-up.md) | The attack replay and the past-release write-up |

@@ -23,6 +23,8 @@ h3 { font-size: 1rem; margin: 1.5rem 0 .25rem; }
 small { font-weight: 400; color: var(--quiet); }
 p { max-width: 65ch; }
 .lead { font-size: 1.1rem; }
+.more { list-style: none; padding: 0; }
+main li { max-width: 65ch; margin-block: .3rem; }
 .quiet, footer { color: var(--quiet); font-size: .9rem; }
 .mono { font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; font-size: .92em; overflow-wrap: anywhere; }
 .back { margin-top: 2rem; }
@@ -61,6 +63,8 @@ h3 .status { margin-left: .75rem; }
 .hash dd { margin: 0; }
 .events { padding-left: 1.2rem; }
 .tags { max-width: 34rem; }
+.tags.wide { max-width: 46rem; }
+.tags.wide td:first-child { white-space: nowrap; padding-right: 1.5rem; }
 .tags th, .tags td { padding-block: .35rem; }
 summary { cursor: pointer; color: var(--link); padding: .6rem 0; }
 footer { padding-block: 2rem; margin-top: 3rem; border-top: 1px solid var(--line); }
@@ -69,6 +73,7 @@ footer { padding-block: 2rem; margin-top: 3rem; border-top: 1px solid var(--line
   main > table tr { display: grid; grid-template-columns: 1fr; padding: .65rem 0; border-bottom: 1px solid var(--line); }
   main > table tr > * { border: 0; padding: .1rem 0; }
   main > table td { font-size: .92rem; }
+  main .tags.wide td:first-child { white-space: normal; }
   .hash { grid-template-columns: 1fr; }
   .hash dd { margin-bottom: .4rem; }
 }

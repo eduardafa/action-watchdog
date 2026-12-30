@@ -1,7 +1,7 @@
 # Past releases: results, 2026-12-28
 
-Rules: [past-releases-plan.md](past-releases-plan.md). The raw results (`data/history/`) are not published:
-they are large and hold unreviewed output from other projects. `node history.ts` recreates them.
+Rules: [past-releases-plan.md](past-releases-plan.md). The verdict for every release is in [`data/past-releases.json`](../data/past-releases.json). The raw results
+(`data/history/`) are not published: they are large and hold unreviewed output from other projects. `node history.ts` recreates them.
 
 **471 releases, 461 scored, 316 exact matches (68.5%).** The 60% target and the "one more real finding" target
 are both met. The other 10 releases had no build command my script could find.
@@ -30,7 +30,14 @@ are both met. The other 10 releases had no build command my script could find.
 - `pnpm/action-setup` v6.0.2: same size; the differences looked at were generated names. Not fully checked.
 - `peter-evans/create-pull-request` v8.1.1: one statement laid out on one line instead of three.
 - `actions-rs/toolchain` v1.0.0 to v1.0.2: the differences looked at were swapped variable names. Not fully checked.
-- `actions/create-release` v1.1.1: 16,205 lines differ. **Not examined.**
+- `actions/create-release` v1.1.1: **a real finding, examined on 2026-12-30.** It bundles `@octokit/rest` 16.28.8. v1.1.0 has the
+  same lock file and bundles 16.43.1. The action's own code matches its source.
+
+## Why 88 releases differ only in whitespace
+In 127 of 128 files the size differs by exactly one byte per changed line, so it is the line endings. 81 of the 88
+are GitHub's own actions, and all but `github-script` use `* text=auto eol=lf`: git converts the Windows line endings
+of bundled packages when the file is committed. For `azure/login` (6) and `azure/webapps-deploy` (1) it is the
+released file that has the extra characters. A build on Windows would do that, but it isn't confirmed.
 
 ## Could not rebuild (28)
 - `ncipollo/release-action` (10) and `setup-r` v2.9.0 to v2.10.1 (3): they use `ncc` without listing it as a dependency.
@@ -42,5 +49,6 @@ are both met. The other 10 releases had no build command my script could find.
 The follow-up runs for `setup-bun` (`diagnose.ts`) are **not** counted above. Counting them would give 319 (69.2%).
 
 ## The tj-actions attack
-The malicious commit is no longer downloadable, so this was not replayed. Every genuine release rebuilt around
+The malicious commit is no longer downloadable. A replay without it was added on 2026-12-30:
+see [decision 0008](decisions/0008-replay-and-write-up.md). Every genuine release rebuilt around
 it matches exactly, so a changed compiled file would have been reported as `different`.

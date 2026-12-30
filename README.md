@@ -8,6 +8,10 @@ ones and compares.
 
 **Past releases: 316 of 461 match exactly (68.5%)**, with two more real source/release gaps. See [the results](docs/past-releases-results.md).
 
+**[See it catch a replay of the tj-actions attack](https://eduardafa.github.io/action-watchdog/replay.html)**, and
+[what we learned from the 461 releases](https://eduardafa.github.io/action-watchdog/releases.html).
+Run the replay with `node replay/replay.ts`, and its rebuild half with `sh replay/rebuild.sh`.
+
 **Now:** building [version 1](docs/design-v1.md). The tag watcher in `watch/` works locally:
 `node watch/watch.ts` to check, `node --test watch/watch.test.ts` to test.
 `rebuild/` rebuilds new versions on GitHub; verdicts are in `rebuild/data/`.

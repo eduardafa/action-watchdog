@@ -38,12 +38,29 @@ test('a late check shows a warning', () => {
     runInNewContext(script, { document: { getElementById: () => notice } })
     return notice
   }
+  assert.doesNotThrow(() => runInNewContext(script, { document: { getElementById: () => null } }))
   assert.equal(noticeAfter(0).hidden, true)
   assert.equal(noticeAfter(119).hidden, true)
   assert.equal(noticeAfter(121).hidden, false)
   assert.match(noticeAfter(121).textContent, /was 2 hours ago/)
   assert.match(noticeAfter(47 * 60 + 1).textContent, /was 47 hours ago/)
   assert.match(noticeAfter(73 * 60).textContent, /was 3 days ago/)
+})
+test('the write-ups are published, and their numbers match the data', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'page-'))
+  try {
+    execFileSync(process.execPath, [join(import.meta.dirname, 'build.ts'), dir])
+    const [home, replay, releases] = ['index.html', 'replay.html', 'releases.html'].map((f) => readFileSync(join(dir, f), 'utf8'))
+    assert.match(home, /href="replay.html"/)
+    assert.match(home, /href="releases.html"/)
+    assert.match(replay, /not a new warning/)
+    assert.match(releases, /<td>Identical<\/td><td>316<\/td><td>68.5%/)
+    const rows = [...releases.matchAll(/<tr><td>[^<]+<\/td><td>(\d+)<\/td>/g)].map((m) => Number(m[1]))
+    assert.equal(rows.reduce((a, b) => a + b), 461)
+    for (const p of [replay, releases]) assert.doesNotMatch(p, /undefined|NaN/)
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
 })
 test('names from strangers cannot add code to the page', () => {
   const dir = mkdtempSync(join(tmpdir(), 'page-'))
@@ -55,12 +72,16 @@ test('names from strangers cannot add code to the page', () => {
     put('watch/data/events.jsonl', JSON.stringify(event({ tag: evil, note: evil })) + '\n')
     put('rebuild/data/x.json', { ...result('different'), tag: evil, files: [{ file: evil, kind: 'different', released: evil, rebuilt: evil }] })
     put('page/notes.json', {})
+    put('page/renamed.json', { 'o/r': 'new-owner/r' })
     execFileSync(process.execPath, [join(import.meta.dirname, 'build.ts'), join(dir, 'out'), dir])
     const pages = ['index.html', 'a/o__r.html', 'a/o__quiet.html'].map((f) => readFileSync(join(dir, 'out', f), 'utf8'))
     for (const p of pages) assert.ok(!p.includes('<script>') && !p.includes(evil))
     for (const p of pages) assert.match(p, /id="late" data-checked="2026-12-30T00:00:00Z" hidden/)
     assert.match(pages[1], /1 version moved/)
     assert.match(pages[1], /Under review/)
+    assert.match(pages[1], /github\.com\/new-owner\/r\/commit\//)
+    assert.ok(!pages[1].includes('github.com/o/r'))
+    assert.ok(pages[2].includes('github.com/o/quiet'))
     assert.match(pages[2], /haven’t been able to reach/)
   } finally {
     rmSync(dir, { recursive: true, force: true })
