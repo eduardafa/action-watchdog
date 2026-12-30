@@ -2,7 +2,7 @@
 
 - Status: Accepted
 - Date: 2026-12-30
-- Issue: [#1](https://github.com/eduardafa/action-watchdog/issues/1)
+- Issue: EDU-179 in Linear
 
 | Decision | Options considered | Why |
 |---|---|---|
