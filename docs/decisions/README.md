@@ -15,3 +15,4 @@
 | [0011](0011-thousand-projects.md) | Watch 1,000 projects |
 | [0012](0012-readme.md) | The README |
 | [0013](0013-alerts.md) | Alerts |
+| [0014](0014-version-2.md) | Version 2 |
