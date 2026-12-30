@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T11:59:13.468Z",
+ "checked": "2026-12-30T19:42:38.295Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -10314,14 +10314,15 @@
     "v1.1.0": "6901756eb70595fa9c1169141934562aa4e86f2a",
     "v1.2.0": "e675be17f6d393aacca6f94986bc6560de5aedd0",
     "v1.3.0": "33527b83bddcf6b3f0b135d9550bde8475325c73",
-    "v2": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
+    "v2": "9e73bd1fa0b5a22d185534aac5f416596a461e81",
     "v2.0.0": "c6cd26bb03f19ebe84c84e9cdbedfb307bf44fb4",
     "v2.0.0-beta": "81fa5b58af8c92ee8735322e4de6978f5dbeff4d",
     "v2.1.0": "64bde66a4001208fc0917038be8846d99c9d0585",
     "v2.2.0": "81e3b03d2266bcb76c4bcc37a7d71d9cb67838bb",
     "v2.3.0": "a823148f037b17e29963401f91e0fe7291324c87",
     "v2.4.0": "e40de524156c37ca61b7bad194756c01452188fc",
-    "v2.5.0": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4"
+    "v2.5.0": "1d685da2b68ca2573123a1dbdf23755b7d6fc9a4",
+    "v2.5.1": "9e73bd1fa0b5a22d185534aac5f416596a461e81"
    },
    "waiting": {},
    "deleted": {},
@@ -15066,10 +15067,13 @@
     "latest": "0092e70aaa4a2f39801464666f5d1133537d530a",
     "release": "b8733f9f81fe2d9c29b756e57cd373429be7bae2",
     "v10": "0092e70aaa4a2f39801464666f5d1133537d530a",
+    "v27": "cff664feacc97d28c0255d92718cbbbf208216db",
     "v8": "0dba9a7c30a721bd8ae3cbcdb22cc609b313bd82",
     "v9": "d15093140e9acdabc3bc489b15fb995716ab83ac"
    },
-   "waiting": {},
+   "waiting": {
+    "v27": ""
+   },
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },
@@ -32068,7 +32072,9 @@
     "v3": "59d701a33c3333f6537b49f7ae554dc1bf4e8893",
     "v3.0.0": "e913548694400f275b4070efcd90f47dbbc8914c",
     "v3.1.0": "7e553dedcb968f1fde07d1566c39f3f97ea60b5b",
-    "v3.2.0": "59d701a33c3333f6537b49f7ae554dc1bf4e8893"
+    "v3.2.0": "59d701a33c3333f6537b49f7ae554dc1bf4e8893",
+    "v4": "c954543d62a32c416224732ded80d255db2b4c0f",
+    "v4.0.0": "c954543d62a32c416224732ded80d255db2b4c0f"
    },
    "waiting": {},
    "deleted": {},
@@ -35355,7 +35361,7 @@
   },
   "pullfrog/pullfrog": {
    "tags": {
-    "v0": "0edc85e4f2a15dc8a7ef5c09f52771821b6f9745",
+    "v0": "40ec803566e90ddf421051726892476428764bbd",
     "v0.0.1": "f42dc28da88c53cb0da185301845b9e8149b4d01",
     "v0.0.100": "75cb3ecf080ee7fdc8dd6e3429ec4aeedbb632e6",
     "v0.0.101": "cb01f0ae447af43ca69c0020caf1431718778126",
@@ -35661,6 +35667,7 @@
     "v0.1.211": "303a80831433951491e6885a4fdc422582e31606",
     "v0.1.212": "39235bdf70edcf27216aeae4a53a3054635413dd",
     "v0.1.213": "0edc85e4f2a15dc8a7ef5c09f52771821b6f9745",
+    "v0.1.214": "40ec803566e90ddf421051726892476428764bbd",
     "v0.1.22": "3ce786fd74fcbae1ca15363e3704bdc25b5d895c",
     "v0.1.23": "52cc244630ecb4bbd829cdb99f82d51ca50ddcf2",
     "v0.1.24": "f8b4f87eca4fab7e705a3d871e1885baeb0f1117",
@@ -50584,6 +50591,7 @@
     "v0.5.54": "29237bb2b9356c4acb23c6c5eac34c2cab067d08",
     "v0.5.55": "d552605a8e53b32071b062f6e8027a296d79e104",
     "v0.5.56": "f5b41186441abb21ccff3f7a74230bcfd5d2e371",
+    "v0.5.57": "6f0ca430d4971362b5ead76c4c613a7875320480",
     "v0.5.6": "203ddca978d6cd37e5418dd73a2b95ba26f7ef0e",
     "v0.5.7": "725f421d6d9df834fe4bfa6d7455b35ee08ed718",
     "v0.5.8": "9881d74c3492fcba25d772177a47221c6873e210",
@@ -50816,6 +50824,7 @@
     "v1.46.3": "6d218cca63a6249035b9f3b52765ee501cf88b20",
     "v1.46.4": "fefca90fa2ccfc66ca39a11f40dcc90236da05ac",
     "v1.46.5": "74f0683383384927e064d76a5f21f340d6af36fc",
+    "v1.46.6": "c972acfbb59aa9d57336aba74fe40db63e4c630a",
     "v1.5.0": "7596ff5557f3d6a36431df4143bb4020d5ff58e0",
     "v1.5.1": "857c49acef15f66ea32b248987059459f888190f",
     "v1.6.0": "a7cf151fec843f13ad71de79035835e2ec9ef41a",
