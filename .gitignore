@@ -5,3 +5,4 @@ data/results/*.diff
 .dev.vars*
 .wrangler/
 node_modules/
+site/

@@ -1,46 +1,102 @@
-# Action watchdog (working title)
+# Action Watchdog
 
-Do popular GitHub Actions really run the code shown in their source? Most JavaScript actions commit a
-compiled file next to the source, and that file is what runs. This experiment rebuilds the 50 most used
-ones and compares.
+**Do popular GitHub Actions still run the code they were released with?**
 
-**Result: 44 of 50 match exactly.** See [the results](docs/results-2026-12-28.md) and [decisions](docs/decisions/README.md).
+[**See the live page**](https://eduardafa.github.io/action-watchdog/) · [Six attacks, replayed](https://eduardafa.github.io/action-watchdog/replay.html) · [What 461 rebuilds taught us](https://eduardafa.github.io/action-watchdog/releases.html)
 
-**Past releases: 316 of 461 match exactly (68.5%)**, with two more real source/release gaps. See [the results](docs/past-releases-results.md).
+<a href="https://eduardafa.github.io/action-watchdog/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/page-dark.png">
+    <img src="docs/images/page-light.png" alt="The Action Watchdog home page: a search box, totals, and a list of actions with the status of their versions and compiled code">
+  </picture>
+</a>
 
-**[See how it handles replays of six real attacks](https://eduardafa.github.io/action-watchdog/replay.html)**, and
-[what we learned from the 461 releases](https://eduardafa.github.io/action-watchdog/releases.html).
-Run the replay with `node replay/replay.ts`, and its rebuild half with `sh replay/rebuild.sh`.
+## The problem
 
-**Now:** building [version 1](docs/design-v1.md). The tag watcher in `watch/` works locally:
-`node watch/watch.ts` to check, `node --test watch/watch.test.ts` to test.
-`rebuild/` rebuilds new versions on GitHub; verdicts are in `rebuild/data/`.
-`timer/` starts the hourly runs [from Cloudflare](timer/README.md), because GitHub often skips them.
-`page/` makes the [public page](https://eduardafa.github.io/action-watchdog/): `node page/build.ts OUTDIR`.
+A workflow line like `uses: some/action@v1.2.3` runs someone else's code, often with access to your secrets. Two things can
+go wrong without you noticing:
 
-Run it with `node rebuild.ts WORKDIR`. It needs Linux, Node 24 or later, and `bwrap`.
+- **The version moves.** `v1.2.3` is only a label. Whoever controls the project can point it at new code. In March 2025,
+  attackers did this to `tj-actions/changed-files`, used by more than 23,000 repositories.
+- **The compiled file doesn't match the source.** Most JavaScript actions run a large generated file that few people read.
+  Harmful code can sit there while the source looks clean.
 
-## Rules, written on 2026-12-28 before the first rebuild
+Action Watchdog checks for both, and publishes what it finds.
 
-**Which actions:** ranked by how many public repos use them, according to packages.ecosyste.ms. One per
-repo, newest version, and only those that run compiled JavaScript stored in the release. See `select.ts`.
+## Results so far
 
-**How:** check out the released commit, delete the compiled files that run, install the locked
-dependencies, and run the project's own build command (`recipes.json`). Install scripts are off, and the
-build has no network.
-
-| Verdict | Meaning |
+| | |
 |---|---|
-| exact match | every file that runs is byte-for-byte the same |
-| whitespace only | the same after ignoring line endings and spaces at the end of lines |
-| different | the build worked, but a file that runs isn't the same |
-| not rebuilt, build failed, install failed | no comparison was possible |
+| **1,003 projects watched** | Over 45,000 tags, compared with where they pointed at the last check |
+| **Six real attacks replayed** | [Four raised alerts at the first check, two were flagged one check later](https://eduardafa.github.io/action-watchdog/replay.html) |
+| **461 past releases rebuilt** | [68.5% identical, byte for byte; 90.5% ignoring formatting](https://eduardafa.github.io/action-watchdog/releases.html) |
+| **Four projects with real gaps** | Some releases of `setup-r`, `azure/login`, `create-release` and `autograding` don't match their own source or lock file. None look harmful |
 
-**First-try and final results are reported separately.** If a build needs a fix, such as another Node
-version, the fix goes in `recipes.json` and the first-try result stays on record.
+## How it works
 
-**Go or no-go:** continue if at least 25 of 50 match exactly and most of the rest can be explained.
+```mermaid
+flowchart TD
+    T["Tag check<br>1,003 projects"] -->|"new or moved version"| B["Build from source<br>sandbox, no permissions"]
+    T --> D[("Results in git")]
+    B -->|"built files only"| C["Compare<br>on a clean machine"]
+    C -->|"verdict"| V["Save<br>the only rebuild step that can write"]
+    V --> D
+    D --> P["Public page"]
+```
 
-**A mismatch is not an accusation.** Different tool versions are the usual cause. The page states bare facts
-right away, such as "tag moved". Any suspicion goes privately to the maintainer and GitHub, with details public
-once they confirm or after 24 hours.
+There is no server and no database. It runs on GitHub Actions, keeps its data in git and publishes with GitHub Pages. The code
+is TypeScript that Node runs directly, with no npm packages.
+
+Checks are meant to run every hour, but GitHub sometimes skips scheduled runs. The page warns you when the last check is more
+than two hours old.
+
+## Building code we don't trust
+
+Rebuilding means running strangers' code, so the design assumes any build could be an attack:
+
+- **The build job has no permissions and no secrets,** and gets a new machine for each release.
+- **Builds run in a sandbox** with an empty home folder and a cleared environment. The network is on only while dependencies
+  install, and their install scripts are off.
+- **The released file and the git history are deleted first,** so a build can't copy the answer from them.
+- **The build's own claims are ignored.** Another machine downloads the release again and compares it with the built files.
+- **It gets tested against itself:** a self-test adds a line to every release, and none of them may come out as a match.
+
+Every action this project uses is pinned to a full commit, for the reasons above.
+
+## What it can't do
+
+- A match means the compiled file comes from its source. **It doesn't mean the action is safe.**
+- It can't see changes from before it started watching a project, or a tag that moves and moves back between two checks.
+- Only 50 projects are rebuilt. Many of the others have no compiled file.
+- A build could still download its own released file while dependencies install.
+- It doesn't send alerts yet. That's next.
+
+A mismatch isn't an accusation: different tool versions are the usual cause. If something looks suspicious, the maintainer and
+GitHub hear first, and details go public once they confirm or after 24 hours.
+
+## Try it
+
+You need Node 24 or later and git.
+
+```sh
+node replay/replay.ts            # replay the six attacks, takes a few seconds
+node page/build.ts site          # build the public page into ./site
+node --test watch/watch.test.ts  # test the tag check
+```
+
+Rebuilding a release also needs Linux and `bwrap`.
+
+| Folder | What it does |
+|---|---|
+| `watch/` | Checks tags and decides which changes matter |
+| `rebuild/` | Builds releases from source and compares them |
+| `replay/` | Runs real attacks through the tag check |
+| `page/` | Makes the public page |
+| `timer/` | Optional outside timer for the hourly checks, not switched on |
+| `docs/` | [Design](docs/design-v1.md), [every decision and its alternatives](docs/decisions/README.md), and [the first experiment](docs/experiment-rules.md) |
+
+The scripts in the top folder belong to the first experiment. The rebuild service shares some of them.
+
+## License
+
+[MIT](LICENSE)
