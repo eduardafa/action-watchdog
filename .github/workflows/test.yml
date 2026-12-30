@@ -21,4 +21,4 @@ jobs:
       - run: |
           command -v bwrap || { sudo apt-get update -q && sudo apt-get install -yq bubblewrap; }
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
-      - run: node --test watch/watch.test.ts rebuild/rebuild.test.ts page/page.test.ts replay/replay.test.ts timer/timer.test.ts alerts/alerts.test.ts check/check.test.js
+      - run: node --test watch/watch.test.ts rebuild/rebuild.test.ts page/page.test.ts replay/replay.test.ts timer/timer.test.ts alerts/alerts.test.ts check/check.test.js check/follow.test.js

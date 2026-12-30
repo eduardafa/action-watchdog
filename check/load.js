@@ -43,6 +43,11 @@ async function api(path) {
   return response.json()
 }
 
+export async function commitOfTagRecord(repo, sha) {
+  const record = await api(`${repo}/git/tags/${sha}`)
+  return record?.object?.type === 'commit' ? record.object.sha : undefined
+}
+
 async function limitedText(response) {
   const reader = response.body.getReader()
   const parts = []
@@ -63,7 +68,7 @@ export async function download(repo, ref, path) {
   const address = [...repo.split('/'), ...ref.split('/'), ...path.split('/')].map(encodeURIComponent).join('/')
   const response = await request(`https://raw.githubusercontent.com/${address}`)
   stopIfLimited(response)
-  if (!response.ok) return { missing: `GitHub answered ${response.status}` }
+  if (!response.ok) return { missing: `GitHub answered ${response.status}`, notFound: response.status === 404 }
   try {
     const text = await limitedText(response)
     return text === undefined ? { missing: 'it is larger than 1 MB' } : { text }
@@ -105,5 +110,5 @@ export async function loadWorkflows(repo) {
     const { text, missing } = await download(repo, 'HEAD', `${FOLDER}/${entry.name}`)
     return missing ? skipped(missing) : findUses(entry.name, text)
   })
-  return { repo, files: read.length, uses: read.flatMap((r) => r.uses), problems: [...problems, ...read.flatMap((r) => r.problems)] }
+  return { repo, files: read.length, workflows: found.map((entry) => entry.name), uses: read.flatMap((r) => r.uses), problems: [...problems, ...read.flatMap((r) => r.problems)] }
 }

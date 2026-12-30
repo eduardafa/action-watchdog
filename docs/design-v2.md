@@ -1,6 +1,6 @@
 # Version 2 design
 
-Status: approved on 2026-12-30. Finding every action in a repository's workflows is built (`check/`).
+Status: approved on 2026-12-30. Finding every action, and following actions inside them, is built (`check/`).
 
 ## What it does
 Version 1 answers "is this action OK?" Version 2 answers it for your whole repository. Paste a public GitHub repository,
@@ -75,7 +75,7 @@ Everything runs **in the visitor's browser**. We never learn which repository wa
 5. Load our results for those projects only, from one small file per project on our page.
 
 Tested on 2026-12-30: both GitHub addresses accept requests from a web page. The API allows 60 an hour per visitor, and
-only step 1 uses it. We couldn't find a published limit for the downloads, so step 2 runs a few at a time and stops
+only step 1 normally uses it (a pin that names a tag record needs one more). We couldn't find a published limit for the downloads, so step 2 runs a few at a time and stops
 politely if refused.
 
 ### Limits
@@ -83,7 +83,9 @@ politely if refused.
 |---|---|---|
 | Workflow files | 300 | the largest of the ten projects has 165 |
 | Size of one file | 1 MB | the visitor's browser has to read it |
-| Depth | 10 levels | also stops loops |
+| Depth | 10 levels | the most GitHub allows |
+| Actions opened | 1,000 | the largest of 124 repositories needed 144 |
+| Tag record lookups | 10 | each uses one of the visitor's API requests |
 
 When a limit is reached, or a file can't be read, the page says what was left out.
 
