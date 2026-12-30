@@ -4,6 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
+import { runInNewContext } from 'node:vm'
 import { codeStatus, latestStatus, tagStatus } from './status.ts'
 
 const sha = 'a'.repeat(40)
@@ -30,6 +31,20 @@ test('an older result never speaks for a newer version', () => {
   assert.equal(latestStatus('v1.0.0', 'b'.repeat(40), old, {}).label, 'Waiting for rebuild', 'same version, moved')
   assert.equal(latestStatus('v1.0.0', sha, [], {}).label, 'Tags only')
 })
+test('a late check shows a warning', () => {
+  const script = readFileSync(join(import.meta.dirname, 'late.js'), 'utf8')
+  const noticeAfter = (minutes: number) => {
+    const notice = { dataset: { checked: new Date(Date.now() - minutes * 60_000).toISOString() }, hidden: true, textContent: '' }
+    runInNewContext(script, { document: { getElementById: () => notice } })
+    return notice
+  }
+  assert.equal(noticeAfter(0).hidden, true)
+  assert.equal(noticeAfter(119).hidden, true)
+  assert.equal(noticeAfter(121).hidden, false)
+  assert.match(noticeAfter(121).textContent, /was 2 hours ago/)
+  assert.match(noticeAfter(47 * 60 + 1).textContent, /was 47 hours ago/)
+  assert.match(noticeAfter(73 * 60).textContent, /was 3 days ago/)
+})
 test('names from strangers cannot add code to the page', () => {
   const dir = mkdtempSync(join(tmpdir(), 'page-'))
   try {
@@ -43,6 +58,7 @@ test('names from strangers cannot add code to the page', () => {
     execFileSync(process.execPath, [join(import.meta.dirname, 'build.ts'), join(dir, 'out'), dir])
     const pages = ['index.html', 'a/o__r.html', 'a/o__quiet.html'].map((f) => readFileSync(join(dir, 'out', f), 'utf8'))
     for (const p of pages) assert.ok(!p.includes('<script>') && !p.includes(evil))
+    for (const p of pages) assert.match(p, /id="late" data-checked="2026-12-30T00:00:00Z" hidden/)
     assert.match(pages[1], /1 version moved/)
     assert.match(pages[1], /Under review/)
     assert.match(pages[2], /haven’t been able to reach/)

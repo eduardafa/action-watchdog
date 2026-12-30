@@ -1,5 +1,3 @@
-// Writes the public page as plain HTML. Usage: node page/build.ts OUTDIR [ROOT]
-// LAST_CHECK is when the tag check last succeeded, because quiet checks aren't committed.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { type Result, newest } from '../rebuild/release.ts'
@@ -12,7 +10,6 @@ const SOURCE = 'https://github.com/eduardafa/action-watchdog'
 const WATCHING_SINCE = '2026-12-29'
 const read = (f: string) => JSON.parse(readFileSync(join(root, f), 'utf8'))
 
-// Tag and file names come from strangers, so everything goes through here before it reaches the page.
 const h = (s: unknown) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)
 const url = (s: string) => s.split('/').map(encodeURIComponent).join('/')
 const github = (repo: string, sha: string) => `<a class="mono" href="https://github.com/${url(repo)}/commit/${h(sha)}">${h(sha.slice(0, 8))}</a>`
@@ -36,6 +33,8 @@ const newestFirst = (a: string, b: string) => {
   return a < b ? -1 : 1
 }
 
+const lateNotice = `<p class="notice" id="late" data-checked="${h(lastCheck)}" hidden></p>`
+
 const page = (title: string, body: string, up = '') => `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -53,6 +52,7 @@ const page = (title: string, body: string, up = '') => `<!DOCTYPE html>
 ${body}
 </main>
 <footer><p>A match means the compiled file really comes from the published source. It doesn’t mean the action is safe: the source itself, its dependencies, and anything it downloads while running aren’t checked.</p></footer>
+<script src="${up}late.js"></script>
 </body>
 </html>
 `
@@ -65,7 +65,6 @@ const repos = watched.filter((r) => state.repos[r]).map((repo, rank) => {
   return { repo, rank, events: mine, results: all, tags: tagStatus(mine), code: latestStatus(latest, latest && tags[latest], all, notes), file: `${repo.replace('/', '__')}.html`, down: state.unreachable[repo] as string | undefined }
 })
 type Row = (typeof repos)[number]
-// What needs a look comes first, then the most used.
 const urgency = (r: Row) => (r.tags.tone === 'bad' ? 0 : r.tags.tone === 'look' || r.code.label === 'Under review' ? 1 : 2)
 const rows = [...repos].sort((a, b) => urgency(a) - urgency(b) || a.rank - b.rank)
 
@@ -73,7 +72,8 @@ const moved = repos.filter((r) => r.tags.tone === 'bad').length
 const rebuilt = repos.filter((r) => r.results.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
-<p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We check ${repos.length} widely used projects every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
+<p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${repos.length} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
+${lateNotice}
 <dl class="totals">
 <div><dt>Projects with a moved version</dt><dd class="${moved ? 'bad' : ''}">${moved} <small>of ${repos.length}</small></dd></div>
 <div><dt>Match their source exactly</dt><dd>${matching} <small>of ${rebuilt.length} rebuilt</small></dd></div>
@@ -95,7 +95,7 @@ ${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file)
 <dt>Matches except formatting</dt><dd>Only line endings, line order or embedded package details differ.</dd>
 <dt>Under review</dt><dd>Our build came out different and nobody has looked yet. It isn’t an accusation: different tool versions are the usual cause.</dd>
 <dt>Explained</dt><dd>It differs, and we know why.</dd>
-<dt>Waiting for rebuild</dt><dd>There is a newer version we haven’t rebuilt yet. We catch up every hour.</dd>
+<dt>Waiting for rebuild</dt><dd>There is a newer version we haven’t rebuilt yet. The next rebuild run picks it up.</dd>
 <dt>Tags only</dt><dd>We watch its versions but don’t rebuild it. Many of these have no compiled file.</dd>
 </dl>
 <p>We can only see changes made after ${day(WATCHING_SINCE)}, when we started.</p>
@@ -116,6 +116,7 @@ function detail(r: Row): string {
 <h1 class="name">${h(r.repo)}</h1>
 <p><a href="https://github.com/${url(r.repo)}">View on GitHub</a></p>
 ${r.down ? `<p class="notice">We haven’t been able to reach this project since ${when(r.down)}. What follows may be out of date.</p>` : ''}
+${lateNotice}
 <div class="pair">
 <section><h2>Versions</h2>${more(r.tags)}<p class="quiet">Last check: ${when(lastCheck)}</p></section>
 <section><h2>Compiled code</h2>${more(r.code)}${r.results[0] ? `<p class="quiet"><span class="mono">${h(r.results[0].tag)}</span>, rebuilt ${when(r.results[0].checked)}</p>` : ''}</section>
@@ -136,5 +137,5 @@ rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, 'a'), { recursive: true })
 writeFileSync(join(out, 'index.html'), index)
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
-for (const f of ['style.css', 'search.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
+for (const f of ['style.css', 'search.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
 console.log(`${repos.length} actions, ${moved} with moved versions, ${matching} of ${rebuilt.length} match`)

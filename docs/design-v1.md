@@ -105,7 +105,7 @@ past releases fall there.
 | Risk | Plan |
 |---|---|
 | Ubuntu 24.04 can block `bwrap` | test first in milestone 2; load its AppArmor profile, or use Docker |
-| GitHub delays or drops scheduled runs | show the last check time; run away from the top of the hour |
+| GitHub delays or drops scheduled runs | show the last check time, and a warning once it is two hours old; run away from the top of the hour |
 | Schedules stop after 60 days without repository activity | commit the check time daily |
 | Too many false alarms | no alerts until milestone 1's numbers are in |
 | Reviews pile up | "Under review" is an honest status; fix the most common causes first |
