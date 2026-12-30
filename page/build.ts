@@ -73,13 +73,13 @@ type Row = (typeof repos)[number]
 const urgency = (r: Row) => (r.tags.tone === 'bad' ? 0 : r.tags.tone === 'look' || r.code.label === 'Under review' ? 1 : 2)
 const rows = [...repos].sort((a, b) => urgency(a) - urgency(b) || a.rank - b.rank)
 
-const replayFile = join(root, 'replay/result.json')
+const replayFile = join(root, 'replay/results.json')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
 const rebuilt = repos.filter((r) => r.results.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
 <p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${repos.length} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
-${existsSync(replayFile) ? '<ul class="more"><li><a href="replay.html">See it catch a replay of the tj-actions attack</a></li><li><a href="releases.html">What we learned from rebuilding past releases</a></li></ul>' : ''}
+${existsSync(replayFile) ? '<ul class="more"><li><a href="replay.html">See how it handles replays of six real attacks</a></li><li><a href="releases.html">What we learned from rebuilding past releases</a></li></ul>' : ''}
 ${lateNotice}
 <dl class="totals">
 <div><dt>Projects with a moved version</dt><dd class="${moved ? 'bad' : ''}">${moved} <small>of ${repos.length}</small></dd></div>
@@ -145,7 +145,7 @@ rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, 'a'), { recursive: true })
 writeFileSync(join(out, 'index.html'), index)
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
-if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying the tj-actions attack · Action Watchdog', replayBody(read('replay/result.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE })))
+if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying real attacks · Action Watchdog', replayBody(read('replay/results.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE, watched })))
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
 for (const f of ['style.css', 'search.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
 console.log(`${repos.length} actions, ${moved} with moved versions, ${matching} of ${rebuilt.length} match`)

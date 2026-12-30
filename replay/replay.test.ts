@@ -2,12 +2,13 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { test } from 'node:test'
-import { replay } from './replay.ts'
+import { cases, replay } from './replay.ts'
 
-test('the tj-actions attack is caught, exactly as the page says', async () => {
-  const result = await replay()
-  assert.deepEqual(result, JSON.parse(readFileSync(join(import.meta.dirname, 'result.json'), 'utf8')))
-  assert.deepEqual(result.before, { alerts: 0, reviews: 0, normal: 0 })
-  assert.ok(result.attack.alerts > 0)
-  assert.equal(result.attack.alerts + result.attack.normal, result.tags)
+const published = JSON.parse(readFileSync(join(import.meta.dirname, 'results.json'), 'utf8'))
+test('the page covers every case', () => assert.deepEqual(published.map((r: any) => r.repo), cases.map((c) => c.repo)))
+for (const [i, attack] of cases.entries()) test(`${attack.repo}: the replay still gives the published result`, async () => {
+  const result = await replay(attack)
+  assert.deepEqual(JSON.parse(JSON.stringify(result)), published[i])
+  assert.deepEqual(result.quiet, { alerts: 0, reviews: 0, normal: 0 })
+  assert.equal(result.first.alerts, result.versionsMoved, 'one alert for each moved version')
 })
