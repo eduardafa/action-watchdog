@@ -1,4 +1,5 @@
 import { CheckError, commitOfTagRecord, download } from './load.js'
+import { LOCK_FILE, lockedCommit, readLock } from './lock.js'
 import { findUses, findUsesInAction } from './uses.js'
 
 export const MOST_LEVELS = 10
@@ -15,7 +16,7 @@ const cleanPath = (path = '') => path.replace(/^(?:\.\/+)+|^\.$|\/+$/g, '')
 const nameOf = ({ repo, path, ref }) => `${repo}${path && `/${path}`}@${ref}`
 const keyOf = ({ repo, path, ref }) => `${repo.toLowerCase()}/${path}@${ref}`
 
-export const canChange = ({ pin }) => pin !== undefined && pin !== 'commit' && pin !== 'digest'
+export const canChange = ({ pin, lock }) => lock !== 'locked' && pin !== undefined && pin !== 'commit' && pin !== 'digest'
 
 function takeTurns(most) {
   let free = most
@@ -60,19 +61,29 @@ function resolve(use, file, folders, visited) {
   return onTheMachine(use.path, folders, visited)
 }
 
-function resolveAll(uses, file, inherited, visited) {
+function applyLock(found, pins, foundInGuess) {
+  if (!pins) return found
+  const { use, target } = found
+  if (use.kind !== 'action') return canChange(use) ? { ...found, lock: 'not covered' } : found
+  const commit = lockedCommit(pins.commits, use)
+  if (commit) return { ...found, target: { ...target, ref: commit }, lock: 'locked' }
+  return foundInGuess ? found : { ...found, lock: 'missing' }
+}
+
+function resolveAll(uses, { file, folders: inherited, pins, foundInGuess }, visited) {
   const byJob = new Map()
   return uses.map((use) => {
     const folders = byJob.get(use.job) ?? inherited
     if (use.checkout) byJob.set(use.job, [...folders, folderOf(use.checkout, visited)])
-    return { use, folders, ...resolve(use, file, folders, visited) }
+    return { pins, ...applyLock({ use, folders, ...resolve(use, file, folders, visited) }, pins, foundInGuess) }
   })
 }
 
-function opener(visited) {
+function opener(visited, hasLock) {
   const inTurn = takeTurns(AT_ONCE)
   const files = new Map()
   const tagRecords = new Map()
+  const locks = new Map()
   let stopped
 
   const get = async (repo, ref, path) => {
@@ -133,29 +144,53 @@ function opener(visited) {
     }
     return files.get(key)
   }
-  return { open, files }
+
+  const readLockAt = async (repo, ref) => {
+    const own = repo === visited && ref === 'HEAD'
+    if (own && !hasLock) return { workflows: new Map(), problems: [] }
+    const { text, missing, notFound } = await inTurn(() => get(repo, ref, LOCK_FILE))
+    if (notFound && !own) return { workflows: new Map(), problems: [] }
+    const { workflows, problem } = missing ? { workflows: new Map(), problem: missing } : readLock(text)
+    const where = own ? { workflow: 'actions.lock' } : { action: nameOf({ repo, ref, path: LOCK_FILE }) }
+    return { workflows, problems: problem ? [{ ...where, what: `we could not use this lock file, so we looked at tags instead: ${problem}` }] : [] }
+  }
+
+  const pinsFor = async (file) => {
+    const key = `${file.repo.toLowerCase()}@${file.ref}`
+    if (!locks.has(key)) locks.set(key, readLockAt(file.repo, file.ref))
+    const commits = (await locks.get(key)).workflows.get(file.path)
+    return commits && { id: keyOf(file), commits }
+  }
+  return { open, files, pinsFor, locks }
 }
 
-async function lookInside(start, visited, open) {
+async function lookInside(start, visited, { open, pinsFor }) {
   const inside = []
   const seen = new Set()
   let level = [{ ...start, path: [start.use.written], above: [] }]
   const top = await open(start.target)
   for (let depth = 1; level.length; depth++) {
     const next = []
-    const opened = await Promise.all(level.map((item) => open(item.target)))
+    const opened = await Promise.all(level.map(async (item) => {
+      const { uses, commit } = await open(item.target)
+      const file = { ...item.target, ref: commit ?? item.target.ref }
+      const pins = uses.length && item.use.kind.endsWith('workflow') ? await pinsFor(file) : item.pins
+      const foundInGuess = Boolean(item.unsure || item.foundInGuess)
+      return { uses, foundInGuess, context: { file, folders: item.folders, pins, foundInGuess } }
+    }))
     for (const [index, item] of level.entries()) {
       const above = [...item.above, keyOf(item.target)]
-      for (const found of resolveAll(opened[index].uses, { ...item.target, ref: opened[index].commit ?? item.target.ref }, item.folders, visited)) {
-        const { use, target, folders, unsure } = found
-        const entry = { ...use, path: item.path, ...(target && { target }), ...(unsure && { unsure }) }
+      const { uses, foundInGuess, context } = opened[index]
+      for (const found of resolveAll(uses, context, visited)) {
+        const { use, target, folders, unsure, lock, pins } = found
+        const entry = { ...use, path: item.path, ...(target && { target }), ...(unsure && { unsure }), ...(lock && { lock }) }
         inside.push(entry)
         if (!target) continue
         const key = keyOf(target)
-        const place = `${key} ${JSON.stringify(folders)}`
+        const place = `${key} ${JSON.stringify(folders)} ${pins?.id} ${foundInGuess}`
         if (above.includes(key)) entry.stopped = 'it uses itself, so this never ends'
         else if (depth >= MOST_LEVELS) entry.stopped = `it is more than ${MOST_LEVELS} levels deep`
-        else if (!seen.has(place)) next.push({ ...found, path: [...item.path, use.written], above })
+        else if (!seen.has(place)) next.push({ ...found, foundInGuess, path: [...item.path, use.written], above })
         seen.add(place)
       }
     }
@@ -170,16 +205,33 @@ async function lookInside(start, visited, open) {
   return { inside, ...(using && { using }), ...(commit && { commit }), ...(readyMadeImage && { readyMadeImage }), ...(missing && { stopped: missing }) }
 }
 
-export async function followUses({ repo, workflows, uses, problems }) {
-  const { open, files } = opener(repo)
+function missingFromLock(uses) {
+  const found = new Map()
+  for (const use of uses) {
+    for (const part of [use, ...use.inside]) {
+      if (part.lock !== 'missing') continue
+      const trail = part.path ? `, used inside ${part.path.at(-1)}` : ''
+      const what = `the lock file does not list ${part.written}${trail}, so GitHub refuses to run it`
+      const key = `${use.workflow} ${what}`
+      if (!found.has(key)) found.set(key, { workflow: use.workflow, line: use.line, what })
+    }
+  }
+  return [...found.values()]
+}
+
+export async function followUses({ repo, workflows, uses, problems, hasLock }) {
+  const { open, files, pinsFor, locks } = opener(repo, hasLock)
   const jobs = Map.groupBy(uses, (use) => use.workflow)
-  const starts = [...jobs].flatMap(([workflow, own]) => resolveAll(own, { repo, ref: 'HEAD', path: `${WORKFLOWS}${workflow}` }, [], repo))
+  const starts = (await Promise.all([...jobs].map(async ([workflow, own]) => {
+    const file = { repo, ref: 'HEAD', path: `${WORKFLOWS}${workflow}` }
+    return resolveAll(own, { file, folders: [], pins: await pinsFor(file) }, repo)
+  }))).flat()
   const answers = new Map()
   const more = []
 
   const followed = await Promise.all(starts.map(async (start) => {
-    const { use, target, unsure, folders } = start
-    const result = { ...use, ...(target && { target }), ...(unsure && { unsure }), inside: [] }
+    const { use, target, unsure, folders, lock, pins } = start
+    const result = { ...use, ...(target && { target }), ...(unsure && { unsure }), ...(lock && { lock }), inside: [] }
     if (use.kind === 'local workflow') {
       const name = use.path.slice(WORKFLOWS.length)
       if (workflows.includes(name)) return result
@@ -187,12 +239,13 @@ export async function followUses({ repo, workflows, uses, problems }) {
       return { ...result, stopped: 'this workflow does not exist' }
     }
     if (!target) return result
-    const key = `${keyOf(target)} ${JSON.stringify(folders)}`
-    if (!answers.has(key)) answers.set(key, lookInside(start, repo, open))
+    const key = `${keyOf(target)} ${JSON.stringify(folders)} ${pins?.id}`
+    if (!answers.has(key)) answers.set(key, lookInside(start, repo, { open, pinsFor }))
     return { ...result, ...(await answers.get(key)) }
   }))
 
-  const read = await Promise.all(files.values())
+  const read = await Promise.all([...files.values(), ...locks.values()])
+  more.push(...missingFromLock(followed))
   if (files.size >= MOST_OPENED) more.push({ what: `only the first ${MOST_OPENED} actions were opened` })
   return { uses: followed, opened: files.size, problems: [...problems, ...more, ...read.flatMap((file) => file.problems)] }
 }

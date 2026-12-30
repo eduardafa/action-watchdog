@@ -1,4 +1,5 @@
 import { findJobs } from './jobs.js'
+import { LOCK_FILE } from './lock.js'
 import { findUses } from './uses.js'
 
 export const MOST_FILES = 300
@@ -114,5 +115,6 @@ export async function loadWorkflows(repo) {
     const found = findJobs(entry.name, text)
     return { uses, jobs: found.jobs, problems: [...problems, ...found.problems] }
   })
-  return { repo, files: read.length, workflows: found.map((entry) => entry.name), uses: read.flatMap((r) => r.uses), jobs: read.flatMap((r) => r.jobs), problems: [...problems, ...read.flatMap((r) => r.problems)] }
+  const hasLock = listing.some((entry) => `${FOLDER}/${entry.name}` === LOCK_FILE)
+  return { repo, hasLock, files: read.length, workflows: found.map((entry) => entry.name), uses: read.flatMap((r) => r.uses), jobs: read.flatMap((r) => r.jobs), problems: [...problems, ...read.flatMap((r) => r.problems)] }
 }

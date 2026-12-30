@@ -76,7 +76,8 @@ Everything runs **in the visitor's browser**. We never learn which repository wa
 1. List the workflow files: one GitHub API request.
 2. Download them, and `actions.lock` if there is one, from `raw.githubusercontent.com`.
 3. Find every `uses:`. For each action, download its `action.yml` and follow what it uses.
-4. For a workflow covered by the lock file, use the locked commit instead of the tag.
+4. For a workflow covered by the lock file, use the locked commit instead of the tag. The rules are in
+   [decision 0019](decisions/0019-lock-files.md).
 5. Load our results for those projects only, from one small file per project on our page.
 
 Tested on 2026-12-30: both GitHub addresses accept requests from a web page. The API allows 60 an hour per visitor, and
