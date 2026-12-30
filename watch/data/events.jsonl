@@ -1,2 +1,7 @@
 {"time":"2026-12-30T03:34:27.443Z","repo":"peter-evans/create-or-update-comment","tag":"v5","what":"moved","kind":"short","level":"info","from":"ee1792e7f5fa94c6de14b15cce9615664734c35d","to":"e9ce7558a3004160b6faead2e02f5b034f67f4ce"}
 {"time":"2026-12-30T03:34:27.443Z","repo":"peter-evans/create-or-update-comment","tag":"v5.0.2","what":"new","kind":"version","level":"info","to":"e9ce7558a3004160b6faead2e02f5b034f67f4ce"}
+{"time":"2026-12-30T11:59:13.468Z","repo":"checkmarx/ast-github-action","tag":"2.3.50","what":"new","kind":"version","level":"info","to":"9045488ad78b5c66d90de0a6e8cb0249c987efa1"}
+{"time":"2026-12-30T11:59:13.468Z","repo":"kentaro-m/auto-assign-action","tag":"v2.0.3","what":"new","kind":"version","level":"info","to":"fff4f6d82f5bbbffbd8e8bbdf0ce647976915e30"}
+{"time":"2026-12-30T11:59:13.468Z","repo":"kentaro-m/auto-assign-action","tag":"v2.0.4","what":"new","kind":"version","level":"info","to":"eef500d62116b923aa923a578719182044a71bd2"}
+{"time":"2026-12-30T11:59:13.468Z","repo":"nanasess/setup-chromedriver","tag":"v3","what":"moved","kind":"short","level":"info","from":"7e553dedcb968f1fde07d1566c39f3f97ea60b5b","to":"59d701a33c3333f6537b49f7ae554dc1bf4e8893"}
+{"time":"2026-12-30T11:59:13.468Z","repo":"nanasess/setup-chromedriver","tag":"v3.2.0","what":"new","kind":"version","level":"info","to":"59d701a33c3333f6537b49f7ae554dc1bf4e8893"}
