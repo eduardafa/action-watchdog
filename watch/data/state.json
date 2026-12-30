@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29T21:56:14.768Z",
+ "checked": "2026-12-30T03:34:27.443Z",
  "unreachable": {},
  "repos": {
   "Azure/static-web-apps-deploy": {
@@ -5084,9 +5084,10 @@
     "v3.1.0": "23ff15729ef2fc348714a3bb66d2f655ca9066f2",
     "v4": "71345be0265236311c031f5c7866368bd1eff043",
     "v4.0.0": "71345be0265236311c031f5c7866368bd1eff043",
-    "v5": "ee1792e7f5fa94c6de14b15cce9615664734c35d",
+    "v5": "e9ce7558a3004160b6faead2e02f5b034f67f4ce",
     "v5.0.0": "e8674b075228eee787fea43ef493e45ece1004c9",
-    "v5.0.1": "ee1792e7f5fa94c6de14b15cce9615664734c35d"
+    "v5.0.1": "ee1792e7f5fa94c6de14b15cce9615664734c35d",
+    "v5.0.2": "e9ce7558a3004160b6faead2e02f5b034f67f4ce"
    },
    "waiting": {},
    "deleted": {}
