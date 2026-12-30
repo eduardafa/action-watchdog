@@ -1,6 +1,6 @@
 # Version 2 design
 
-Status: approved on 2026-12-30. Finding every action, and following actions inside them, is built (`check/`).
+Status: approved on 2026-12-30. Finding every action, following actions inside them and the verdict for each are built (`check/`).
 
 ## What it does
 Version 1 answers "is this action OK?" Version 2 answers it for your whole repository. Paste a public GitHub repository,
@@ -45,6 +45,10 @@ The numbers in this example are invented. Each result has a link to share, and t
 | Nothing to rebuild | no compiled file, so the code you can read is the code that runs |
 | Commit not recognised | we watch the project, but this commit isn't one of its versions |
 | Not watched | we don't know this project |
+| Part of this repository | your own code |
+| Container image | we don't check images |
+| Depends on the running job | which code runs is only decided then |
+| Could not check | our record didn't load |
 
 Rules:
 - A result only speaks for the exact commit, never for a newer version.

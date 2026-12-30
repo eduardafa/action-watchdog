@@ -142,6 +142,7 @@ export function findUsesInAction(action, text) {
   const { uses, problems, problem, root, get, textOf, lineOf, readSteps, reportUnknownPlaces } = openYaml({ action }, text)
   const runs = isMap(root) ? get(root, 'runs') : undefined
   const using = textOf(runs, 'using')?.toLowerCase()
+  let readyMadeImage = false
   if (using === 'composite') {
     const steps = get(runs, 'steps')
     if (isSeq(steps)) readSteps(steps, 'this action', {})
@@ -150,6 +151,7 @@ export function findUsesInAction(action, text) {
     const image = textOf(runs, 'image')
     if (!image) problem('this action does not say which image it runs')
     else if (/^docker:/i.test(image)) {
+      readyMadeImage = true
       const written = image.replace(/^docker:/i, 'docker:')
       const parsed = parseUses(written)
       if (parsed) uses.push({ action, line: lineOf(get(runs, 'image')), written, ...parsed })
@@ -157,5 +159,5 @@ export function findUsesInAction(action, text) {
     }
   } else if (!/^node\d+$/.test(using ?? '') && !textOf(runs, 'plugin')) problem(`this action runs in a way we don't know: ${using ?? 'it does not say how'}`)
   reportUnknownPlaces()
-  return { using: using ?? (textOf(runs, 'plugin') && 'built into GitHub'), uses, problems }
+  return { using: using ?? (textOf(runs, 'plugin') && 'built into GitHub'), ...(readyMadeImage && { readyMadeImage }), uses, problems }
 }

@@ -18,3 +18,4 @@
 | [0014](0014-version-2.md) | Version 2 |
 | [0015](0015-reading-workflows.md) | Reading workflows |
 | [0016](0016-following-actions.md) | Following actions inside other actions |
+| [0017](0017-verdicts.md) | A verdict for each action |

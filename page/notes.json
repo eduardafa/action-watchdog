@@ -9,5 +9,30 @@
   },
   "education/autograding@8a95faf71250cf7b1a6879a63cbe82ffb0aac7f4": {
     "text": "One line differs, in how the uuid package writes an ID. The project’s lock file asks for uuid 9.0.1, but the released file contains the line from uuid 9.0.0, so it was probably built with an out-of-date install."
+  },
+  "r-lib/actions/setup-r@473c68190595b311a74f208fba61a8d8c0d4c247": {
+    "text": "The compiled file was edited by hand, in a change that says so.",
+    "link": "https://github.com/r-lib/actions/pull/953"
+  },
+  "r-lib/actions/setup-r@14a7e741c1cb130261263aa1593718ba42cf443b": {
+    "text": "The compiled file was edited by hand, in a change that says so.",
+    "link": "https://github.com/r-lib/actions/pull/953"
+  },
+  "r-lib/actions/setup-r@bd49c52ffe281809afa6f0fecbf37483c5dd0b93": {
+    "text": "The compiled file was edited by hand, in a change that says so.",
+    "link": "https://github.com/r-lib/actions/pull/953"
+  },
+  "r-lib/actions/setup-r@6f6e5bc62fba3a704f74e7ad7ef7676c5c6a2590": {
+    "text": "The compiled file was edited by hand, in a change that says so.",
+    "link": "https://github.com/r-lib/actions/pull/953"
+  },
+  "azure/login@f5d393ae46f8fde4be8b75f32e3fc50e654ad0ca": {
+    "text": "The source reports itself as v3, but the compiled file still says v2. It only affects usage statistics."
+  },
+  "actions/create-release@e9dc4ac22d57910765258fb6b199b62bfe0174da": {
+    "text": "It contains an older version of GitHub’s own @octokit/rest library than its lock file asks for. The likely cause is a build on a computer with old packages installed."
+  },
+  "peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1": {
+    "text": "One statement is laid out on one line instead of three."
   }
 }

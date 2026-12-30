@@ -162,11 +162,12 @@ async function lookInside(start, visited, open) {
     level = next
   }
   for (const entry of inside.filter((e) => e.target && !e.stopped)) {
-    const { missing, commit } = await open(entry.target)
+    const { missing, commit, using, readyMadeImage } = await open(entry.target)
     if (missing) entry.stopped = missing
-    if (commit) entry.commit = commit
+    Object.assign(entry, commit && { commit }, using && { using }, readyMadeImage && { readyMadeImage })
   }
-  return { inside, using: top.using, commit: top.commit, stopped: top.missing }
+  const { using, commit, readyMadeImage, missing } = top
+  return { inside, ...(using && { using }), ...(commit && { commit }), ...(readyMadeImage && { readyMadeImage }), ...(missing && { stopped: missing }) }
 }
 
 export async function followUses({ repo, workflows, uses, problems }) {
@@ -188,8 +189,7 @@ export async function followUses({ repo, workflows, uses, problems }) {
     if (!target) return result
     const key = `${keyOf(target)} ${JSON.stringify(folders)}`
     if (!answers.has(key)) answers.set(key, lookInside(start, repo, open))
-    const { inside, using, commit, stopped } = await answers.get(key)
-    return { ...result, inside, ...(using && { using }), ...(commit && { commit }), ...(stopped && { stopped }) }
+    return { ...result, ...(await answers.get(key)) }
   }))
 
   const read = await Promise.all(files.values())

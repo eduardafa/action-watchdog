@@ -1,0 +1,6 @@
+{
+  "_": "Releases we first rebuilt with the wrong lock file. The original score in past-releases.json is kept. See docs/past-releases-results.md.",
+  "oven-sh/setup-bun@b7a1c7ccf290d58743029c4f6903da283811b979": "exact match",
+  "oven-sh/setup-bun@db6bcf6eb8d88a8aa03265b887ec7bd84d64cd68": "exact match",
+  "oven-sh/setup-bun@3d267786b128fe76c2f16a390aa2448b815359f3": "exact match"
+}

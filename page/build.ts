@@ -1,8 +1,9 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
-import { join } from 'node:path'
+import { dirname, join } from 'node:path'
 import { feed } from '../alerts/feed.ts'
 import { type Result, newest } from '../rebuild/release.ts'
 import { type Event, kindOf } from '../watch/rules.ts'
+import { attacksOn, recordFile, recordOf } from './records.ts'
 import { releasesBody } from './releases.ts'
 import { replayBody } from './replay.ts'
 import { type Status, codeStatus, latestStatus, tagStatus } from './status.ts'
@@ -152,4 +153,18 @@ for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
 if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying real attacks · Action Watchdog', replayBody(read('replay/results.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE, watched })))
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
 for (const f of ['style.css', 'search.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
+const optional = (f: string, otherwise: any) => (existsSync(join(root, f)) ? read(f) : otherwise)
+const cases = optional('replay/cases.json', [])
+const known = { results, past: optional('data/past-releases.json', []), corrections: optional('data/corrections.json', {}), notes }
+const records = [
+  ...repos.map((r) => recordOf(r.repo, state.repos[r.repo], r.events, known, cases, r.down)),
+  ...cases.filter((c: any) => !state.repos[c.repo]).map((c: any) => ({ repo: c.repo, watched: false, attacks: attacksOn(c.repo, cases) })),
+]
+for (const record of records) {
+  const file = join(out, 'known', recordFile(record.repo))
+  mkdirSync(dirname(file), { recursive: true })
+  writeFileSync(file, JSON.stringify(record))
+}
+const newNames = Object.entries(renamed).filter(([old]) => state.repos[old]).map(([old, now]) => [now.toLowerCase(), recordFile(old)])
+writeFileSync(join(out, 'known/index.json'), JSON.stringify({ checked: lastCheck, projects: Object.fromEntries([...newNames, ...records.map((r) => [r.repo.toLowerCase(), recordFile(r.repo)])]) }))
 console.log(`${repos.length} actions, ${moved} with moved versions, ${matching} of ${rebuilt.length} match`)
