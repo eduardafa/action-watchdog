@@ -6,7 +6,7 @@ on:
     types: [completed]
   push:
     branches: [main]
-    paths: ['page/**', 'replay/**', 'data/past-releases.json', '.github/workflows/page.yml']
+    paths: ['page/**', 'alerts/**', 'replay/**', 'data/past-releases.json', '.github/workflows/page.yml']
   workflow_dispatch:
 permissions: {}
 concurrency:

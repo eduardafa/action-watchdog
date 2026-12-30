@@ -14,3 +14,4 @@
 | [0010](0010-more-attack-replays.md) | Six attack replays instead of one |
 | [0011](0011-thousand-projects.md) | Watch 1,000 projects |
 | [0012](0012-readme.md) | The README |
+| [0013](0013-alerts.md) | Alerts |

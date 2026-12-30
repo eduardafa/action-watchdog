@@ -1,5 +1,6 @@
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { feed } from '../alerts/feed.ts'
 import { type Result, newest } from '../rebuild/release.ts'
 import { type Event, kindOf } from '../watch/rules.ts'
 import { releasesBody } from './releases.ts'
@@ -49,10 +50,11 @@ const page = (title: string, body: string, up = '') => `<!DOCTYPE html>
 <meta name="description" content="Checks whether popular GitHub Actions still run the code they were released with.">
 <title>${h(title)}</title>
 <link rel="icon" href="data:,">
+<link rel="alternate" type="application/rss+xml" title="Moved versions" href="${up}feed.xml">
 <link rel="stylesheet" href="${up}style.css">
 </head>
 <body>
-<header><a href="${up}index.html">Action Watchdog</a><a href="${SOURCE}">Code and data</a></header>
+<header><a href="${up}index.html">Action Watchdog</a><nav><a href="${up}feed.xml">Feed of moved versions</a><a href="${SOURCE}">Code and data</a></nav></header>
 <main>
 ${body}
 </main>
@@ -145,6 +147,7 @@ ${(x.files ?? []).map((f) => `<dl class="hash"><dt>File</dt><dd class="mono">${h
 rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, 'a'), { recursive: true })
 writeFileSync(join(out, 'index.html'), index)
+writeFileSync(join(out, 'feed.xml'), feed(events, h))
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
 if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying real attacks · Action Watchdog', replayBody(read('replay/results.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE, watched })))
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))

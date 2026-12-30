@@ -53,7 +53,6 @@ ${all.map((r) => `<tr><td><strong>${h(r.repo).replace('/', '/<wbr>')}</strong><b
 <ul>
 <li><strong>When we first ran these, we watched only two of the ${word(all.length)} projects.</strong> We now watch ${watchedToday === all.length ? `all ${word(all.length)}` : word(watchedToday)}, but adding past victims doesn’t show that we’d have been watching the next one.</li>
 <li>We knew the answers when we built this. An attack that works differently could still get past us.</li>
-<li>We don’t send alerts yet, so someone would have had to look at this site.</li>
 <li>The cleanup after an attack looks the same to us as the attack. Moving the versions back raises alerts too.</li>
 <li>We left out <span class="mono">actions-cool/issues-helper</span> and <span class="mono">actions-cool/maintain-one-comment</span>, attacked in May 2026. We found no record of where their tags pointed before.</li>
 </ul>

@@ -44,6 +44,9 @@ flowchart TD
     D --> P["Public page"]
 ```
 
+When a version moves, it goes into a [feed](https://eduardafa.github.io/action-watchdog/feed.xml) and opens an issue in this
+repository. See [alerts](docs/alerts.md).
+
 There is no server and no database. It runs on GitHub Actions, keeps its data in git and publishes with GitHub Pages. The code
 is TypeScript that Node runs directly, with no npm packages.
 
@@ -69,7 +72,6 @@ Every action this project uses is pinned to a full commit, for the reasons above
 - It can't see changes from before it started watching a project, or a tag that moves and moves back between two checks.
 - Only 50 projects are rebuilt. Many of the others have no compiled file.
 - A build could still download its own released file while dependencies install.
-- It doesn't send alerts yet. That's next.
 
 A mismatch isn't an accusation: different tool versions are the usual cause. If something looks suspicious, the maintainer and
 GitHub hear first, and details go public once they confirm or after 24 hours.
@@ -91,6 +93,7 @@ Rebuilding a release also needs Linux and `bwrap`.
 | `watch/` | Checks tags and decides which changes matter |
 | `rebuild/` | Builds releases from source and compares them |
 | `replay/` | Runs real attacks through the tag check |
+| `alerts/` | Tells people when a version moves |
 | `page/` | Makes the public page |
 | `timer/` | Optional outside timer for the hourly checks, not switched on |
 | `docs/` | [Design](docs/design-v1.md), [every decision and its alternatives](docs/decisions/README.md), and [the first experiment](docs/experiment-rules.md) |
