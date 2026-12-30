@@ -1,6 +1,6 @@
 # Version 2 design
 
-Status: proposed on 2026-12-30, waiting for approval.
+Status: approved on 2026-12-30. Finding every action in a repository's workflows is built (`check/`).
 
 ## What it does
 Version 1 answers "is this action OK?" Version 2 answers it for your whole repository. Paste a public GitHub repository,

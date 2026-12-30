@@ -93,6 +93,7 @@ Rebuilding a release also needs Linux and `bwrap`.
 | `watch/` | Checks tags and decides which changes matter |
 | `rebuild/` | Builds releases from source and compares them |
 | `replay/` | Runs real attacks through the tag check |
+| `check/` | Reads a repository's workflows, the first part of [version 2](docs/design-v2.md) |
 | `alerts/` | Tells people when a version moves |
 | `page/` | Makes the public page |
 | `timer/` | Optional outside timer for the hourly checks, not switched on |

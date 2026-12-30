@@ -1,6 +1,6 @@
 # 0014: Version 2
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-30
 
 | Decision | Options considered | Why |
