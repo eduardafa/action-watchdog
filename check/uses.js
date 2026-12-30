@@ -39,7 +39,7 @@ export function parseUses(text) {
   return { kind: WORKFLOW_FILE.test(path) ? 'workflow' : 'action', repo, path, ref, pin: pinOf(ref) }
 }
 
-function openYaml(where, text) {
+export function openYaml(where, text) {
   const lines = new LineCounter()
   const uses = []
   const problems = []

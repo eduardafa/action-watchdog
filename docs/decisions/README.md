@@ -19,3 +19,4 @@
 | [0015](0015-reading-workflows.md) | Reading workflows |
 | [0016](0016-following-actions.md) | Following actions inside other actions |
 | [0017](0017-verdicts.md) | A verdict for each action |
+| [0018](0018-job-reach.md) | What each job can reach |

@@ -1,3 +1,4 @@
+import { findJobs } from './jobs.js'
 import { findUses } from './uses.js'
 
 export const MOST_FILES = 300
@@ -104,11 +105,14 @@ export async function loadWorkflows(repo) {
   if (listing.length >= 1000) problems.push({ what: 'GitHub lists only the first 1,000 files in the workflows folder' })
 
   const read = await eachOf(found.slice(0, MOST_FILES), async (entry) => {
-    const skipped = (why) => ({ uses: [], problems: [{ workflow: entry.name, what: `this file was not read: ${why}` }] })
+    const skipped = (why) => ({ uses: [], jobs: [], problems: [{ workflow: entry.name, what: `this file was not read: ${why}` }] })
     if (entry.type !== 'file') return skipped('it is a link or a folder')
     if (entry.size > MOST_BYTES) return skipped('it is larger than 1 MB')
     const { text, missing } = await download(repo, 'HEAD', `${FOLDER}/${entry.name}`)
-    return missing ? skipped(missing) : findUses(entry.name, text)
+    if (missing) return skipped(missing)
+    const { uses, problems } = findUses(entry.name, text)
+    const found = findJobs(entry.name, text)
+    return { uses, jobs: found.jobs, problems: [...problems, ...found.problems] }
   })
-  return { repo, files: read.length, workflows: found.map((entry) => entry.name), uses: read.flatMap((r) => r.uses), problems: [...problems, ...read.flatMap((r) => r.problems)] }
+  return { repo, files: read.length, workflows: found.map((entry) => entry.name), uses: read.flatMap((r) => r.uses), jobs: read.flatMap((r) => r.jobs), problems: [...problems, ...read.flatMap((r) => r.problems)] }
 }

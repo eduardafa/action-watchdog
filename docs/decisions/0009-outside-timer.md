@@ -17,3 +17,8 @@
 
 **Consequences:** the key expires after at most a year and must be replaced by hand. The page's two-hour warning is the
 only alarm until alerts exist.
+
+## Update, 2026-12-30: we need it
+The rule (EDU-180) was to keep GitHub's schedule if at least 20 of 24 hourly checks ran, with no gap over 3 hours. By 16:59
+UTC it had started 2 of about 18, with a gap of 8 hours 25 minutes, so the rule can no longer be met. The Cloudflare timer
+will be switched on (EDU-181). GitHub's schedule stays as a backup.

@@ -1,6 +1,6 @@
 # Version 2 design
 
-Status: approved on 2026-12-30. Finding every action, following actions inside them and the verdict for each are built (`check/`).
+Status: approved on 2026-12-30. Finding every action, following actions inside them, the verdict for each and what each job can reach are built (`check/`).
 
 ## What it does
 Version 1 answers "is this action OK?" Version 2 answers it for your whole repository. Paste a public GitHub repository,
@@ -62,12 +62,13 @@ For each job, from its workflow file only:
 | We say | When |
 |---|---|
 | can request an OIDC token | `id-token: write` applies to the job |
-| can change this repository | a `write` permission applies to the job |
+| can change this repository | a `write` permission applies to the job; we list which |
 | uses secrets | the job names them; we list the names |
+| passes all secrets | it calls a workflow with `secrets: inherit` |
 | permissions not stated | they come from a setting we can't see, so we say so |
 
-An action runs with everything its job has, so every action in the job is shown with it. This shows exposure and doesn't
-stop an attack. For risky triggers and cache poisoning we link to [zizmor](https://github.com/zizmorcore/zizmor).
+An action runs with everything its job has, so every action in the job is shown with it. The exact rules are in
+[what a job can reach](job-reach.md). This shows exposure and doesn't stop an attack. For risky triggers and cache poisoning we link to [zizmor](https://github.com/zizmorcore/zizmor).
 
 ## How it works
 Everything runs **in the visitor's browser**. We never learn which repository was checked.
