@@ -15,6 +15,7 @@ Run the replay with `node replay/replay.ts`, and its rebuild half with `sh repla
 **Now:** building [version 1](docs/design-v1.md). The tag watcher in `watch/` works locally:
 `node watch/watch.ts` to check, `node --test watch/watch.test.ts` to test.
 `rebuild/` rebuilds new versions on GitHub; verdicts are in `rebuild/data/`.
+`timer/` starts the hourly runs [from Cloudflare](timer/README.md), because GitHub often skips them.
 `page/` makes the [public page](https://eduardafa.github.io/action-watchdog/): `node page/build.ts OUTDIR`.
 
 Run it with `node rebuild.ts WORKDIR`. It needs Linux, Node 24 or later, and `bwrap`.
