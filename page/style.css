@@ -45,6 +45,9 @@ main .number { text-align: right; font-variant-numeric: tabular-nums; }
 main .number:last-child { padding-right: 0; }
 .unit { display: none; }
 .pager { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.25rem 0; }
+.pager .pager { margin: 0; }
+#pager { gap: .75rem 1.5rem; }
+#jump input { width: 5rem; padding: .4rem .5rem; font: inherit; color: inherit; background: transparent; border: 1px solid var(--quiet); border-radius: 4px; }
 .pager button { min-width: 2.6rem; }
 .pager button:disabled { color: var(--quiet); border-color: var(--line); cursor: default; }
 .pager [aria-current] { background: var(--link); color: var(--bg); font-weight: 600; }
