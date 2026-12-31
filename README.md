@@ -97,7 +97,7 @@ Rebuilding a release also needs Linux and `bwrap`.
 | `usage/` | Which action versions 100 well-known repositories use, so that we rebuild those first. The rules are in [the plan](docs/usage-plan.md) |
 | `alerts/` | Tells people when a version moves |
 | `page/` | Makes the public page |
-| `timer/` | Optional outside timer for the hourly checks, not switched on |
+| `timer/` | Starts the hourly checks on time from Cloudflare, because GitHub skips many of its own |
 | `docs/` | [Design](docs/design-v1.md), [every decision and its alternatives](docs/decisions/README.md), and [the first experiment](docs/experiment-rules.md) |
 
 The scripts in the top folder belong to the first experiment. The rebuild service shares some of them.
