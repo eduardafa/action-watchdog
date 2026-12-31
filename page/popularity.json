@@ -1,0 +1,4018 @@
+{
+ "starsFrom": "2026-12-31",
+ "usedByFrom": "2026-12-31",
+ "repos": {
+  "actions/checkout": {
+   "stars": 9107,
+   "usedBy": 7938484
+  },
+  "actions/setup-node": {
+   "stars": 5053,
+   "usedBy": 2324186
+  },
+  "actions/upload-artifact": {
+   "stars": 4295,
+   "usedBy": 1533493
+  },
+  "actions/setup-python": {
+   "stars": 2268,
+   "usedBy": 1351430
+  },
+  "actions/deploy-pages": {
+   "stars": 975,
+   "usedBy": 967721
+  },
+  "actions/upload-pages-artifact": {
+   "stars": 543,
+   "usedBy": 949444
+  },
+  "actions/configure-pages": {
+   "stars": 259,
+   "usedBy": 780423
+  },
+  "actions/cache": {
+   "stars": 5638,
+   "usedBy": 762017
+  },
+  "actions/setup-java": {
+   "stars": 2049,
+   "usedBy": 636176
+  },
+  "actions/download-artifact": {
+   "stars": 1947,
+   "usedBy": 576351
+  },
+  "docker/login-action": {
+   "stars": 1522,
+   "usedBy": 541225
+  },
+  "docker/build-push-action": {
+   "stars": 5456,
+   "usedBy": 478258
+  },
+  "docker/setup-buildx-action": {
+   "stars": 1409,
+   "usedBy": 438413
+  },
+  "skills/action-update-step": {
+   "stars": 38,
+   "usedBy": 317091
+  },
+  "actions/setup-go": {
+   "stars": 1789,
+   "usedBy": 310866
+  },
+  "softprops/action-gh-release": {
+   "stars": 5816,
+   "usedBy": 309858
+  },
+  "github/codeql-action": {
+   "stars": 1698,
+   "usedBy": 277803
+  },
+  "actions/github-script": {
+   "stars": 5076,
+   "usedBy": 230054
+  },
+  "pnpm/action-setup": {
+   "stars": 1341,
+   "usedBy": 225816
+  },
+  "docker/metadata-action": {
+   "stars": 1168,
+   "usedBy": 217841
+  },
+  "codecov/codecov-action": {
+   "stars": 1723,
+   "usedBy": 215479
+  },
+  "JamesIves/github-pages-deploy-action": {
+   "stars": 4607,
+   "usedBy": 212242
+  },
+  "docker/setup-qemu-action": {
+   "stars": 607,
+   "usedBy": 208574
+  },
+  "ruby/setup-ruby": {
+   "stars": 1015,
+   "usedBy": 202039
+  },
+  "peaceiris/actions-gh-pages": {
+   "stars": 5378,
+   "usedBy": 198453
+  },
+  "actions/setup-dotnet": {
+   "stars": 1227,
+   "usedBy": 184829
+  },
+  "crazy-max/ghaction-github-pages": {
+   "stars": 541,
+   "usedBy": 155083
+  },
+  "Azure/static-web-apps-deploy": {
+   "stars": 169,
+   "usedBy": 153402
+  },
+  "dtolnay/rust-toolchain": {
+   "stars": 1617,
+   "usedBy": 148512
+  },
+  "skills/action-check-file": {
+   "stars": 9,
+   "usedBy": 130652
+  },
+  "pypa/gh-action-pypi-publish": {
+   "stars": 1203,
+   "usedBy": 123071
+  },
+  "aws-actions/configure-aws-credentials": {
+   "stars": 3040,
+   "usedBy": 120384
+  },
+  "actions/stale": {
+   "stars": 1747,
+   "usedBy": 117982
+  },
+  "gradle/actions": {
+   "stars": 361,
+   "usedBy": 110400
+  },
+  "astral-sh/setup-uv": {
+   "stars": 949,
+   "usedBy": 108346
+  },
+  "Swatinem/rust-cache": {
+   "stars": 2006,
+   "usedBy": 106580
+  },
+  "azure/webapps-deploy": {
+   "stars": 340,
+   "usedBy": 94723
+  },
+  "Platane/snk": {
+   "stars": 6249,
+   "usedBy": 92845
+  },
+  "peter-evans/create-pull-request": {
+   "stars": 2892,
+   "usedBy": 92483
+  },
+  "stefanzweifel/git-auto-commit-action": {
+   "stars": 2594,
+   "usedBy": 87567
+  },
+  "shivammathur/setup-php": {
+   "stars": 3287,
+   "usedBy": 86024
+  },
+  "actions/jekyll-build-pages": {
+   "stars": 120,
+   "usedBy": 84100
+  },
+  "appleboy/ssh-action": {
+   "stars": 6260,
+   "usedBy": 82543
+  },
+  "actions/create-release": {
+   "stars": 1384,
+   "usedBy": 82423
+  },
+  "education/autograding": {
+   "stars": 58,
+   "usedBy": 74557
+  },
+  "azure/login": {
+   "stars": 580,
+   "usedBy": 71105
+  },
+  "golangci/golangci-lint-action": {
+   "stars": 1458,
+   "usedBy": 70156
+  },
+  "subosito/flutter-action": {
+   "stars": 2628,
+   "usedBy": 68100
+  },
+  "actions/upload-release-asset": {
+   "stars": 718,
+   "usedBy": 65842
+  },
+  "skills/action-text-variables": {
+   "stars": 23,
+   "usedBy": 63496
+  },
+  "oven-sh/setup-bun": {
+   "stars": 743,
+   "usedBy": 61723
+  },
+  "ad-m/github-push-action": {
+   "stars": 1279,
+   "usedBy": 57147
+  },
+  "hashicorp/setup-terraform": {
+   "stars": 1599,
+   "usedBy": 56692
+  },
+  "actions-rs/toolchain": {
+   "stars": 606,
+   "usedBy": 56672
+  },
+  "actions/labeler": {
+   "stars": 2530,
+   "usedBy": 50463
+  },
+  "goreleaser/goreleaser-action": {
+   "stars": 1041,
+   "usedBy": 49976
+  },
+  "FirebaseExtended/action-hosting-deploy": {
+   "stars": 816,
+   "usedBy": 47723
+  },
+  "ncipollo/release-action": {
+   "stars": 1681,
+   "usedBy": 47034
+  },
+  "aws-actions/amazon-ecr-login": {
+   "stars": 1064,
+   "usedBy": 46073
+  },
+  "android-actions/setup-android": {
+   "stars": 313,
+   "usedBy": 44725
+  },
+  "peter-evans/repository-dispatch": {
+   "stars": 1222,
+   "usedBy": 43987
+  },
+  "aquasecurity/trivy-action": {
+   "stars": 1515,
+   "usedBy": 43860
+  },
+  "skills/action-keyphrase-checker": {
+   "stars": 10,
+   "usedBy": 38649
+  },
+  "r-lib/actions": {
+   "stars": 1070,
+   "usedBy": 38608
+  },
+  "sigstore/cosign-installer": {
+   "stars": 216,
+   "usedBy": 38332
+  },
+  "actions/dependency-review-action": {
+   "stars": 944,
+   "usedBy": 37090
+  },
+  "peter-evans/find-comment": {
+   "stars": 249,
+   "usedBy": 34205
+  },
+  "google-github-actions/auth": {
+   "stars": 1431,
+   "usedBy": 34175
+  },
+  "dorny/paths-filter": {
+   "stars": 3429,
+   "usedBy": 33607
+  },
+  "gradle/wrapper-validation-action": {
+   "stars": 276,
+   "usedBy": 32588
+  },
+  "taiki-e/install-action": {
+   "stars": 569,
+   "usedBy": 32551
+  },
+  "peaceiris/actions-hugo": {
+   "stars": 1576,
+   "usedBy": 31902
+  },
+  "microsoft/setup-msbuild": {
+   "stars": 402,
+   "usedBy": 31051
+  },
+  "actions/attest-build-provenance": {
+   "stars": 1068,
+   "usedBy": 30821
+  },
+  "amannn/action-semantic-pull-request": {
+   "stars": 1430,
+   "usedBy": 30802
+  },
+  "pre-commit/action": {
+   "stars": 570,
+   "usedBy": 30745
+  },
+  "foundry-rs/foundry-toolchain": {
+   "stars": 279,
+   "usedBy": 30665
+  },
+  "actions-rs/cargo": {
+   "stars": 644,
+   "usedBy": 30454
+  },
+  "actions/create-github-app-token": {
+   "stars": 950,
+   "usedBy": 30141
+  },
+  "gradle/gradle-build-action": {
+   "stars": 682,
+   "usedBy": 29765
+  },
+  "EndBug/add-and-commit": {
+   "stars": 1292,
+   "usedBy": 29517
+  },
+  "tj-actions/changed-files": {
+   "stars": 2740,
+   "usedBy": 29400
+  },
+  "bahmutov/npm-install": {
+   "stars": 672,
+   "usedBy": 28369
+  },
+  "peter-evans/create-or-update-comment": {
+   "stars": 939,
+   "usedBy": 27072
+  },
+  "GrantBirki/comment": {
+   "stars": 11,
+   "usedBy": 27064
+  },
+  "ossf/scorecard-action": {
+   "stars": 440,
+   "usedBy": 26920
+  },
+  "release-drafter/release-drafter": {
+   "stars": 3963,
+   "usedBy": 26446
+  },
+  "cypress-io/github-action": {
+   "stars": 1468,
+   "usedBy": 26342
+  },
+  "dependabot/fetch-metadata": {
+   "stars": 353,
+   "usedBy": 26084
+  },
+  "denoland/setup-deno": {
+   "stars": 335,
+   "usedBy": 26056
+  },
+  "google-github-actions/setup-gcloud": {
+   "stars": 1924,
+   "usedBy": 25537
+  },
+  "lycheeverse/lychee-action": {
+   "stars": 541,
+   "usedBy": 25387
+  },
+  "gitleaks/gitleaks-action": {
+   "stars": 712,
+   "usedBy": 25342
+  },
+  "tauri-apps/tauri-action": {
+   "stars": 1645,
+   "usedBy": 24728
+  },
+  "cloudflare/wrangler-action": {
+   "stars": 2052,
+   "usedBy": 24627
+  },
+  "azure/setup-helm": {
+   "stars": 194,
+   "usedBy": 24519
+  },
+  "googleapis/release-please-action": {
+   "stars": 2588,
+   "usedBy": 23993
+  },
+  "actions/first-interaction": {
+   "stars": 906,
+   "usedBy": 23906
+  },
+  "coverallsapp/github-action": {
+   "stars": 523,
+   "usedBy": 23773
+  },
+  "changesets/action": {
+   "stars": 1094,
+   "usedBy": 23553
+  },
+  "appleboy/scp-action": {
+   "stars": 1588,
+   "usedBy": 23109
+  },
+  "styfle/cancel-workflow-action": {
+   "stars": 985,
+   "usedBy": 22808
+  },
+  "svenstaro/upload-release-action": {
+   "stars": 723,
+   "usedBy": 21991
+  },
+  "cachix/install-nix-action": {
+   "stars": 718,
+   "usedBy": 21825
+  },
+  "anthropics/claude-code-action": {
+   "stars": 11321,
+   "usedBy": 21782
+  },
+  "dawidd6/action-download-artifact": {
+   "stars": 834,
+   "usedBy": 21645
+  },
+  "dessant/lock-threads": {
+   "stars": 335,
+   "usedBy": 20807
+  },
+  "conda-incubator/setup-miniconda": {
+   "stars": 446,
+   "usedBy": 20368
+  },
+  "webfactory/ssh-agent": {
+   "stars": 1490,
+   "usedBy": 20232
+  },
+  "browser-actions/setup-chrome": {
+   "stars": 230,
+   "usedBy": 20225
+  },
+  "thollander/actions-comment-pull-request": {
+   "stars": 392,
+   "usedBy": 19280
+  },
+  "ilammy/msvc-dev-cmd": {
+   "stars": 415,
+   "usedBy": 18557
+  },
+  "mxschmitt/action-tmate": {
+   "stars": 3596,
+   "usedBy": 18201
+  },
+  "github/super-linter": {
+   "stars": 160,
+   "usedBy": 18015
+  },
+  "acciojob/assignment-action": {
+   "stars": 0,
+   "usedBy": 17856
+  },
+  "reactivecircus/android-emulator-runner": {
+   "stars": 1329,
+   "usedBy": 17855
+  },
+  "withastro/action": {
+   "stars": 267,
+   "usedBy": 17514
+  },
+  "julia-actions/setup-julia": {
+   "stars": 109,
+   "usedBy": 17246
+  },
+  "andstor/file-existence-action": {
+   "stars": 127,
+   "usedBy": 17162
+  },
+  "SamKirkland/FTP-Deploy-Action": {
+   "stars": 5363,
+   "usedBy": 16874
+  },
+  "msys2/setup-msys2": {
+   "stars": 397,
+   "usedBy": 16614
+  },
+  "SonarSource/sonarcloud-github-action": {
+   "stars": 608,
+   "usedBy": 16509
+  },
+  "lowlighter/metrics": {
+   "stars": 17582,
+   "usedBy": 15766
+  },
+  "marocchino/sticky-pull-request-comment": {
+   "stars": 668,
+   "usedBy": 15527
+  },
+  "actions/setup-ruby": {
+   "stars": 189,
+   "usedBy": 15350
+  },
+  "hexlet/project-action": {
+   "stars": 1,
+   "usedBy": 15224
+  },
+  "TriPSs/conventional-changelog-action": {
+   "stars": 343,
+   "usedBy": 14803
+  },
+  "supercharge/mongodb-github-action": {
+   "stars": 248,
+   "usedBy": 14516
+  },
+  "akhileshns/heroku-deploy": {
+   "stars": 1007,
+   "usedBy": 14376
+  },
+  "JS-DevTools/npm-publish": {
+   "stars": 668,
+   "usedBy": 14321
+  },
+  "marvinpinto/action-automatic-releases": {
+   "stars": 772,
+   "usedBy": 13839
+  },
+  "superbrothers/close-pull-request": {
+   "stars": 49,
+   "usedBy": 13469
+  },
+  "JuliaRegistries/TagBot": {
+   "stars": 108,
+   "usedBy": 13277
+  },
+  "actions/add-to-project": {
+   "stars": 726,
+   "usedBy": 13190
+  },
+  "fjogeleit/yaml-update-action": {
+   "stars": 171,
+   "usedBy": 12962
+  },
+  "julia-actions/julia-buildpkg": {
+   "stars": 19,
+   "usedBy": 12795
+  },
+  "julia-actions/julia-runtest": {
+   "stars": 60,
+   "usedBy": 12788
+  },
+  "maxim-lobanov/setup-xcode": {
+   "stars": 398,
+   "usedBy": 12736
+  },
+  "slackapi/slack-github-action": {
+   "stars": 1369,
+   "usedBy": 12402
+  },
+  "gaurav-nelson/github-action-markdown-link-check": {
+   "stars": 419,
+   "usedBy": 12344
+  },
+  "CumulusDS/get-yaml-paths-action": {
+   "stars": 16,
+   "usedBy": 12217
+  },
+  "superfly/flyctl-actions": {
+   "stars": 315,
+   "usedBy": 12207
+  },
+  "dev-drprasad/delete-older-releases": {
+   "stars": 84,
+   "usedBy": 12192
+  },
+  "snok/install-poetry": {
+   "stars": 625,
+   "usedBy": 12143
+  },
+  "filipstefansson/uuid-action": {
+   "stars": 8,
+   "usedBy": 11843
+  },
+  "abozanona/pacman-contribution-graph": {
+   "stars": 278,
+   "usedBy": 11829
+  },
+  "kitabisa/docker-slim-action": {
+   "stars": 37,
+   "usedBy": 11797
+  },
+  "quarto-dev/quarto-actions": {
+   "stars": 293,
+   "usedBy": 11709
+  },
+  "benc-uk/workflow-dispatch": {
+   "stars": 404,
+   "usedBy": 11705
+  },
+  "Mattraks/delete-workflow-runs": {
+   "stars": 256,
+   "usedBy": 11413
+  },
+  "helm/kind-action": {
+   "stars": 385,
+   "usedBy": 11283
+  },
+  "EmbarkStudios/cargo-deny-action": {
+   "stars": 200,
+   "usedBy": 11190
+  },
+  "aws-actions/amazon-ecs-deploy-task-definition": {
+   "stars": 770,
+   "usedBy": 11095
+  },
+  "dart-lang/setup-dart": {
+   "stars": 225,
+   "usedBy": 11072
+  },
+  "erlef/setup-beam": {
+   "stars": 462,
+   "usedBy": 11071
+  },
+  "jdx/mise-action": {
+   "stars": 421,
+   "usedBy": 11057
+  },
+  "supabase/setup-cli": {
+   "stars": 216,
+   "usedBy": 11048
+  },
+  "hacs/action": {
+   "stars": 37,
+   "usedBy": 10941
+  },
+  "aws-actions/amazon-ecs-render-task-definition": {
+   "stars": 349,
+   "usedBy": 10713
+  },
+  "myactionway/lighthouse-badger-action": {
+   "stars": 25,
+   "usedBy": 10710
+  },
+  "yoshi389111/github-profile-3d-contrib": {
+   "stars": 1829,
+   "usedBy": 10632
+  },
+  "advanced-security/maven-dependency-submission-action": {
+   "stars": 62,
+   "usedBy": 10483
+  },
+  "wagoid/commitlint-github-action": {
+   "stars": 403,
+   "usedBy": 10366
+  },
+  "crazy-max/ghaction-import-gpg": {
+   "stars": 385,
+   "usedBy": 10069
+  },
+  "azure/setup-kubectl": {
+   "stars": 158,
+   "usedBy": 9860
+  },
+  "cycjimmy/semantic-release-action": {
+   "stars": 706,
+   "usedBy": 9855
+  },
+  "jlumbroso/free-disk-space": {
+   "stars": 753,
+   "usedBy": 9814
+  },
+  "peter-evans/dockerhub-description": {
+   "stars": 388,
+   "usedBy": 9808
+  },
+  "actions/attest": {
+   "stars": 212,
+   "usedBy": 9790
+  },
+  "8398a7/action-slack": {
+   "stars": 615,
+   "usedBy": 9786
+  },
+  "SonarSource/sonarqube-scan-action": {
+   "stars": 411,
+   "usedBy": 9775
+  },
+  "cirrus-actions/rebase": {
+   "stars": 706,
+   "usedBy": 9726
+  },
+  "tibdex/github-app-token": {
+   "stars": 563,
+   "usedBy": 9709
+  },
+  "helm/chart-releaser-action": {
+   "stars": 667,
+   "usedBy": 9596
+  },
+  "cachix/cachix-action": {
+   "stars": 342,
+   "usedBy": 9580
+  },
+  "trywilco/actions": {
+   "stars": 0,
+   "usedBy": 9489
+  },
+  "Azure/functions-action": {
+   "stars": 181,
+   "usedBy": 9458
+  },
+  "rlespinasse/github-slug-action": {
+   "stars": 366,
+   "usedBy": 9402
+  },
+  "home-assistant/actions": {
+   "stars": 54,
+   "usedBy": 9384
+  },
+  "google-github-actions/release-please-action": {
+   "stars": 15,
+   "usedBy": 9377
+  },
+  "EnricoMi/publish-unit-test-result-action": {
+   "stars": 760,
+   "usedBy": 9169
+  },
+  "jakejarvis/s3-sync-action": {
+   "stars": 1078,
+   "usedBy": 9157
+  },
+  "anchore/sbom-action": {
+   "stars": 271,
+   "usedBy": 9153
+  },
+  "ibiqlik/action-yamllint": {
+   "stars": 114,
+   "usedBy": 8977
+  },
+  "aormsby/Fork-Sync-With-Upstream-action": {
+   "stars": 335,
+   "usedBy": 8957
+  },
+  "actions-ecosystem/action-add-labels": {
+   "stars": 128,
+   "usedBy": 8933
+  },
+  "codespell-project/actions-codespell": {
+   "stars": 91,
+   "usedBy": 8781
+  },
+  "dorny/test-reporter": {
+   "stars": 1190,
+   "usedBy": 8747
+  },
+  "step-security/harden-runner": {
+   "stars": 1329,
+   "usedBy": 8683
+  },
+  "julia-actions/julia-processcoverage": {
+   "stars": 14,
+   "usedBy": 8671
+  },
+  "nuget/setup-nuget": {
+   "stars": 93,
+   "usedBy": 8651
+  },
+  "crate-ci/typos": {
+   "stars": 4264,
+   "usedBy": 8646
+  },
+  "julia-actions/cache": {
+   "stars": 46,
+   "usedBy": 8558
+  },
+  "atlassian/gajira-login": {
+   "stars": 101,
+   "usedBy": 8440
+  },
+  "ludeeus/action-shellcheck": {
+   "stars": 356,
+   "usedBy": 8334
+  },
+  "mathieudutour/github-tag-action": {
+   "stars": 740,
+   "usedBy": 8294
+  },
+  "GitRML/delete-workflow-runs": {
+   "stars": 13,
+   "usedBy": 8257
+  },
+  "psf/black": {
+   "stars": 42372,
+   "usedBy": 8189
+  },
+  "mshick/add-pr-comment": {
+   "stars": 287,
+   "usedBy": 8136
+  },
+  "trufflesecurity/trufflehog": {
+   "stars": 30449,
+   "usedBy": 8098
+  },
+  "amondnet/vercel-action": {
+   "stars": 763,
+   "usedBy": 8061
+  },
+  "mikepenz/action-junit-report": {
+   "stars": 432,
+   "usedBy": 7958
+  },
+  "upptime/uptime-monitor": {
+   "stars": 316,
+   "usedBy": 7949
+  },
+  "appleboy/telegram-action": {
+   "stars": 1019,
+   "usedBy": 7941
+  },
+  "atlassian/gajira-create": {
+   "stars": 60,
+   "usedBy": 7931
+  },
+  "upptime/updates": {
+   "stars": 16,
+   "usedBy": 7813
+  },
+  "azure/docker-login": {
+   "stars": 118,
+   "usedBy": 7812
+  },
+  "repo-sync/pull-request": {
+   "stars": 350,
+   "usedBy": 7730
+  },
+  "P3TERX/ssh2actions": {
+   "stars": 91,
+   "usedBy": 7692
+  },
+  "actions-rust-lang/setup-rust-toolchain": {
+   "stars": 416,
+   "usedBy": 7685
+  },
+  "martinbeentjes/npm-get-version-action": {
+   "stars": 162,
+   "usedBy": 7638
+  },
+  "DeterminateSystems/nix-installer-action": {
+   "stars": 254,
+   "usedBy": 7635
+  },
+  "JetBrains/qodana-action": {
+   "stars": 314,
+   "usedBy": 7481
+  },
+  "hadolint/hadolint-action": {
+   "stars": 274,
+   "usedBy": 7462
+  },
+  "nttld/setup-ndk": {
+   "stars": 93,
+   "usedBy": 7248
+  },
+  "chromaui/action": {
+   "stars": 155,
+   "usedBy": 7231
+  },
+  "jurplel/install-qt-action": {
+   "stars": 568,
+   "usedBy": 7197
+  },
+  "Homebrew/actions": {
+   "stars": 186,
+   "usedBy": 7190
+  },
+  "hendrikmuhs/ccache-action": {
+   "stars": 191,
+   "usedBy": 7048
+  },
+  "zizmorcore/zizmor-action": {
+   "stars": 193,
+   "usedBy": 7013
+  },
+  "nick-fields/retry": {
+   "stars": 576,
+   "usedBy": 6901
+  },
+  "gautamkrishnar/blog-post-workflow": {
+   "stars": 3462,
+   "usedBy": 6825
+  },
+  "rtCamp/action-slack-notify": {
+   "stars": 1185,
+   "usedBy": 6823
+  },
+  "actions-rs/clippy-check": {
+   "stars": 292,
+   "usedBy": 6799
+  },
+  "elgohr/Publish-Docker-Github-Action": {
+   "stars": 799,
+   "usedBy": 6731
+  },
+  "octokit/request-action": {
+   "stars": 455,
+   "usedBy": 6729
+  },
+  "usthe/issues-translate-action": {
+   "stars": 225,
+   "usedBy": 6721
+  },
+  "peter-evans/create-issue-from-file": {
+   "stars": 179,
+   "usedBy": 6687
+  },
+  "pypa/cibuildwheel": {
+   "stars": 2278,
+   "usedBy": 6676
+  },
+  "actions-ecosystem/action-remove-labels": {
+   "stars": 60,
+   "usedBy": 6665
+  },
+  "anothrNick/github-tag-action": {
+   "stars": 879,
+   "usedBy": 6554
+  },
+  "oNaiPs/secrets-to-env-action": {
+   "stars": 110,
+   "usedBy": 6553
+  },
+  "pkgdeps/git-tag-action": {
+   "stars": 29,
+   "usedBy": 6526
+  },
+  "dawidd6/action-send-mail": {
+   "stars": 597,
+   "usedBy": 6516
+  },
+  "helm/chart-testing-action": {
+   "stars": 295,
+   "usedBy": 6456
+  },
+  "NuGet/login": {
+   "stars": 18,
+   "usedBy": 6348
+  },
+  "nrwl/nx-set-shas": {
+   "stars": 201,
+   "usedBy": 6312
+  },
+  "acciojob/junit-github-action": {
+   "stars": 0,
+   "usedBy": 6220
+  },
+  "distributhor/workflow-webhook": {
+   "stars": 168,
+   "usedBy": 6194
+  },
+  "paambaati/codeclimate-action": {
+   "stars": 207,
+   "usedBy": 6190
+  },
+  "hmarr/auto-approve-action": {
+   "stars": 486,
+   "usedBy": 6176
+  },
+  "azure/arm-deploy": {
+   "stars": 89,
+   "usedBy": 6139
+  },
+  "PyO3/maturin-action": {
+   "stars": 192,
+   "usedBy": 5993
+  },
+  "wowchemy/gh-action-updater": {
+   "stars": 0,
+   "usedBy": 5971
+  },
+  "eps1lon/actions-label-merge-conflict": {
+   "stars": 67,
+   "usedBy": 5941
+  },
+  "easingthemes/ssh-deploy": {
+   "stars": 1345,
+   "usedBy": 5915
+  },
+  "snyk/actions": {
+   "stars": 666,
+   "usedBy": 5891
+  },
+  "vn7n24fzkq/github-profile-summary-cards": {
+   "stars": 3725,
+   "usedBy": 5829
+  },
+  "pascalgn/automerge-action": {
+   "stars": 931,
+   "usedBy": 5820
+  },
+  "borales/actions-yarn": {
+   "stars": 315,
+   "usedBy": 5805
+  },
+  "DavidAnson/markdownlint-cli2-action": {
+   "stars": 197,
+   "usedBy": 5799
+  },
+  "robinraju/release-downloader": {
+   "stars": 286,
+   "usedBy": 5677
+  },
+  "terraform-linters/setup-tflint": {
+   "stars": 205,
+   "usedBy": 5565
+  },
+  "extractions/setup-just": {
+   "stars": 163,
+   "usedBy": 5554
+  },
+  "crowdin/github-action": {
+   "stars": 247,
+   "usedBy": 5543
+  },
+  "geekyeggo/delete-artifact": {
+   "stars": 236,
+   "usedBy": 5504
+  },
+  "athul/waka-readme": {
+   "stars": 1836,
+   "usedBy": 5501
+  },
+  "rust-lang/crates-io-auth-action": {
+   "stars": 49,
+   "usedBy": 5481
+  },
+  "azure/CLI": {
+   "stars": 168,
+   "usedBy": 5418
+  },
+  "crazy-max/ghaction-github-labeler": {
+   "stars": 173,
+   "usedBy": 5386
+  },
+  "pozil/auto-assign-issue": {
+   "stars": 88,
+   "usedBy": 5370
+  },
+  "expo/expo-github-action": {
+   "stars": 1038,
+   "usedBy": 5361
+  },
+  "stdlib-js/transform-errors-action": {
+   "stars": 2,
+   "usedBy": 5328
+  },
+  "shimataro/ssh-key-action": {
+   "stars": 622,
+   "usedBy": 5283
+  },
+  "nwtgck/actions-netlify": {
+   "stars": 359,
+   "usedBy": 5245
+  },
+  "andymckay/labeler": {
+   "stars": 39,
+   "usedBy": 5243
+  },
+  "trilom/file-changes-action": {
+   "stars": 168,
+   "usedBy": 5199
+  },
+  "ahmadnassri/action-dependabot-auto-merge": {
+   "stars": 358,
+   "usedBy": 5192
+  },
+  "treosh/lighthouse-ci-action": {
+   "stars": 1293,
+   "usedBy": 5161
+  },
+  "abatilo/actions-poetry": {
+   "stars": 463,
+   "usedBy": 5099
+  },
+  "test-summary/action": {
+   "stars": 449,
+   "usedBy": 5073
+  },
+  "act10ns/slack": {
+   "stars": 214,
+   "usedBy": 5063
+  },
+  "redhat-actions/push-to-registry": {
+   "stars": 123,
+   "usedBy": 5043
+  },
+  "arduino/setup-protoc": {
+   "stars": 163,
+   "usedBy": 4967
+  },
+  "mymindstorm/setup-emsdk": {
+   "stars": 123,
+   "usedBy": 4953
+  },
+  "contributor-assistant/github-action": {
+   "stars": 350,
+   "usedBy": 4939
+  },
+  "redhat-actions/buildah-build": {
+   "stars": 193,
+   "usedBy": 4909
+  },
+  "actions-rs/audit-check": {
+   "stars": 176,
+   "usedBy": 4846
+  },
+  "docker/bake-action": {
+   "stars": 306,
+   "usedBy": 4835
+  },
+  "lukka/get-cmake": {
+   "stars": 129,
+   "usedBy": 4821
+  },
+  "mlugg/setup-zig": {
+   "stars": 246,
+   "usedBy": 4754
+  },
+  "fkirc/skip-duplicate-actions": {
+   "stars": 546,
+   "usedBy": 4739
+  },
+  "anchore/scan-action": {
+   "stars": 297,
+   "usedBy": 4732
+  },
+  "krdlab/setup-haxe": {
+   "stars": 46,
+   "usedBy": 4649
+  },
+  "codacy/codacy-analysis-cli-action": {
+   "stars": 66,
+   "usedBy": 4605
+  },
+  "lukka/run-vcpkg": {
+   "stars": 238,
+   "usedBy": 4586
+  },
+  "orhun/git-cliff-action": {
+   "stars": 217,
+   "usedBy": 4579
+  },
+  "jtalk/url-health-check-action": {
+   "stars": 85,
+   "usedBy": 4579
+  },
+  "thedoctor0/zip-release": {
+   "stars": 193,
+   "usedBy": 4553
+  },
+  "ramsey/composer-install": {
+   "stars": 264,
+   "usedBy": 4539
+  },
+  "xu-cheng/latex-action": {
+   "stars": 1431,
+   "usedBy": 4501
+  },
+  "mr-smithers-excellent/docker-build-push": {
+   "stars": 320,
+   "usedBy": 4464
+  },
+  "bridgecrewio/checkov-action": {
+   "stars": 323,
+   "usedBy": 4403
+  },
+  "renovatebot/github-action": {
+   "stars": 575,
+   "usedBy": 4383
+  },
+  "google-github-actions/get-gke-credentials": {
+   "stars": 126,
+   "usedBy": 4382
+  },
+  "r0adkll/upload-google-play": {
+   "stars": 1064,
+   "usedBy": 4349
+  },
+  "roots/issue-closer-action": {
+   "stars": 33,
+   "usedBy": 4315
+  },
+  "re-actors/alls-green": {
+   "stars": 182,
+   "usedBy": 4248
+  },
+  "fsfe/reuse-action": {
+   "stars": 83,
+   "usedBy": 4234
+  },
+  "peaceiris/actions-mdbook": {
+   "stars": 327,
+   "usedBy": 4221
+  },
+  "JohnnyMorganz/stylua-action": {
+   "stars": 74,
+   "usedBy": 4215
+  },
+  "zulip/github-actions-zulip": {
+   "stars": 32,
+   "usedBy": 4177
+  },
+  "juliangruber/read-file-action": {
+   "stars": 95,
+   "usedBy": 4167
+  },
+  "addnab/docker-run-action": {
+   "stars": 248,
+   "usedBy": 4155
+  },
+  "TinyTapeout/tt-gds-action": {
+   "stars": 30,
+   "usedBy": 4155
+  },
+  "w9jds/firebase-action": {
+   "stars": 946,
+   "usedBy": 4150
+  },
+  "actions/delete-package-versions": {
+   "stars": 444,
+   "usedBy": 4097
+  },
+  "anmol098/waka-readme-stats": {
+   "stars": 4015,
+   "usedBy": 4074
+  },
+  "raven-actions/actionlint": {
+   "stars": 53,
+   "usedBy": 4052
+  },
+  "apple-actions/import-codesign-certs": {
+   "stars": 293,
+   "usedBy": 4026
+  },
+  "ASzc/change-string-case-action": {
+   "stars": 43,
+   "usedBy": 3966
+  },
+  "preactjs/compressed-size-action": {
+   "stars": 652,
+   "usedBy": 3921
+  },
+  "microsoft/RichCodeNavIndexer": {
+   "stars": 29,
+   "usedBy": 3905
+  },
+  "zaproxy/action-baseline": {
+   "stars": 377,
+   "usedBy": 3855
+  },
+  "DeterminateSystems/magic-nix-cache-action": {
+   "stars": 577,
+   "usedBy": 3815
+  },
+  "JasonEtco/create-an-issue": {
+   "stars": 305,
+   "usedBy": 3793
+  },
+  "Ilshidur/action-discord": {
+   "stars": 464,
+   "usedBy": 3781
+  },
+  "DoozyX/clang-format-lint-action": {
+   "stars": 146,
+   "usedBy": 3779
+  },
+  "peter-evans/close-issue": {
+   "stars": 36,
+   "usedBy": 3751
+  },
+  "creyD/prettier_action": {
+   "stars": 321,
+   "usedBy": 3749
+  },
+  "einaregilsson/beanstalk-deploy": {
+   "stars": 666,
+   "usedBy": 3732
+  },
+  "mikepenz/release-changelog-builder-action": {
+   "stars": 874,
+   "usedBy": 3724
+  },
+  "leanprover/lean-action": {
+   "stars": 55,
+   "usedBy": 3709
+  },
+  "kentaro-m/auto-assign-action": {
+   "stars": 407,
+   "usedBy": 3676
+  },
+  "micnncim/action-label-syncer": {
+   "stars": 220,
+   "usedBy": 3640
+  },
+  "wearerequired/lint-action": {
+   "stars": 614,
+   "usedBy": 3612
+  },
+  "google-github-actions/deploy-cloudrun": {
+   "stars": 615,
+   "usedBy": 3598
+  },
+  "vmactions/freebsd-vm": {
+   "stars": 374,
+   "usedBy": 3588
+  },
+  "astral-sh/ruff-action": {
+   "stars": 286,
+   "usedBy": 3577
+  },
+  "battila7/get-version-action": {
+   "stars": 88,
+   "usedBy": 3560
+  },
+  "andresz1/size-limit-action": {
+   "stars": 474,
+   "usedBy": 3550
+  },
+  "pierotofy/set-swap-space": {
+   "stars": 60,
+   "usedBy": 3529
+  },
+  "peter-evans/slash-command-dispatch": {
+   "stars": 712,
+   "usedBy": 3503
+  },
+  "cpina/github-action-push-to-another-repository": {
+   "stars": 489,
+   "usedBy": 3492
+  },
+  "awalsh128/cache-apt-pkgs-action": {
+   "stars": 363,
+   "usedBy": 3478
+  },
+  "jitterbit/get-changed-files": {
+   "stars": 240,
+   "usedBy": 3469
+  },
+  "calibreapp/image-actions": {
+   "stars": 1578,
+   "usedBy": 3462
+  },
+  "dawidd6/action-get-tag": {
+   "stars": 40,
+   "usedBy": 3451
+  },
+  "r0adkll/sign-android-release": {
+   "stars": 411,
+   "usedBy": 3437
+  },
+  "mozilla-actions/sccache-action": {
+   "stars": 210,
+   "usedBy": 3421
+  },
+  "GabrielBB/xvfb-action": {
+   "stars": 146,
+   "usedBy": 3414
+  },
+  "returntocorp/semgrep-action": {
+   "stars": 1,
+   "usedBy": 3412
+  },
+  "julia-actions/julia-docdeploy": {
+   "stars": 19,
+   "usedBy": 3386
+  },
+  "gittools/actions": {
+   "stars": 277,
+   "usedBy": 3365
+  },
+  "game-ci/unity-builder": {
+   "stars": 1126,
+   "usedBy": 3335
+  },
+  "mikefarah/yq": {
+   "stars": 16518,
+   "usedBy": 3318
+  },
+  "biomejs/setup-biome": {
+   "stars": 137,
+   "usedBy": 3287
+  },
+  "securego/gosec": {
+   "stars": 9058,
+   "usedBy": 3229
+  },
+  "benchmark-action/github-action-benchmark": {
+   "stars": 1277,
+   "usedBy": 3198
+  },
+  "digitalocean/action-doctl": {
+   "stars": 519,
+   "usedBy": 3188
+  },
+  "wangyoucao577/go-release-action": {
+   "stars": 547,
+   "usedBy": 3171
+  },
+  "DeLaGuardo/setup-clojure": {
+   "stars": 226,
+   "usedBy": 3166
+  },
+  "denoland/deployctl": {
+   "stars": 366,
+   "usedBy": 3166
+  },
+  "BigWigsMods/packager": {
+   "stars": 199,
+   "usedBy": 3146
+  },
+  "tailscale/github-action": {
+   "stars": 987,
+   "usedBy": 3108
+  },
+  "wearerequired/git-mirror-action": {
+   "stars": 159,
+   "usedBy": 3088
+  },
+  "github/issue-labeler": {
+   "stars": 246,
+   "usedBy": 3069
+  },
+  "devcontainers/ci": {
+   "stars": 514,
+   "usedBy": 3056
+  },
+  "AdrianGonz97/refined-cf-pages-action": {
+   "stars": 45,
+   "usedBy": 3056
+  },
+  "coursier/cache-action": {
+   "stars": 65,
+   "usedBy": 3023
+  },
+  "super-linter/super-linter": {
+   "stars": 10716,
+   "usedBy": 3008
+  },
+  "codelytv/pr-size-labeler": {
+   "stars": 400,
+   "usedBy": 3001
+  },
+  "dev-drprasad/delete-tag-and-release": {
+   "stars": 39,
+   "usedBy": 2997
+  },
+  "rustsec/audit-check": {
+   "stars": 83,
+   "usedBy": 2969
+  },
+  "bufbuild/buf-setup-action": {
+   "stars": 44,
+   "usedBy": 2963
+  },
+  "reviewdog/action-eslint": {
+   "stars": 260,
+   "usedBy": 2945
+  },
+  "andstor/file-reader-action": {
+   "stars": 18,
+   "usedBy": 2936
+  },
+  "technote-space/get-diff-action": {
+   "stars": 194,
+   "usedBy": 2934
+  },
+  "EndBug/label-sync": {
+   "stars": 45,
+   "usedBy": 2932
+  },
+  "olafurpg/setup-scala": {
+   "stars": 169,
+   "usedBy": 2913
+  },
+  "KyleMayes/install-llvm-action": {
+   "stars": 140,
+   "usedBy": 2911
+  },
+  "mamba-org/setup-micromamba": {
+   "stars": 125,
+   "usedBy": 2894
+  },
+  "lewagon/wait-on-check-action": {
+   "stars": 400,
+   "usedBy": 2889
+  },
+  "graalvm/setup-graalvm": {
+   "stars": 220,
+   "usedBy": 2864
+  },
+  "samuelmeuli/action-electron-builder": {
+   "stars": 715,
+   "usedBy": 2855
+  },
+  "leafo/gh-actions-lua": {
+   "stars": 103,
+   "usedBy": 2839
+  },
+  "stats-organization/github-readme-stats-action": {
+   "stars": 342,
+   "usedBy": 2827
+  },
+  "fjogeleit/http-request-action": {
+   "stars": 308,
+   "usedBy": 2824
+  },
+  "planetoftheweb/copy-to-branches": {
+   "stars": 17,
+   "usedBy": 2819
+  },
+  "mhausenblas/mkdocs-deploy-gh-pages": {
+   "stars": 281,
+   "usedBy": 2793
+  },
+  "azure/aks-set-context": {
+   "stars": 57,
+   "usedBy": 2775
+  },
+  "uraimo/run-on-arch-action": {
+   "stars": 753,
+   "usedBy": 2769
+  },
+  "arduino/setup-task": {
+   "stars": 157,
+   "usedBy": 2754
+  },
+  "c-hive/gha-remove-artifacts": {
+   "stars": 406,
+   "usedBy": 2754
+  },
+  "dailydotdev/action-devcard": {
+   "stars": 103,
+   "usedBy": 2750
+  },
+  "pixta-dev/repository-mirroring-action": {
+   "stars": 272,
+   "usedBy": 2748
+  },
+  "s0/git-publish-subdir-action": {
+   "stars": 235,
+   "usedBy": 2745
+  },
+  "jwlawson/actions-setup-cmake": {
+   "stars": 86,
+   "usedBy": 2745
+  },
+  "seanmiddleditch/gha-setup-ninja": {
+   "stars": 48,
+   "usedBy": 2740
+  },
+  "shogo82148/actions-goveralls": {
+   "stars": 59,
+   "usedBy": 2737
+  },
+  "tj-actions/branch-names": {
+   "stars": 236,
+   "usedBy": 2732
+  },
+  "szenius/set-timezone": {
+   "stars": 112,
+   "usedBy": 2723
+  },
+  "nanasess/setup-chromedriver": {
+   "stars": 126,
+   "usedBy": 2718
+  },
+  "goto-bus-stop/setup-zig": {
+   "stars": 158,
+   "usedBy": 2704
+  },
+  "simple-elf/allure-report-action": {
+   "stars": 131,
+   "usedBy": 2674
+  },
+  "mheap/github-action-required-labels": {
+   "stars": 118,
+   "usedBy": 2666
+  },
+  "lee-dohm/no-response": {
+   "stars": 49,
+   "usedBy": 2658
+  },
+  "burnett01/rsync-deployments": {
+   "stars": 449,
+   "usedBy": 2650
+  },
+  "actions-ecosystem/action-regex-match": {
+   "stars": 119,
+   "usedBy": 2644
+  },
+  "tj-actions/verify-changed-files": {
+   "stars": 223,
+   "usedBy": 2628
+  },
+  "Yikun/hub-mirror-action": {
+   "stars": 714,
+   "usedBy": 2625
+  },
+  "prefix-dev/setup-pixi": {
+   "stars": 86,
+   "usedBy": 2625
+  },
+  "rossjrw/pr-preview-action": {
+   "stars": 456,
+   "usedBy": 2608
+  },
+  "montudor/action-zip": {
+   "stars": 120,
+   "usedBy": 2594
+  },
+  "mattnotmitt/doxygen-action": {
+   "stars": 123,
+   "usedBy": 2570
+  },
+  "microsoft/variable-substitution": {
+   "stars": 121,
+   "usedBy": 2554
+  },
+  "technote-space/workflow-conclusion-action": {
+   "stars": 144,
+   "usedBy": 2553
+  },
+  "reviewdog/action-actionlint": {
+   "stars": 103,
+   "usedBy": 2544
+  },
+  "jamesgeorge007/github-activity-readme": {
+   "stars": 974,
+   "usedBy": 2534
+  },
+  "devmasx/merge-branch": {
+   "stars": 173,
+   "usedBy": 2533
+  },
+  "sigstore/gh-action-sigstore-python": {
+   "stars": 72,
+   "usedBy": 2527
+  },
+  "peterjgrainger/action-create-branch": {
+   "stars": 94,
+   "usedBy": 2523
+  },
+  "ocaml/setup-ocaml": {
+   "stars": 227,
+   "usedBy": 2520
+  },
+  "chartboost/ruff-action": {
+   "stars": 126,
+   "usedBy": 2510
+  },
+  "reviewdog/action-golangci-lint": {
+   "stars": 245,
+   "usedBy": 2508
+  },
+  "actions-rs/install": {
+   "stars": 57,
+   "usedBy": 2494
+  },
+  "repo-sync/github-sync": {
+   "stars": 448,
+   "usedBy": 2491
+  },
+  "haskell/actions": {
+   "stars": 143,
+   "usedBy": 2481
+  },
+  "apache/skywalking-eyes": {
+   "stars": 319,
+   "usedBy": 2465
+  },
+  "fastify/github-action-merge-dependabot": {
+   "stars": 185,
+   "usedBy": 2456
+  },
+  "aws-actions/setup-sam": {
+   "stars": 168,
+   "usedBy": 2448
+  },
+  "easimon/maximize-build-space": {
+   "stars": 530,
+   "usedBy": 2431
+  },
+  "pnpm/setup": {
+   "stars": 181,
+   "usedBy": 2427
+  },
+  "hecrj/setup-rust-action": {
+   "stars": 107,
+   "usedBy": 2419
+  },
+  "timheuer/base64-to-file": {
+   "stars": 82,
+   "usedBy": 2417
+  },
+  "terraform-docs/gh-actions": {
+   "stars": 190,
+   "usedBy": 2408
+  },
+  "streetsidesoftware/cspell-action": {
+   "stars": 122,
+   "usedBy": 2366
+  },
+  "getsentry/action-release": {
+   "stars": 496,
+   "usedBy": 2363
+  },
+  "rickstaa/action-create-tag": {
+   "stars": 85,
+   "usedBy": 2363
+  },
+  "py-actions/flake8": {
+   "stars": 76,
+   "usedBy": 2359
+  },
+  "WyriHaximus/github-action-get-previous-tag": {
+   "stars": 198,
+   "usedBy": 2351
+  },
+  "crazy-max/ghaction-docker-buildx": {
+   "stars": 223,
+   "usedBy": 2347
+  },
+  "swift-actions/setup-swift": {
+   "stars": 317,
+   "usedBy": 2339
+  },
+  "autofix-ci/action": {
+   "stars": 245,
+   "usedBy": 2338
+  },
+  "DeterminateSystems/update-flake-lock": {
+   "stars": 424,
+   "usedBy": 2338
+  },
+  "baptiste0928/cargo-install": {
+   "stars": 157,
+   "usedBy": 2330
+  },
+  "AButler/upload-release-assets": {
+   "stars": 70,
+   "usedBy": 2323
+  },
+  "octokit/graphql-action": {
+   "stars": 137,
+   "usedBy": 2309
+  },
+  "leafo/gh-actions-luarocks": {
+   "stars": 53,
+   "usedBy": 2309
+  },
+  "Ana06/get-changed-files": {
+   "stars": 73,
+   "usedBy": 2302
+  },
+  "php-actions/composer": {
+   "stars": 198,
+   "usedBy": 2279
+  },
+  "reviewdog/action-setup": {
+   "stars": 88,
+   "usedBy": 2274
+  },
+  "peter-evans/commit-comment": {
+   "stars": 99,
+   "usedBy": 2269
+  },
+  "taiki-e/create-gh-release-action": {
+   "stars": 97,
+   "usedBy": 2267
+  },
+  "jidicula/clang-format-action": {
+   "stars": 141,
+   "usedBy": 2247
+  },
+  "r-hub/actions": {
+   "stars": 29,
+   "usedBy": 2246
+  },
+  "yyx990803/release-tag": {
+   "stars": 112,
+   "usedBy": 2237
+  },
+  "golang/govulncheck-action": {
+   "stars": 155,
+   "usedBy": 2224
+  },
+  "peter-evans/enable-pull-request-automerge": {
+   "stars": 145,
+   "usedBy": 2207
+  },
+  "haya14busa/action-cond": {
+   "stars": 90,
+   "usedBy": 2206
+  },
+  "reviewdog/action-misspell": {
+   "stars": 101,
+   "usedBy": 2196
+  },
+  "Comfy-Org/publish-node-action": {
+   "stars": 11,
+   "usedBy": 2196
+  },
+  "signpath/github-action-submit-signing-request": {
+   "stars": 16,
+   "usedBy": 2185
+  },
+  "stCarolas/setup-maven": {
+   "stars": 64,
+   "usedBy": 2175
+  },
+  "alstr/todo-to-issue-action": {
+   "stars": 800,
+   "usedBy": 2171
+  },
+  "taiki-e/upload-rust-binary-action": {
+   "stars": 330,
+   "usedBy": 2166
+  },
+  "volta-cli/action": {
+   "stars": 123,
+   "usedBy": 2165
+  },
+  "engineerd/setup-kind": {
+   "stars": 243,
+   "usedBy": 2162
+  },
+  "irongut/CodeCoverageSummary": {
+   "stars": 266,
+   "usedBy": 2145
+  },
+  "browser-actions/setup-firefox": {
+   "stars": 32,
+   "usedBy": 2141
+  },
+  "scacap/action-surefire-report": {
+   "stars": 93,
+   "usedBy": 2136
+  },
+  "sudo-bot/action-pull-request-lock": {
+   "stars": 5,
+   "usedBy": 2124
+  },
+  "sonarsource/sonarqube-quality-gate-action": {
+   "stars": 95,
+   "usedBy": 2120
+  },
+  "akhilmhdh/contributors-readme-action": {
+   "stars": 209,
+   "usedBy": 2115
+  },
+  "mislav/bump-homebrew-formula-action": {
+   "stars": 206,
+   "usedBy": 2103
+  },
+  "BSFishy/pip-action": {
+   "stars": 16,
+   "usedBy": 2096
+  },
+  "vedantmgoyal2009/winget-releaser": {
+   "stars": 325,
+   "usedBy": 2091
+  },
+  "rhysd/action-setup-vim": {
+   "stars": 170,
+   "usedBy": 2086
+  },
+  "gsactions/commit-message-checker": {
+   "stars": 104,
+   "usedBy": 2077
+  },
+  "Azure/k8s-deploy": {
+   "stars": 287,
+   "usedBy": 2069
+  },
+  "martinthomson/i-d-template": {
+   "stars": 263,
+   "usedBy": 2069
+  },
+  "haskell-actions/setup": {
+   "stars": 95,
+   "usedBy": 2061
+  },
+  "mschilde/auto-label-merge-conflicts": {
+   "stars": 46,
+   "usedBy": 2058
+  },
+  "codacy/codacy-coverage-reporter-action": {
+   "stars": 66,
+   "usedBy": 2055
+  },
+  "mindsers/changelog-reader-action": {
+   "stars": 105,
+   "usedBy": 2053
+  },
+  "SebRollen/toml-action": {
+   "stars": 20,
+   "usedBy": 2046
+  },
+  "Shopify/shopify-cla-action": {
+   "stars": 10,
+   "usedBy": 2046
+  },
+  "madrapps/jacoco-report": {
+   "stars": 203,
+   "usedBy": 2042
+  },
+  "snapcore/action-build": {
+   "stars": 5,
+   "usedBy": 2040
+  },
+  "errata-ai/vale-action": {
+   "stars": 261,
+   "usedBy": 2037
+  },
+  "sarisia/actions-status-discord": {
+   "stars": 285,
+   "usedBy": 2035
+  },
+  "bruceadams/get-release": {
+   "stars": 63,
+   "usedBy": 2030
+  },
+  "toshimaru/auto-author-assign": {
+   "stars": 138,
+   "usedBy": 2022
+  },
+  "zcong1993/setup-timezone": {
+   "stars": 18,
+   "usedBy": 2018
+  },
+  "asdf-vm/actions": {
+   "stars": 164,
+   "usedBy": 1992
+  },
+  "shogo82148/actions-setup-perl": {
+   "stars": 104,
+   "usedBy": 1988
+  },
+  "shalzz/zola-deploy-action": {
+   "stars": 290,
+   "usedBy": 1987
+  },
+  "Wandalen/wretry.action": {
+   "stars": 140,
+   "usedBy": 1973
+  },
+  "JamesIves/github-sponsors-readme-action": {
+   "stars": 107,
+   "usedBy": 1933
+  },
+  "chetan/invalidate-cloudfront-action": {
+   "stars": 168,
+   "usedBy": 1922
+  },
+  "ArtiomTr/jest-coverage-report-action": {
+   "stars": 543,
+   "usedBy": 1916
+  },
+  "vimtor/action-zip": {
+   "stars": 98,
+   "usedBy": 1907
+  },
+  "avto-dev/markdown-lint": {
+   "stars": 81,
+   "usedBy": 1902
+  },
+  "softprops/turnstyle": {
+   "stars": 386,
+   "usedBy": 1896
+  },
+  "purcell/setup-emacs": {
+   "stars": 163,
+   "usedBy": 1893
+  },
+  "azure/container-apps-deploy-action": {
+   "stars": 96,
+   "usedBy": 1891
+  },
+  "larsoner/circleci-artifacts-redirector-action": {
+   "stars": 15,
+   "usedBy": 1890
+  },
+  "Kir-Antipov/mc-publish": {
+   "stars": 326,
+   "usedBy": 1887
+  },
+  "actions-js/push": {
+   "stars": 100,
+   "usedBy": 1881
+  },
+  "check-spelling/check-spelling": {
+   "stars": 332,
+   "usedBy": 1880
+  },
+  "dessant/repo-lockdown": {
+   "stars": 146,
+   "usedBy": 1879
+  },
+  "helaili/jekyll-action": {
+   "stars": 247,
+   "usedBy": 1869
+  },
+  "micalevisk/last-issue-action": {
+   "stars": 2,
+   "usedBy": 1865
+  },
+  "azure/k8s-set-context": {
+   "stars": 103,
+   "usedBy": 1860
+  },
+  "wow-actions/auto-comment": {
+   "stars": 35,
+   "usedBy": 1857
+  },
+  "fregante/setup-git-user": {
+   "stars": 104,
+   "usedBy": 1854
+  },
+  "tiangolo/issue-manager": {
+   "stars": 72,
+   "usedBy": 1851
+  },
+  "anishathalye/proof-html": {
+   "stars": 140,
+   "usedBy": 1846
+  },
+  "chrnorm/deployment-action": {
+   "stars": 215,
+   "usedBy": 1844
+  },
+  "cargo-bins/cargo-binstall": {
+   "stars": 3041,
+   "usedBy": 1844
+  },
+  "openjournals/openjournals-draft-action": {
+   "stars": 86,
+   "usedBy": 1837
+  },
+  "actions-rs/tarpaulin": {
+   "stars": 91,
+   "usedBy": 1820
+  },
+  "FedericoCarboni/setup-ffmpeg": {
+   "stars": 146,
+   "usedBy": 1816
+  },
+  "alex-page/github-project-automation-plus": {
+   "stars": 357,
+   "usedBy": 1810
+  },
+  "olegtarasov/get-tag": {
+   "stars": 88,
+   "usedBy": 1808
+  },
+  "opentofu/setup-opentofu": {
+   "stars": 183,
+   "usedBy": 1805
+  },
+  "dangoslen/changelog-enforcer": {
+   "stars": 63,
+   "usedBy": 1804
+  },
+  "imranismail/setup-kustomize": {
+   "stars": 72,
+   "usedBy": 1801
+  },
+  "dependency-check/Dependency-Check_Action": {
+   "stars": 108,
+   "usedBy": 1800
+  },
+  "dominikh/staticcheck-action": {
+   "stars": 107,
+   "usedBy": 1794
+  },
+  "lukka/run-cmake": {
+   "stars": 196,
+   "usedBy": 1793
+  },
+  "jacobtomlinson/gha-find-replace": {
+   "stars": 144,
+   "usedBy": 1789
+  },
+  "home-assistant/builder": {
+   "stars": 94,
+   "usedBy": 1786
+  },
+  "reviewdog/action-shellcheck": {
+   "stars": 120,
+   "usedBy": 1782
+  },
+  "Gamesight/slack-workflow-status": {
+   "stars": 80,
+   "usedBy": 1780
+  },
+  "markpatterson27/points-bar": {
+   "stars": 8,
+   "usedBy": 1780
+  },
+  "reviewdog/action-suggester": {
+   "stars": 137,
+   "usedBy": 1777
+  },
+  "OSDKDev/lock-issues": {
+   "stars": 6,
+   "usedBy": 1759
+  },
+  "jetli/wasm-pack-action": {
+   "stars": 54,
+   "usedBy": 1753
+  },
+  "rokroskar/workflow-run-cleanup-action": {
+   "stars": 91,
+   "usedBy": 1752
+  },
+  "schneegans/dynamic-badges-action": {
+   "stars": 325,
+   "usedBy": 1743
+  },
+  "githubtraining/looking-glass-action": {
+   "stars": 37,
+   "usedBy": 1741
+  },
+  "google-github-actions/upload-cloud-storage": {
+   "stars": 273,
+   "usedBy": 1728
+  },
+  "srggrs/assign-one-project-github-action": {
+   "stars": 180,
+   "usedBy": 1725
+  },
+  "release-plz/action": {
+   "stars": 56,
+   "usedBy": 1722
+  },
+  "notiz-dev/github-action-json-property": {
+   "stars": 34,
+   "usedBy": 1713
+  },
+  "Jimver/cuda-toolkit": {
+   "stars": 216,
+   "usedBy": 1712
+  },
+  "robertdebock/galaxy-action": {
+   "stars": 33,
+   "usedBy": 1705
+  },
+  "cicirello/jacoco-badge-generator": {
+   "stars": 124,
+   "usedBy": 1700
+  },
+  "clowdhaus/terraform-min-max": {
+   "stars": 25,
+   "usedBy": 1687
+  },
+  "10up/action-wordpress-plugin-deploy": {
+   "stars": 664,
+   "usedBy": 1679
+  },
+  "crazy-max/ghaction-chocolatey": {
+   "stars": 78,
+   "usedBy": 1678
+  },
+  "stefanprodan/helm-gh-pages": {
+   "stars": 117,
+   "usedBy": 1676
+  },
+  "ammaraskar/sphinx-action": {
+   "stars": 210,
+   "usedBy": 1669
+  },
+  "mheap/automatic-approve-action": {
+   "stars": 19,
+   "usedBy": 1665
+  },
+  "Codesee-io/codesee-action": {
+   "stars": 2,
+   "usedBy": 1660
+  },
+  "ArtemSBulgakov/buildozer-action": {
+   "stars": 112,
+   "usedBy": 1652
+  },
+  "johnbeynon/render-deploy-action": {
+   "stars": 55,
+   "usedBy": 1647
+  },
+  "Codesee-io/codesee-map-action": {
+   "stars": 10,
+   "usedBy": 1644
+  },
+  "tim-actions/get-pr-commits": {
+   "stars": 4,
+   "usedBy": 1642
+  },
+  "TimonVS/pr-labeler-action": {
+   "stars": 257,
+   "usedBy": 1637
+  },
+  "voidzero-dev/setup-vp": {
+   "stars": 138,
+   "usedBy": 1637
+  },
+  "carpentries/actions": {
+   "stars": 2,
+   "usedBy": 1636
+  },
+  "Codesee-io/codesee-detect-languages-action": {
+   "stars": 4,
+   "usedBy": 1625
+  },
+  "mamba-org/provision-with-micromamba": {
+   "stars": 72,
+   "usedBy": 1614
+  },
+  "mirromutth/mysql-action": {
+   "stars": 147,
+   "usedBy": 1614
+  },
+  "medyagh/setup-minikube": {
+   "stars": 126,
+   "usedBy": 1612
+  },
+  "yogstation13/DreamAnnotate": {
+   "stars": 1,
+   "usedBy": 1607
+  },
+  "nosborn/github-action-markdown-cli": {
+   "stars": 31,
+   "usedBy": 1599
+  },
+  "FranzDiebold/github-env-vars-action": {
+   "stars": 191,
+   "usedBy": 1595
+  },
+  "cschleiden/replace-tokens": {
+   "stars": 73,
+   "usedBy": 1594
+  },
+  "fossas/fossa-action": {
+   "stars": 75,
+   "usedBy": 1584
+  },
+  "anc95/ChatGPT-CodeReview": {
+   "stars": 4508,
+   "usedBy": 1583
+  },
+  "satackey/action-docker-layer-caching": {
+   "stars": 427,
+   "usedBy": 1582
+  },
+  "codecov/test-results-action": {
+   "stars": 34,
+   "usedBy": 1582
+  },
+  "github/ossar-action": {
+   "stars": 101,
+   "usedBy": 1579
+  },
+  "peaceiris/actions-label-commenter": {
+   "stars": 88,
+   "usedBy": 1573
+  },
+  "arduino/arduino-lint-action": {
+   "stars": 59,
+   "usedBy": 1572
+  },
+  "bufbuild/buf-lint-action": {
+   "stars": 29,
+   "usedBy": 1571
+  },
+  "supercharge/redis-github-action": {
+   "stars": 109,
+   "usedBy": 1571
+  },
+  "limitusus/json-syntax-check": {
+   "stars": 15,
+   "usedBy": 1567
+  },
+  "actions-cool/check-user-permission": {
+   "stars": 24,
+   "usedBy": 1566
+  },
+  "ravsamhq/notify-slack-action": {
+   "stars": 186,
+   "usedBy": 1560
+  },
+  "microsoft/psscriptanalyzer-action": {
+   "stars": 45,
+   "usedBy": 1558
+  },
+  "webiny/action-conventional-commits": {
+   "stars": 77,
+   "usedBy": 1551
+  },
+  "game-ci/unity-test-runner": {
+   "stars": 276,
+   "usedBy": 1550
+  },
+  "py-cov-action/python-coverage-comment-action": {
+   "stars": 147,
+   "usedBy": 1543
+  },
+  "manusa/actions-setup-minikube": {
+   "stars": 63,
+   "usedBy": 1542
+  },
+  "ros-tooling/setup-ros": {
+   "stars": 109,
+   "usedBy": 1539
+  },
+  "iterative/setup-cml": {
+   "stars": 34,
+   "usedBy": 1527
+  },
+  "flatpak/flatpak-github-actions": {
+   "stars": 225,
+   "usedBy": 1522
+  },
+  "redhat-actions/openshift-tools-installer": {
+   "stars": 30,
+   "usedBy": 1510
+  },
+  "getsentry/action-github-app-token": {
+   "stars": 229,
+   "usedBy": 1503
+  },
+  "editorconfig-checker/action-editorconfig-checker": {
+   "stars": 32,
+   "usedBy": 1503
+  },
+  "davelosert/vitest-coverage-report-action": {
+   "stars": 281,
+   "usedBy": 1502
+  },
+  "ScoopInstaller/GithubActions": {
+   "stars": 33,
+   "usedBy": 1502
+  },
+  "norio-nomura/action-swiftlint": {
+   "stars": 392,
+   "usedBy": 1499
+  },
+  "crazy-max/ghaction-dump-context": {
+   "stars": 40,
+   "usedBy": 1499
+  },
+  "gonuit/heroku-docker-deploy": {
+   "stars": 113,
+   "usedBy": 1497
+  },
+  "SpicyPizza/create-envfile": {
+   "stars": 474,
+   "usedBy": 1496
+  },
+  "python-semantic-release/python-semantic-release": {
+   "stars": 1087,
+   "usedBy": 1493
+  },
+  "github/gh-aw-actions": {
+   "stars": 56,
+   "usedBy": 1491
+  },
+  "xmake-io/github-action-setup-xmake": {
+   "stars": 45,
+   "usedBy": 1484
+  },
+  "pdm-project/setup-pdm": {
+   "stars": 97,
+   "usedBy": 1484
+  },
+  "arduino/setup-arduino-cli": {
+   "stars": 80,
+   "usedBy": 1475
+  },
+  "thehanimo/pr-title-checker": {
+   "stars": 131,
+   "usedBy": 1472
+  },
+  "j178/prek-action": {
+   "stars": 113,
+   "usedBy": 1465
+  },
+  "crytic/slither-action": {
+   "stars": 143,
+   "usedBy": 1457
+  },
+  "shopify/theme-check-action": {
+   "stars": 52,
+   "usedBy": 1455
+  },
+  "robvanderleek/create-issue-branch": {
+   "stars": 355,
+   "usedBy": 1451
+  },
+  "ataylorme/eslint-annotate-action": {
+   "stars": 114,
+   "usedBy": 1449
+  },
+  "PlasmoHQ/bpp": {
+   "stars": 210,
+   "usedBy": 1448
+  },
+  "Gr1N/setup-poetry": {
+   "stars": 89,
+   "usedBy": 1446
+  },
+  "clowdhaus/terraform-composite-actions": {
+   "stars": 41,
+   "usedBy": 1434
+  },
+  "cygwin/cygwin-install-action": {
+   "stars": 36,
+   "usedBy": 1423
+  },
+  "blue-build/github-action": {
+   "stars": 36,
+   "usedBy": 1423
+  },
+  "tgstation/tgs-dmapi-updater": {
+   "stars": 1,
+   "usedBy": 1419
+  },
+  "pascalgn/size-label-action": {
+   "stars": 100,
+   "usedBy": 1414
+  },
+  "phips28/gh-action-bump-version": {
+   "stars": 360,
+   "usedBy": 1404
+  },
+  "katyo/publish-crates": {
+   "stars": 80,
+   "usedBy": 1399
+  },
+  "snapcore/action-publish": {
+   "stars": 1,
+   "usedBy": 1399
+  },
+  "skx/github-action-tester": {
+   "stars": 26,
+   "usedBy": 1398
+  },
+  "stefanzweifel/changelog-updater-action": {
+   "stars": 158,
+   "usedBy": 1389
+  },
+  "aquasecurity/tfsec-action": {
+   "stars": 57,
+   "usedBy": 1387
+  },
+  "mszostok/codeowners-validator": {
+   "stars": 249,
+   "usedBy": 1385
+  },
+  "pozetroninc/github-action-get-latest-release": {
+   "stars": 86,
+   "usedBy": 1381
+  },
+  "iLLeniumStudios/fivem-lua-lint-action": {
+   "stars": 10,
+   "usedBy": 1380
+  },
+  "microsoft/DevSkim-Action": {
+   "stars": 46,
+   "usedBy": 1379
+  },
+  "redhat-actions/podman-login": {
+   "stars": 74,
+   "usedBy": 1371
+  },
+  "ammaraskar/gcc-problem-matcher": {
+   "stars": 25,
+   "usedBy": 1371
+  },
+  "IgnusG/jest-report-action": {
+   "stars": 14,
+   "usedBy": 1366
+  },
+  "mukunku/tag-exists-action": {
+   "stars": 39,
+   "usedBy": 1362
+  },
+  "dsaltares/fetch-gh-release-asset": {
+   "stars": 125,
+   "usedBy": 1357
+  },
+  "hashicorp/vault-action": {
+   "stars": 515,
+   "usedBy": 1355
+  },
+  "ros-industrial/industrial_ci": {
+   "stars": 302,
+   "usedBy": 1355
+  },
+  "bhermann/issue-volunteer": {
+   "stars": 5,
+   "usedBy": 1353
+  },
+  "sbt/setup-sbt": {
+   "stars": 38,
+   "usedBy": 1350
+  },
+  "dmnemec/copy_file_to_another_repo_action": {
+   "stars": 188,
+   "usedBy": 1340
+  },
+  "anomalyco/opencode": {
+   "stars": 238083,
+   "usedBy": 1338
+  },
+  "ublue-os/remove-unwanted-software": {
+   "stars": 4,
+   "usedBy": 1333
+  },
+  "google/mirror-branch-action": {
+   "stars": 25,
+   "usedBy": 1331
+  },
+  "tim-actions/dco": {
+   "stars": 3,
+   "usedBy": 1329
+  },
+  "sergeysova/jq-action": {
+   "stars": 54,
+   "usedBy": 1325
+  },
+  "wzieba/Firebase-Distribution-Github-Action": {
+   "stars": 454,
+   "usedBy": 1323
+  },
+  "dessant/label-actions": {
+   "stars": 128,
+   "usedBy": 1320
+  },
+  "bobheadxi/deployments": {
+   "stars": 406,
+   "usedBy": 1317
+  },
+  "CodSpeedHQ/action": {
+   "stars": 55,
+   "usedBy": 1309
+  },
+  "rojopolis/spellcheck-github-actions": {
+   "stars": 151,
+   "usedBy": 1308
+  },
+  "hmarr/debug-action": {
+   "stars": 121,
+   "usedBy": 1307
+  },
+  "actions/ai-inference": {
+   "stars": 537,
+   "usedBy": 1306
+  },
+  "nais/deploy": {
+   "stars": 3,
+   "usedBy": 1305
+  },
+  "game-ci/unity-request-activation-file": {
+   "stars": 57,
+   "usedBy": 1303
+  },
+  "k2bd/advent-readme-stars": {
+   "stars": 45,
+   "usedBy": 1299
+  },
+  "tvdias/github-tagger": {
+   "stars": 35,
+   "usedBy": 1298
+  },
+  "al-cheb/configure-pagefile-action": {
+   "stars": 29,
+   "usedBy": 1297
+  },
+  "shopify/lighthouse-ci-action": {
+   "stars": 133,
+   "usedBy": 1297
+  },
+  "google/osv-scanner-action": {
+   "stars": 116,
+   "usedBy": 1290
+  },
+  "jfrog/setup-jfrog-cli": {
+   "stars": 267,
+   "usedBy": 1287
+  },
+  "ros-tooling/action-ros-ci": {
+   "stars": 180,
+   "usedBy": 1284
+  },
+  "potiuk/get-workflow-origin": {
+   "stars": 9,
+   "usedBy": 1283
+  },
+  "docker-practice/actions-setup-docker": {
+   "stars": 100,
+   "usedBy": 1282
+  },
+  "jgehrcke/github-repo-stats": {
+   "stars": 395,
+   "usedBy": 1281
+  },
+  "aws-actions/stale-issue-cleanup": {
+   "stars": 13,
+   "usedBy": 1279
+  },
+  "korthout/backport-action": {
+   "stars": 132,
+   "usedBy": 1276
+  },
+  "jakejarvis/wait-action": {
+   "stars": 63,
+   "usedBy": 1276
+  },
+  "stefanbuck/github-issue-parser": {
+   "stars": 110,
+   "usedBy": 1275
+  },
+  "s4u/maven-settings-action": {
+   "stars": 127,
+   "usedBy": 1275
+  },
+  "zaproxy/action-full-scan": {
+   "stars": 392,
+   "usedBy": 1270
+  },
+  "AndreasAugustin/actions-template-sync": {
+   "stars": 327,
+   "usedBy": 1267
+  },
+  "mig4/setup-bats": {
+   "stars": 27,
+   "usedBy": 1267
+  },
+  "EddieHubCommunity/gh-action-community": {
+   "stars": 36,
+   "usedBy": 1267
+  },
+  "nixbuild/nix-quick-install-action": {
+   "stars": 173,
+   "usedBy": 1266
+  },
+  "aws-actions/closed-issue-message": {
+   "stars": 10,
+   "usedBy": 1266
+  },
+  "SimenB/github-actions-cpu-cores": {
+   "stars": 37,
+   "usedBy": 1260
+  },
+  "samuelmeuli/action-snapcraft": {
+   "stars": 54,
+   "usedBy": 1256
+  },
+  "aquasecurity/tfsec-sarif-action": {
+   "stars": 60,
+   "usedBy": 1252
+  },
+  "dessant/support-requests": {
+   "stars": 37,
+   "usedBy": 1251
+  },
+  "betrybe/eslint-linter-action": {
+   "stars": 0,
+   "usedBy": 1248
+  },
+  "JustinBeckwith/linkinator-action": {
+   "stars": 42,
+   "usedBy": 1247
+  },
+  "SvanBoxel/delete-merged-branch": {
+   "stars": 340,
+   "usedBy": 1246
+  },
+  "actions-ecosystem/action-create-comment": {
+   "stars": 37,
+   "usedBy": 1245
+  },
+  "andstor/jsdoc-action": {
+   "stars": 89,
+   "usedBy": 1242
+  },
+  "jetli/trunk-action": {
+   "stars": 36,
+   "usedBy": 1242
+  },
+  "pat-s/always-upload-cache": {
+   "stars": 45,
+   "usedBy": 1239
+  },
+  "rokibhasansagar/slimhub_actions": {
+   "stars": 104,
+   "usedBy": 1234
+  },
+  "peter-evans/autopep8": {
+   "stars": 90,
+   "usedBy": 1230
+  },
+  "azure/powershell": {
+   "stars": 76,
+   "usedBy": 1228
+  },
+  "GrantBirki/json-yaml-validate": {
+   "stars": 45,
+   "usedBy": 1223
+  },
+  "shogo82148/actions-upload-release-asset": {
+   "stars": 89,
+   "usedBy": 1219
+  },
+  "matlab-actions/setup-matlab": {
+   "stars": 91,
+   "usedBy": 1212
+  },
+  "Simek/yarn-lock-changes": {
+   "stars": 144,
+   "usedBy": 1212
+  },
+  "JRubics/poetry-publish": {
+   "stars": 145,
+   "usedBy": 1208
+  },
+  "google/clusterfuzzlite": {
+   "stars": 548,
+   "usedBy": 1205
+  },
+  "ilammy/setup-nasm": {
+   "stars": 31,
+   "usedBy": 1204
+  },
+  "xresloader/upload-to-github-release": {
+   "stars": 62,
+   "usedBy": 1203
+  },
+  "ridedott/merge-me-action": {
+   "stars": 315,
+   "usedBy": 1202
+  },
+  "HaaLeo/publish-vscode-extension": {
+   "stars": 262,
+   "usedBy": 1198
+  },
+  "actions-ecosystem/action-get-latest-tag": {
+   "stars": 58,
+   "usedBy": 1198
+  },
+  "burrunan/gradle-cache-action": {
+   "stars": 174,
+   "usedBy": 1196
+  },
+  "rui314/setup-mold": {
+   "stars": 154,
+   "usedBy": 1194
+  },
+  "oras-project/setup-oras": {
+   "stars": 39,
+   "usedBy": 1194
+  },
+  "reviewdog/action-yamllint": {
+   "stars": 0,
+   "usedBy": 1191
+  },
+  "nix-community/cache-nix-action": {
+   "stars": 191,
+   "usedBy": 1189
+  },
+  "actions-cool/issues-similarity-analysis": {
+   "stars": 23,
+   "usedBy": 1180
+  },
+  "nf-core/setup-nextflow": {
+   "stars": 31,
+   "usedBy": 1177
+  },
+  "microsoft/security-devops-action": {
+   "stars": 166,
+   "usedBy": 1176
+  },
+  "devcontainers/action": {
+   "stars": 92,
+   "usedBy": 1175
+  },
+  "technote-space/toc-generator": {
+   "stars": 248,
+   "usedBy": 1174
+  },
+  "ajinabraham/njsscan-action": {
+   "stars": 29,
+   "usedBy": 1173
+  },
+  "suisei-cn/actions-download-file": {
+   "stars": 39,
+   "usedBy": 1171
+  },
+  "JasonEtco/is-sponsor-label-action": {
+   "stars": 261,
+   "usedBy": 1170
+  },
+  "bufbuild/buf-breaking-action": {
+   "stars": 30,
+   "usedBy": 1169
+  },
+  "lots0logs/gh-action-get-changed-files": {
+   "stars": 90,
+   "usedBy": 1162
+  },
+  "devops-infra/action-commit-push": {
+   "stars": 92,
+   "usedBy": 1162
+  },
+  "espressif/esp-idf-ci-action": {
+   "stars": 111,
+   "usedBy": 1162
+  },
+  "actions/attest-sbom": {
+   "stars": 46,
+   "usedBy": 1162
+  },
+  "chrnorm/deployment-status": {
+   "stars": 91,
+   "usedBy": 1161
+  },
+  "potatoqualitee/psmodulecache": {
+   "stars": 38,
+   "usedBy": 1158
+  },
+  "ethomson/send-tweet-action": {
+   "stars": 81,
+   "usedBy": 1155
+  },
+  "nikitasavinov/checkstyle-action": {
+   "stars": 61,
+   "usedBy": 1155
+  },
+  "pre-commit-ci/lite-action": {
+   "stars": 49,
+   "usedBy": 1146
+  },
+  "tibdex/backport": {
+   "stars": 78,
+   "usedBy": 1146
+  },
+  "frabert/replace-string-action": {
+   "stars": 19,
+   "usedBy": 1145
+  },
+  "Azure/setup-azd": {
+   "stars": 11,
+   "usedBy": 1143
+  },
+  "alexellis/upload-assets": {
+   "stars": 40,
+   "usedBy": 1142
+  },
+  "dprint/check": {
+   "stars": 25,
+   "usedBy": 1142
+  },
+  "aws-actions/aws-cloudformation-github-deploy": {
+   "stars": 285,
+   "usedBy": 1131
+  },
+  "paulhatch/semantic-version": {
+   "stars": 465,
+   "usedBy": 1129
+  },
+  "denolib/setup-deno": {
+   "stars": 179,
+   "usedBy": 1128
+  },
+  "fountainhead/action-wait-for-check": {
+   "stars": 126,
+   "usedBy": 1118
+  },
+  "EndBug/latest-tag": {
+   "stars": 68,
+   "usedBy": 1118
+  },
+  "actions-cool/pr-welcome": {
+   "stars": 7,
+   "usedBy": 1118
+  },
+  "TheMrMilchmann/setup-msvc-dev": {
+   "stars": 58,
+   "usedBy": 1117
+  },
+  "imjasonh/setup-crane": {
+   "stars": 37,
+   "usedBy": 1116
+  },
+  "Sibz/github-status-action": {
+   "stars": 60,
+   "usedBy": 1115
+  },
+  "reviewdog/action-hadolint": {
+   "stars": 56,
+   "usedBy": 1107
+  },
+  "grafana/setup-k6-action": {
+   "stars": 22,
+   "usedBy": 1106
+  },
+  "github-actions-x/commit": {
+   "stars": 62,
+   "usedBy": 1105
+  },
+  "ts-graphviz/setup-graphviz": {
+   "stars": 46,
+   "usedBy": 1105
+  },
+  "dawidd6/action-homebrew-bump-formula": {
+   "stars": 122,
+   "usedBy": 1104
+  },
+  "s-weigand/setup-conda": {
+   "stars": 64,
+   "usedBy": 1103
+  },
+  "egor-tensin/setup-clang": {
+   "stars": 71,
+   "usedBy": 1103
+  },
+  "benjlevesque/short-sha": {
+   "stars": 55,
+   "usedBy": 1102
+  },
+  "devops-infra/action-pull-request": {
+   "stars": 101,
+   "usedBy": 1101
+  },
+  "ShiftLeftSecurity/scan-action": {
+   "stars": 54,
+   "usedBy": 1098
+  },
+  "isort/isort-action": {
+   "stars": 22,
+   "usedBy": 1098
+  },
+  "ffurrer2/extract-release-notes": {
+   "stars": 71,
+   "usedBy": 1094
+  },
+  "microsoft/playwright-github-action": {
+   "stars": 374,
+   "usedBy": 1094
+  },
+  "ionos-deploy-now/deploy-to-ionos-action": {
+   "stars": 0,
+   "usedBy": 1094
+  },
+  "reitermarkus/rerun-workflow": {
+   "stars": 7,
+   "usedBy": 1093
+  },
+  "tspascoal/get-user-teams-membership": {
+   "stars": 36,
+   "usedBy": 1092
+  },
+  "DamianReeves/write-file-action": {
+   "stars": 53,
+   "usedBy": 1090
+  },
+  "jiro4989/setup-nim-action": {
+   "stars": 111,
+   "usedBy": 1090
+  },
+  "dkershner6/gitignore-parser": {
+   "stars": 3,
+   "usedBy": 1090
+  },
+  "articulate/actions-markdownlint": {
+   "stars": 23,
+   "usedBy": 1081
+  },
+  "KSXGitHub/github-actions-deploy-aur": {
+   "stars": 187,
+   "usedBy": 1077
+  },
+  "n1hility/cancel-previous-runs": {
+   "stars": 29,
+   "usedBy": 1070
+  },
+  "carlosperate/download-file-action": {
+   "stars": 27,
+   "usedBy": 1068
+  },
+  "wlixcc/SFTP-Deploy-Action": {
+   "stars": 290,
+   "usedBy": 1068
+  },
+  "AndreMiras/coveralls-python-action": {
+   "stars": 48,
+   "usedBy": 1068
+  },
+  "php-actions/phpunit": {
+   "stars": 126,
+   "usedBy": 1068
+  },
+  "gradle-update/update-gradle-wrapper-action": {
+   "stars": 59,
+   "usedBy": 1067
+  },
+  "openai/codex-action": {
+   "stars": 1368,
+   "usedBy": 1065
+  },
+  "DataDog/synthetics-ci-github-action": {
+   "stars": 52,
+   "usedBy": 1064
+  },
+  "aminya/setup-cpp": {
+   "stars": 278,
+   "usedBy": 1062
+  },
+  "redhat-actions/oc-login": {
+   "stars": 27,
+   "usedBy": 1059
+  },
+  "andymckay/cancel-action": {
+   "stars": 77,
+   "usedBy": 1058
+  },
+  "tkt-actions/add-issue-links": {
+   "stars": 28,
+   "usedBy": 1056
+  },
+  "pulumi/actions": {
+   "stars": 293,
+   "usedBy": 1056
+  },
+  "FantasticFiasco/action-update-license-year": {
+   "stars": 71,
+   "usedBy": 1055
+  },
+  "jaxxstorm/action-install-gh-release": {
+   "stars": 108,
+   "usedBy": 1054
+  },
+  "py-actions/py-dependency-install": {
+   "stars": 29,
+   "usedBy": 1051
+  },
+  "shinyinc/action-aws-cli": {
+   "stars": 2,
+   "usedBy": 1049
+  },
+  "tsickert/discord-webhook": {
+   "stars": 122,
+   "usedBy": 1047
+  },
+  "rust-build/rust-build.action": {
+   "stars": 404,
+   "usedBy": 1045
+  },
+  "danielpalme/ReportGenerator-GitHub-Action": {
+   "stars": 106,
+   "usedBy": 1040
+  },
+  "jakebailey/pyright-action": {
+   "stars": 97,
+   "usedBy": 1037
+  },
+  "josStorer/get-current-time": {
+   "stars": 40,
+   "usedBy": 1036
+  },
+  "aquasecurity/setup-trivy": {
+   "stars": 17,
+   "usedBy": 1035
+  },
+  "lucasbento/auto-close-issues": {
+   "stars": 56,
+   "usedBy": 1034
+  },
+  "ljharb/require-allow-edits": {
+   "stars": 14,
+   "usedBy": 1033
+  },
+  "nanzm/get-time-action": {
+   "stars": 23,
+   "usedBy": 1028
+  },
+  "citation-file-format/cffconvert-github-action": {
+   "stars": 28,
+   "usedBy": 1027
+  },
+  "typst-community/setup-typst": {
+   "stars": 187,
+   "usedBy": 1026
+  },
+  "jupyterlab/maintainer-tools": {
+   "stars": 21,
+   "usedBy": 1019
+  },
+  "rjstone/discord-webhook-notify": {
+   "stars": 84,
+   "usedBy": 1018
+  },
+  "ilteoood/docker_buildx": {
+   "stars": 25,
+   "usedBy": 1016
+  },
+  "githubocto/repo-visualizer": {
+   "stars": 1320,
+   "usedBy": 1015
+  },
+  "kdheepak/panvimdoc": {
+   "stars": 325,
+   "usedBy": 1014
+  },
+  "sobolevn/misspell-fixer-action": {
+   "stars": 156,
+   "usedBy": 1011
+  },
+  "actions/hello-world-javascript-action": {
+   "stars": 316,
+   "usedBy": 1010
+  },
+  "rickstaa/top-issues-action": {
+   "stars": 26,
+   "usedBy": 1010
+  },
+  "rubygems/release-gem": {
+   "stars": 54,
+   "usedBy": 1009
+  },
+  "xt0rted/slash-command-action": {
+   "stars": 69,
+   "usedBy": 1008
+  },
+  "godofredoc/no-response": {
+   "stars": 2,
+   "usedBy": 1006
+  },
+  "crazy-max/ghaction-github-runtime": {
+   "stars": 107,
+   "usedBy": 1005
+  },
+  "dokku/github-action": {
+   "stars": 194,
+   "usedBy": 1005
+  },
+  "maxheld83/ghpages": {
+   "stars": 180,
+   "usedBy": 1003
+  },
+  "bhowell2/github-substring-action": {
+   "stars": 12,
+   "usedBy": 1002
+  },
+  "Actions-R-Us/actions-tagger": {
+   "stars": 126,
+   "usedBy": 1002
+  },
+  "leonsteinhaeuser/project-beta-automations": {
+   "stars": 97,
+   "usedBy": 1002
+  },
+  "ashutoshvarma/setup-ninja": {
+   "stars": 17,
+   "usedBy": 1001
+  },
+  "enriikke/gatsby-gh-pages-action": {
+   "stars": 294,
+   "usedBy": 993
+  },
+  "DeterminateSystems/determinate-nix-action": {
+   "stars": 35,
+   "usedBy": 993
+  },
+  "bazel-contrib/setup-bazel": {
+   "stars": 87,
+   "usedBy": 992
+  },
+  "vtex/action-lint": {
+   "stars": 5,
+   "usedBy": 991
+  },
+  "peter-evans/rebase": {
+   "stars": 57,
+   "usedBy": 989
+  },
+  "vtex/action-io-app-test": {
+   "stars": 6,
+   "usedBy": 989
+  },
+  "vtex/danger": {
+   "stars": 6,
+   "usedBy": 986
+  },
+  "snow-actions/eclint": {
+   "stars": 3,
+   "usedBy": 983
+  },
+  "gr2m/create-or-update-pull-request-action": {
+   "stars": 71,
+   "usedBy": 983
+  },
+  "dacbd/create-issue-action": {
+   "stars": 47,
+   "usedBy": 980
+  },
+  "chuhlomin/render-template": {
+   "stars": 33,
+   "usedBy": 974
+  },
+  "jupyter-server/jupyter_releaser": {
+   "stars": 53,
+   "usedBy": 972
+  },
+  "ammaraskar/msvc-problem-matcher": {
+   "stars": 4,
+   "usedBy": 970
+  },
+  "kolpav/purge-artifacts-action": {
+   "stars": 104,
+   "usedBy": 969
+  },
+  "frenck/action-addon-linter": {
+   "stars": 13,
+   "usedBy": 967
+  },
+  "convictional/trigger-workflow-and-wait": {
+   "stars": 366,
+   "usedBy": 966
+  },
+  "negz/create-tag": {
+   "stars": 8,
+   "usedBy": 961
+  },
+  "coursier/setup-action": {
+   "stars": 61,
+   "usedBy": 961
+  },
+  "bufbuild/buf-action": {
+   "stars": 66,
+   "usedBy": 958
+  },
+  "carlosperate/arm-none-eabi-gcc-action": {
+   "stars": 152,
+   "usedBy": 957
+  },
+  "unsplash/comment-on-pr": {
+   "stars": 150,
+   "usedBy": 953
+  },
+  "home-assistant/wheels": {
+   "stars": 49,
+   "usedBy": 952
+  },
+  "hynek/build-and-inspect-python-package": {
+   "stars": 224,
+   "usedBy": 951
+  },
+  "DeterminateSystems/flake-checker-action": {
+   "stars": 90,
+   "usedBy": 951
+  },
+  "MishaKav/pytest-coverage-comment": {
+   "stars": 266,
+   "usedBy": 945
+  },
+  "depot/setup-action": {
+   "stars": 16,
+   "usedBy": 945
+  },
+  "brpaz/hadolint-action": {
+   "stars": 0,
+   "usedBy": 945
+  },
+  "arduino/compile-sketches": {
+   "stars": 93,
+   "usedBy": 945
+  },
+  "dataaxiom/ghcr-cleanup-action": {
+   "stars": 105,
+   "usedBy": 944
+  },
+  "c-hive/gha-yarn-cache": {
+   "stars": 89,
+   "usedBy": 936
+  },
+  "xt0rted/pull-request-comment-branch": {
+   "stars": 99,
+   "usedBy": 934
+  },
+  "EndBug/version-check": {
+   "stars": 110,
+   "usedBy": 932
+  },
+  "joshcai/leetcode-sync": {
+   "stars": 422,
+   "usedBy": 931
+  },
+  "eregon/publish-release": {
+   "stars": 38,
+   "usedBy": 927
+  },
+  "magefile/mage-action": {
+   "stars": 34,
+   "usedBy": 924
+  },
+  "karancode/yamllint-github-action": {
+   "stars": 36,
+   "usedBy": 917
+  },
+  "VeryGoodOpenSource/very_good_coverage": {
+   "stars": 168,
+   "usedBy": 910
+  },
+  "scalacenter/sbt-dependency-submission": {
+   "stars": 74,
+   "usedBy": 910
+  },
+  "ionos-deploy-now/template-renderer-action": {
+   "stars": 0,
+   "usedBy": 910
+  },
+  "rickstaa/empty-issues-closer-action": {
+   "stars": 4,
+   "usedBy": 906
+  },
+  "SethCohen/github-releases-to-discord": {
+   "stars": 64,
+   "usedBy": 905
+  },
+  "jsdaniell/create-json": {
+   "stars": 76,
+   "usedBy": 904
+  },
+  "1password/load-secrets-action": {
+   "stars": 367,
+   "usedBy": 904
+  },
+  "jossef/action-set-json-field": {
+   "stars": 35,
+   "usedBy": 903
+  },
+  "hashicorp/setup-packer": {
+   "stars": 164,
+   "usedBy": 900
+  },
+  "dlang-community/setup-dlang": {
+   "stars": 49,
+   "usedBy": 900
+  },
+  "richardsimko/update-tag": {
+   "stars": 26,
+   "usedBy": 897
+  },
+  "ioBroker/testing-action-check": {
+   "stars": 1,
+   "usedBy": 897
+  },
+  "sphinx-notes/pages": {
+   "stars": 101,
+   "usedBy": 896
+  },
+  "liskin/gh-problem-matcher-wrap": {
+   "stars": 25,
+   "usedBy": 895
+  },
+  "oprypin/find-latest-tag": {
+   "stars": 37,
+   "usedBy": 895
+  },
+  "jwalton/gh-find-current-pr": {
+   "stars": 191,
+   "usedBy": 893
+  },
+  "actions-ecosystem/action-get-merged-pull-request": {
+   "stars": 54,
+   "usedBy": 893
+  },
+  "MyAlbum/purge-cache": {
+   "stars": 13,
+   "usedBy": 888
+  },
+  "egor-tensin/setup-mingw": {
+   "stars": 95,
+   "usedBy": 888
+  },
+  "ionos-deploy-now/artifact-action": {
+   "stars": 0,
+   "usedBy": 887
+  },
+  "jakepartusch/wait-for-netlify-action": {
+   "stars": 48,
+   "usedBy": 886
+  },
+  "jeffreytse/jekyll-deploy-action": {
+   "stars": 364,
+   "usedBy": 885
+  },
+  "google-github-actions/deploy-appengine": {
+   "stars": 279,
+   "usedBy": 884
+  },
+  "databricks/setup-cli": {
+   "stars": 34,
+   "usedBy": 884
+  },
+  "cross-platform-actions/action": {
+   "stars": 205,
+   "usedBy": 883
+  },
+  "buildsville/add-remove-label": {
+   "stars": 12,
+   "usedBy": 883
+  },
+  "ionos-deploy-now/project-action": {
+   "stars": 0,
+   "usedBy": 882
+  },
+  "hashicorp/terraform-github-actions": {
+   "stars": 621,
+   "usedBy": 880
+  },
+  "Vampire/setup-wsl": {
+   "stars": 150,
+   "usedBy": 879
+  },
+  "ioBroker/testing-action-adapter": {
+   "stars": 0,
+   "usedBy": 875
+  },
+  "akhilerm/tag-push-action": {
+   "stars": 25,
+   "usedBy": 871
+  },
+  "trstringer/manual-approval": {
+   "stars": 679,
+   "usedBy": 870
+  },
+  "necojackarc/auto-request-review": {
+   "stars": 141,
+   "usedBy": 870
+  },
+  "salsify/action-detect-and-tag-new-version": {
+   "stars": 73,
+   "usedBy": 864
+  },
+  "crystal-lang/install-crystal": {
+   "stars": 76,
+   "usedBy": 864
+  },
+  "taiki-e/setup-cross-toolchain-action": {
+   "stars": 61,
+   "usedBy": 864
+  },
+  "whelk-io/maven-settings-xml-action": {
+   "stars": 75,
+   "usedBy": 859
+  },
+  "oxsecurity/megalinter": {
+   "stars": 2704,
+   "usedBy": 854
+  },
+  "JetBrains/writerside-github-action": {
+   "stars": 86,
+   "usedBy": 850
+  },
+  "ansible/ansible-lint": {
+   "stars": 3948,
+   "usedBy": 850
+  },
+  "juliangruber/approve-pull-request-action": {
+   "stars": 98,
+   "usedBy": 846
+  },
+  "zofrex/mirror-branch": {
+   "stars": 12,
+   "usedBy": 845
+  },
+  "google-github-actions/run-gemini-cli": {
+   "stars": 2178,
+   "usedBy": 845
+  },
+  "wow-actions/potential-duplicates": {
+   "stars": 26,
+   "usedBy": 842
+  },
+  "actions-rs/grcov": {
+   "stars": 106,
+   "usedBy": 839
+  },
+  "apexskier/github-release-commenter": {
+   "stars": 27,
+   "usedBy": 834
+  },
+  "dawidd6/action-ansible-playbook": {
+   "stars": 366,
+   "usedBy": 831
+  },
+  "bazelbuild/setup-bazelisk": {
+   "stars": 54,
+   "usedBy": 826
+  },
+  "jaid/action-npm-install": {
+   "stars": 10,
+   "usedBy": 826
+  },
+  "egor-tensin/setup-gcc": {
+   "stars": 86,
+   "usedBy": 825
+  },
+  "obi1kenobi/cargo-semver-checks-action": {
+   "stars": 79,
+   "usedBy": 824
+  },
+  "heinrichreimer/github-changelog-generator-action": {
+   "stars": 166,
+   "usedBy": 824
+  },
+  "bufbuild/buf-push-action": {
+   "stars": 17,
+   "usedBy": 822
+  },
+  "chickensoft-games/setup-godot": {
+   "stars": 196,
+   "usedBy": 822
+  },
+  "nikeee/docfx-action": {
+   "stars": 47,
+   "usedBy": 820
+  },
+  "yanglbme/gitee-pages-action": {
+   "stars": 662,
+   "usedBy": 819
+  },
+  "bluefireteam/flutter-gh-pages": {
+   "stars": 109,
+   "usedBy": 819
+  },
+  "azure/artifact-signing-action": {
+   "stars": 144,
+   "usedBy": 819
+  },
+  "docker/scout-action": {
+   "stars": 145,
+   "usedBy": 816
+  },
+  "pypa/gh-action-pip-audit": {
+   "stars": 89,
+   "usedBy": 815
+  },
+  "brettcannon/check-for-changed-files": {
+   "stars": 12,
+   "usedBy": 812
+  },
+  "dtolnay/install": {
+   "stars": 83,
+   "usedBy": 812
+  },
+  "bcoe/conventional-release-labels": {
+   "stars": 328,
+   "usedBy": 807
+  },
+  "egor-tensin/vs-shell": {
+   "stars": 57,
+   "usedBy": 806
+  },
+  "skx/github-action-publish-binaries": {
+   "stars": 140,
+   "usedBy": 801
+  },
+  "JesseTG/rm": {
+   "stars": 27,
+   "usedBy": 799
+  },
+  "actions/setup-haskell": {
+   "stars": 76,
+   "usedBy": 797
+  },
+  "jwalton/gh-docker-logs": {
+   "stars": 32,
+   "usedBy": 794
+  },
+  "readthedocs/actions": {
+   "stars": 44,
+   "usedBy": 794
+  },
+  "meeDamian/github-release": {
+   "stars": 70,
+   "usedBy": 792
+  },
+  "skjnldsv/read-package-engines-version-actions": {
+   "stars": 2,
+   "usedBy": 791
+  },
+  "voxmedia/github-action-slack-notify-build": {
+   "stars": 255,
+   "usedBy": 790
+  },
+  "isbang/compose-action": {
+   "stars": 212,
+   "usedBy": 790
+  },
+  "appleboy/lambda-action": {
+   "stars": 432,
+   "usedBy": 790
+  },
+  "aliyun/acr-login": {
+   "stars": 42,
+   "usedBy": 789
+  },
+  "Songmu/tagpr": {
+   "stars": 341,
+   "usedBy": 789
+  },
+  "technote-space/assign-author": {
+   "stars": 85,
+   "usedBy": 787
+  },
+  "actions-cool/check-pr-ci": {
+   "stars": 4,
+   "usedBy": 783
+  },
+  "OSDKDev/unlock-issues": {
+   "stars": 4,
+   "usedBy": 780
+  },
+  "betrybe/stylelint-linter-action": {
+   "stars": 3,
+   "usedBy": 780
+  },
+  "bohr-io/action": {
+   "stars": 6,
+   "usedBy": 779
+  },
+  "actions-cool/verify-files-modify": {
+   "stars": 8,
+   "usedBy": 776
+  },
+  "yogevbd/enforce-label-action": {
+   "stars": 30,
+   "usedBy": 776
+  },
+  "Raku/setup-raku": {
+   "stars": 8,
+   "usedBy": 776
+  },
+  "ultralytics/actions": {
+   "stars": 138,
+   "usedBy": 776
+  },
+  "WyriHaximus/github-action-next-semvers": {
+   "stars": 60,
+   "usedBy": 775
+  },
+  "fluxcd/flux2": {
+   "stars": 8878,
+   "usedBy": 775
+  },
+  "azure/appservice-build": {
+   "stars": 20,
+   "usedBy": 774
+  },
+  "garygrossgarten/github-action-scp": {
+   "stars": 192,
+   "usedBy": 773
+  },
+  "commitizen-tools/commitizen-action": {
+   "stars": 103,
+   "usedBy": 773
+  },
+  "dwenegar/upload-release-assets": {
+   "stars": 8,
+   "usedBy": 771
+  },
+  "docker/setup-docker-action": {
+   "stars": 81,
+   "usedBy": 771
+  },
+  "wei/git-sync": {
+   "stars": 262,
+   "usedBy": 770
+  },
+  "Tiryoh/gha-jobid-action": {
+   "stars": 23,
+   "usedBy": 764
+  },
+  "buildjet/cache": {
+   "stars": 2,
+   "usedBy": 763
+  },
+  "actions-cool/verify-package-version": {
+   "stars": 12,
+   "usedBy": 761
+  },
+  "azure/k8s-create-secret": {
+   "stars": 40,
+   "usedBy": 761
+  },
+  "bdougie/take-action": {
+   "stars": 55,
+   "usedBy": 761
+  },
+  "pullfrog/pullfrog": {
+   "stars": 1607,
+   "usedBy": 760
+  },
+  "srvaroa/labeler": {
+   "stars": 108,
+   "usedBy": 758
+  },
+  "potiuk/cancel-workflow-runs": {
+   "stars": 36,
+   "usedBy": 757
+  },
+  "neondatabase/delete-branch-action": {
+   "stars": 9,
+   "usedBy": 757
+  },
+  "shundor/python-bandit-scan": {
+   "stars": 10,
+   "usedBy": 756
+  },
+  "pCYSl5EDgo/create-unitypackage": {
+   "stars": 74,
+   "usedBy": 755
+  },
+  "ifaxity/wait-on-action": {
+   "stars": 19,
+   "usedBy": 754
+  },
+  "Klemensas/action-autotag": {
+   "stars": 30,
+   "usedBy": 753
+  },
+  "butlerlogic/action-autotag": {
+   "stars": 80,
+   "usedBy": 753
+  },
+  "z0al/dependent-issues": {
+   "stars": 167,
+   "usedBy": 752
+  },
+  "go-semantic-release/action": {
+   "stars": 43,
+   "usedBy": 752
+  },
+  "actionshub/markdownlint": {
+   "stars": 28,
+   "usedBy": 750
+  },
+  "sonatype-nexus-community/nancy-github-action": {
+   "stars": 11,
+   "usedBy": 750
+  },
+  "shopify/github-deployment-action": {
+   "stars": 11,
+   "usedBy": 750
+  },
+  "shopify/oxygenctl-action": {
+   "stars": 13,
+   "usedBy": 749
+  },
+  "rajatjindal/krew-release-bot": {
+   "stars": 56,
+   "usedBy": 746
+  },
+  "ophub/delete-releases-workflows": {
+   "stars": 24,
+   "usedBy": 745
+  },
+  "lunarmodules/luacheck": {
+   "stars": 476,
+   "usedBy": 744
+  },
+  "actions-cool/pr-check-fill": {
+   "stars": 3,
+   "usedBy": 743
+  },
+  "dotnet/nbgv": {
+   "stars": 61,
+   "usedBy": 741
+  },
+  "jandelgado/gcov2lcov-action": {
+   "stars": 22,
+   "usedBy": 741
+  },
+  "oracle-actions/setup-java": {
+   "stars": 82,
+   "usedBy": 738
+  },
+  "paultyng/ghaction-import-gpg": {
+   "stars": 0,
+   "usedBy": 738
+  },
+  "Renato66/auto-label": {
+   "stars": 54,
+   "usedBy": 736
+  },
+  "osbuild/bootc-image-builder-action": {
+   "stars": 11,
+   "usedBy": 732
+  },
+  "millionco/react-doctor": {
+   "stars": 15384,
+   "usedBy": 732
+  },
+  "dagger/dagger-for-github": {
+   "stars": 168,
+   "usedBy": 731
+  },
+  "neondatabase/create-branch-action": {
+   "stars": 59,
+   "usedBy": 731
+  },
+  "rubygems/configure-rubygems-credentials": {
+   "stars": 16,
+   "usedBy": 731
+  },
+  "mathiasvr/command-output": {
+   "stars": 46,
+   "usedBy": 730
+  },
+  "VachaShah/backport": {
+   "stars": 0,
+   "usedBy": 730
+  },
+  "dawidd6/action-delete-branch": {
+   "stars": 11,
+   "usedBy": 729
+  },
+  "patrickedqvist/wait-for-vercel-preview": {
+   "stars": 160,
+   "usedBy": 728
+  },
+  "nuxt-hub/action": {
+   "stars": 44,
+   "usedBy": 725
+  },
+  "uniswap/convert-cidv0-cidv1": {
+   "stars": 11,
+   "usedBy": 724
+  },
+  "seemethere/upload-artifact-s3": {
+   "stars": 4,
+   "usedBy": 723
+  },
+  "reitermarkus/automerge": {
+   "stars": 52,
+   "usedBy": 722
+  },
+  "azure/use-kubelogin": {
+   "stars": 16,
+   "usedBy": 722
+  },
+  "peter-murray/workflow-application-token-action": {
+   "stars": 207,
+   "usedBy": 721
+  },
+  "tailaiw/mind-your-language-action": {
+   "stars": 18,
+   "usedBy": 721
+  },
+  "hugo19941994/delete-draft-releases": {
+   "stars": 10,
+   "usedBy": 718
+  },
+  "retypeapp/action-build": {
+   "stars": 8,
+   "usedBy": 718
+  },
+  "matlab-actions/run-command": {
+   "stars": 51,
+   "usedBy": 717
+  },
+  "trunk-io/trunk-action": {
+   "stars": 248,
+   "usedBy": 714
+  },
+  "tlambert03/setup-qt-libs": {
+   "stars": 19,
+   "usedBy": 711
+  },
+  "LouisBrunner/checks-action": {
+   "stars": 290,
+   "usedBy": 710
+  },
+  "requarks/changelog-action": {
+   "stars": 158,
+   "usedBy": 708
+  },
+  "depot/build-push-action": {
+   "stars": 32,
+   "usedBy": 708
+  },
+  "retypeapp/action-github-pages": {
+   "stars": 8,
+   "usedBy": 706
+  },
+  "zephyrproject-rtos/action-backport": {
+   "stars": 1,
+   "usedBy": 706
+  },
+  "xom9ikk/dotenv": {
+   "stars": 59,
+   "usedBy": 705
+  },
+  "ljharb/rebase": {
+   "stars": 13,
+   "usedBy": 705
+  },
+  "MajorScruffy/delete-old-workflow-runs": {
+   "stars": 13,
+   "usedBy": 702
+  },
+  "unfor19/install-aws-cli-action": {
+   "stars": 80,
+   "usedBy": 701
+  },
+  "scala-steward-org/scala-steward-action": {
+   "stars": 151,
+   "usedBy": 700
+  },
+  "space-wizards/submodule-dependency": {
+   "stars": 1,
+   "usedBy": 699
+  },
+  "romeovs/lcov-reporter-action": {
+   "stars": 171,
+   "usedBy": 699
+  },
+  "YosysHQ/setup-oss-cad-suite": {
+   "stars": 19,
+   "usedBy": 697
+  },
+  "zephyrproject-rtos/action-manifest": {
+   "stars": 7,
+   "usedBy": 697
+  },
+  "tj-actions/pg-restore": {
+   "stars": 12,
+   "usedBy": 697
+  },
+  "robertdebock/molecule-action": {
+   "stars": 56,
+   "usedBy": 694
+  },
+  "cardinalby/git-get-release-action": {
+   "stars": 34,
+   "usedBy": 694
+  },
+  "rymndhng/release-on-push-action": {
+   "stars": 161,
+   "usedBy": 693
+  },
+  "tj-actions/pg-dump": {
+   "stars": 52,
+   "usedBy": 692
+  },
+  "buildjet/setup-node": {
+   "stars": 0,
+   "usedBy": 691
+  },
+  "actions/publish-action": {
+   "stars": 61,
+   "usedBy": 688
+  },
+  "textileio/cloudflare-update-dnslink": {
+   "stars": 16,
+   "usedBy": 688
+  },
+  "actions/setup-elixir": {
+   "stars": 157,
+   "usedBy": 686
+  },
+  "imjohnbo/issue-bot": {
+   "stars": 109,
+   "usedBy": 684
+  },
+  "dante-ev/latex-action": {
+   "stars": 197,
+   "usedBy": 683
+  },
+  "bcomnes/deploy-to-neocities": {
+   "stars": 404,
+   "usedBy": 682
+  },
+  "tgstation/gbp-action": {
+   "stars": 4,
+   "usedBy": 682
+  },
+  "Bhacaz/checkout-files": {
+   "stars": 33,
+   "usedBy": 681
+  },
+  "hashicorp/tfc-workflows-github": {
+   "stars": 178,
+   "usedBy": 681
+  },
+  "checkmarx/ast-github-action": {
+   "stars": 6,
+   "usedBy": 425
+  },
+  "Checkmarx/kics-github-action": {
+   "stars": 7,
+   "usedBy": 65
+  },
+  "xygeni/xygeni-action": {
+   "stars": 5,
+   "usedBy": 130
+  }
+ }
+}
