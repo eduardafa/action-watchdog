@@ -154,3 +154,6 @@
 {"time":"2026-12-31T16:05:53.239Z","repo":"ultralytics/actions","tag":"v0.5.65","what":"new","kind":"version","level":"info","to":"3c4828a70d2c7e7a90469cb1b635ae9529190671"}
 {"time":"2026-12-31T18:05:53.327Z","repo":"pullfrog/pullfrog","tag":"v0","what":"moved","kind":"short","level":"info","from":"40ec803566e90ddf421051726892476428764bbd","to":"3ed90456b5bd6fb78658a9140568296ce3be52a4"}
 {"time":"2026-12-31T18:05:53.327Z","repo":"pullfrog/pullfrog","tag":"v0.1.215","what":"new","kind":"version","level":"info","to":"3ed90456b5bd6fb78658a9140568296ce3be52a4"}
+{"time":"2026-12-31T20:05:45.528Z","repo":"awalsh128/cache-apt-pkgs-action","tag":"v2","what":"moved","kind":"short","level":"info","from":"e2386ded6683564b40299d8b8e2ecd74275cd899","to":"c94039ec936d18cf227a4c6ed35305ea979dd87d"}
+{"time":"2026-12-31T20:05:45.528Z","repo":"awalsh128/cache-apt-pkgs-action","tag":"v2.1.1","what":"new","kind":"version","level":"info","to":"c94039ec936d18cf227a4c6ed35305ea979dd87d"}
+{"time":"2026-12-31T20:05:45.528Z","repo":"github/gh-aw-actions","tag":"v1.5.7","what":"new","kind":"version","level":"info","to":"02143a4a506f066de7127bbe151c649bf983ff4e"}
