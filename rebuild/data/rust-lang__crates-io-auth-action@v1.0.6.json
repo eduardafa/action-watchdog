@@ -1,0 +1,27 @@
+{
+ "name": "rust-lang/crates-io-auth-action",
+ "tag": "v1.0.6",
+ "sha": "3268eb413133e2960fa4ae0e963ca76380c54cd9",
+ "checked": "2026-12-31T10:28:09.719Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/main.js",
+   "kind": "exact match",
+   "released": "1335b3370419c49596e435b2030186cac9ecd31bac75fb8f8d0e60ce9bee5302",
+   "rebuilt": "1335b3370419c49596e435b2030186cac9ecd31bac75fb8f8d0e60ce9bee5302"
+  },
+  {
+   "file": "dist/post.js",
+   "kind": "exact match",
+   "released": "1116b9145d1490be9d81e375685e9a207974f06d792a828338208d6d89e02361",
+   "rebuilt": "1116b9145d1490be9d81e375685e9a207974f06d792a828338208d6d89e02361"
+  }
+ ]
+}

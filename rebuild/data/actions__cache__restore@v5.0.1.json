@@ -1,0 +1,21 @@
+{
+ "name": "actions/cache/restore",
+ "tag": "v5.0.1",
+ "sha": "9255dc7a253b0ccc959486e2bca901246202afeb",
+ "checked": "2026-12-31T10:28:10.004Z",
+ "verdict": "whitespace only",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/restore-only/index.js",
+   "kind": "whitespace only",
+   "released": "f56dadea60ba1fff87f407c3cf7f45bd7c394f744e235398091423fcd7018b86",
+   "rebuilt": "e837ce12244e94f1f2841746f5d7557c59718de25438da4318d1026eb8400cab"
+  }
+ ]
+}
