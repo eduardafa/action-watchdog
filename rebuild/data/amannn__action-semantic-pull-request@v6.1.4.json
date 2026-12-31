@@ -1,0 +1,21 @@
+{
+ "name": "amannn/action-semantic-pull-request",
+ "tag": "v6.1.4",
+ "sha": "66e72920af32222769c386d81f89656ebcb6d6d5",
+ "checked": "2026-12-31T11:27:25.558Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "0da33c222ee7ccd2c2275f6bd546c46e3f4eb4a32ccd76c464d2afefd76ceceb",
+   "rebuilt": "0da33c222ee7ccd2c2275f6bd546c46e3f4eb4a32ccd76c464d2afefd76ceceb"
+  }
+ ]
+}

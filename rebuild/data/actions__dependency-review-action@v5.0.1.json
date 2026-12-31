@@ -1,0 +1,22 @@
+{
+ "name": "actions/dependency-review-action",
+ "tag": "v5.0.1",
+ "sha": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+ "checked": "2026-12-31T11:27:25.669Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "5faa56e8caab9284555d0e0ab616d04f45ad8545921e42df294af5e380d2b29e",
+   "rebuilt": "5faa56e8caab9284555d0e0ab616d04f45ad8545921e42df294af5e380d2b29e"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "docker/login-action",
+ "tag": "v3.7.0",
+ "sha": "c94ce9fb468520275223c153574b00df6fe4bcc9",
+ "checked": "2026-12-31T11:27:26.541Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "0c151bc6d4a74aa824891177f9e2103c156fb98dd573365d81081449bf8ceab0",
+   "rebuilt": "0c151bc6d4a74aa824891177f9e2103c156fb98dd573365d81081449bf8ceab0"
+  }
+ ]
+}
