@@ -1,0 +1,27 @@
+{
+ "name": "bazel-contrib/setup-bazel",
+ "tag": "0.19.0",
+ "sha": "c5acdfb288317d0b5c0bbd7a396a3dc868bb0f86",
+ "checked": "2026-12-31T15:27:08.742Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 2,
+ "files": [
+  {
+   "file": "dist/main/index.js",
+   "kind": "exact match",
+   "released": "6021f6437a744403fab79a86ca5532431d7860bd915bf0dbd001898565a6463c",
+   "rebuilt": "6021f6437a744403fab79a86ca5532431d7860bd915bf0dbd001898565a6463c"
+  },
+  {
+   "file": "dist/post/index.js",
+   "kind": "exact match",
+   "released": "f920fd71cc783962f0a6512289a8457064053e9d5efc6d217919bae82b649249",
+   "rebuilt": "f920fd71cc783962f0a6512289a8457064053e9d5efc6d217919bae82b649249"
+  }
+ ]
+}

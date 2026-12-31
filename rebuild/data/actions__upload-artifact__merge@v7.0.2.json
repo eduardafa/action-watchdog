@@ -1,0 +1,22 @@
+{
+ "name": "actions/upload-artifact/merge",
+ "tag": "v7.0.2",
+ "sha": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+ "checked": "2026-12-31T15:27:08.471Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "release"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/merge/index.js",
+   "kind": "exact match",
+   "released": "33c8c740ba568f56e119e53a38e19e8187cb0b043daec78a6525cca26d5be377",
+   "rebuilt": "33c8c740ba568f56e119e53a38e19e8187cb0b043daec78a6525cca26d5be377"
+  }
+ ]
+}

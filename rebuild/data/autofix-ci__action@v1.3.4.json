@@ -1,0 +1,21 @@
+{
+ "name": "autofix-ci/action",
+ "tag": "v1.3.4",
+ "sha": "c5b2d67aa2274e7b5a18224e8171550871fc7e4a",
+ "checked": "2026-12-31T15:27:08.232Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "index.dist.js",
+   "kind": "exact match",
+   "released": "5df44a44167e7dfed0ab0ae1ff1a267e3b41499a65a2f60d10059e221e1d4308",
+   "rebuilt": "5df44a44167e7dfed0ab0ae1ff1a267e3b41499a65a2f60d10059e221e1d4308"
+  }
+ ]
+}
