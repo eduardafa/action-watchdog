@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/create-or-update-comment",
+ "tag": "v5.0.0",
+ "sha": "e8674b075228eee787fea43ef493e45ece1004c9",
+ "checked": "2026-12-31T07:26:56.643Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "66f4a92db2f77c33c8b5ada0a5c7100236b0c542760dbeac41b2e5889db71329",
+   "rebuilt": "66f4a92db2f77c33c8b5ada0a5c7100236b0c542760dbeac41b2e5889db71329"
+  }
+ ]
+}

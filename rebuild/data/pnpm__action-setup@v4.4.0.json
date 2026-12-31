@@ -1,0 +1,21 @@
+{
+ "name": "pnpm/action-setup",
+ "tag": "v4.4.0",
+ "sha": "fc06bc1257f339d1d5d8b3a19a8cae5388b55320",
+ "checked": "2026-12-31T07:26:56.771Z",
+ "verdict": "different",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 2,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "0afb261fe492f337c1d2a0447cffeecad890b7a7ca7c52570c744e08017748a9",
+   "rebuilt": "38c8abdf9bc4ccefa422d18763bc639f9ae1791084a2d60d4bc06d2bb8b930f5"
+  }
+ ]
+}
