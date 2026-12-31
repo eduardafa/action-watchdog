@@ -1,0 +1,21 @@
+{
+ "name": "dependabot/fetch-metadata",
+ "tag": "v3.1.0",
+ "sha": "25dd0e34f4fe68f24cc83900b1fe3fe149efef98",
+ "checked": "2026-12-31T16:26:45.709Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "7cf88d82c817c921f8b6f95c1ba139ed0f7b7f822d789e11688013212be2c763",
+   "rebuilt": "7cf88d82c817c921f8b6f95c1ba139ed0f7b7f822d789e11688013212be2c763"
+  }
+ ]
+}

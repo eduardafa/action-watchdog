@@ -1,0 +1,21 @@
+{
+ "name": "docker/bake-action",
+ "tag": "v7.5.0",
+ "sha": "59cb1203cd42bcefd40a1b6d73b589e48c86040e",
+ "checked": "2026-12-31T16:26:46.622Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "7a3e2613c0606f57cbdde86f51ee5f12c003d3ad11ce8169b8926c72fbad020a",
+   "rebuilt": "7a3e2613c0606f57cbdde86f51ee5f12c003d3ad11ce8169b8926c72fbad020a"
+  }
+ ]
+}
