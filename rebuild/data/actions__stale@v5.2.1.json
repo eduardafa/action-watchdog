@@ -1,0 +1,22 @@
+{
+ "name": "actions/stale",
+ "tag": "v5.2.1",
+ "sha": "f7176fd3007623b69d27091f9b9d4ab7995f0a06",
+ "checked": "2026-12-31T23:27:30.463Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "ce8058183e4124a18df34dac39eb9e7316ed34e75d6a97597417b130b095feef",
+   "rebuilt": "ce8058183e4124a18df34dac39eb9e7316ed34e75d6a97597417b130b095feef"
+  }
+ ]
+}

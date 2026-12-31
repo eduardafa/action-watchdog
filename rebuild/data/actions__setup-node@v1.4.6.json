@@ -1,0 +1,21 @@
+{
+ "name": "actions/setup-node",
+ "tag": "v1.4.6",
+ "sha": "f1f314fca9dfce2769ece7d933488f076716723e",
+ "checked": "2026-12-31T23:27:30.412Z",
+ "verdict": "exact match",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "19f292a23b37721e38f39fa8836fd847649bfd90b626e424c08f811e06d3d8da",
+   "rebuilt": "19f292a23b37721e38f39fa8836fd847649bfd90b626e424c08f811e06d3d8da"
+  }
+ ]
+}

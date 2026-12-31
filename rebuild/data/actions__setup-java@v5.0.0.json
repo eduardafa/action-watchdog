@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-java",
+ "tag": "v5.0.0",
+ "sha": "dded0888837ed1f317902acf8a20df0ad188d165",
+ "checked": "2026-12-31T23:27:30.923Z",
+ "verdict": "whitespace only",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "whitespace only",
+   "released": "6b67646f1dc3426d6d7839c5f164a9af6bd19731c1f342ebd7edb5a10fa6ab08",
+   "rebuilt": "4aab93655c26a0b9279e5914e6b88dab641d4d0dde39f973f94178077e6ef280"
+  },
+  {
+   "file": "dist/cleanup/index.js",
+   "kind": "whitespace only",
+   "released": "58fa37d55ff3d710094350d2168687d3d898a36f64487b47638694dfe5b14357",
+   "rebuilt": "e61974654f38c6b1896591b68835eacbc02702dfbdde81cf8413d7af06de9c5e"
+  }
+ ]
+}
