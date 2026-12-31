@@ -142,3 +142,4 @@
 {"time":"2026-12-31T07:05:46.127Z","repo":"taiki-e/install-action","tag":"yq","what":"moved","kind":"named","level":"info","from":"5d630eb7761b4cdae3e4b9352fcd537001308bc0","to":"927f37951210bd1373c17ff8f707eae6989d1c7b"}
 {"time":"2026-12-31T07:05:46.127Z","repo":"taiki-e/install-action","tag":"zizmor","what":"moved","kind":"named","level":"info","from":"ffaa6d972561119956dd8f7a98887fd92f4825bd","to":"8c94653116c946c0fe3691a64fc188b9ddac6abe"}
 {"time":"2026-12-31T07:05:46.127Z","repo":"taiki-e/install-action","tag":"zola","what":"moved","kind":"named","level":"info","from":"054ef2941e248fe8a8ef1e9f8eb33bb7895822a3","to":"b88ab3de3843de3c3eb86de320cb691f6e2071a7"}
+{"time":"2026-12-31T11:05:50.316Z","repo":"peterjgrainger/action-create-branch","tag":"v4","what":"new","kind":"short","level":"info","to":"4b81ce657e255acd677cc6c55c9c763654be3aef"}
