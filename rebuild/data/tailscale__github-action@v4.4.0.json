@@ -1,0 +1,27 @@
+{
+ "name": "tailscale/github-action",
+ "tag": "v4.4.0",
+ "sha": "064b10558093f38325e838ddea35486bdc6b1d5c",
+ "checked": "2026-12-31T13:27:26.921Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "212f69087325ccc5f706ec72fba1027b12a696dd092f6ee4461a78dfd28094e7",
+   "rebuilt": "212f69087325ccc5f706ec72fba1027b12a696dd092f6ee4461a78dfd28094e7"
+  },
+  {
+   "file": "dist/logout/index.js",
+   "kind": "exact match",
+   "released": "407e872916fe7cdb7cc84a766e2dd47785a907092b06a77af6842ddd61e69de4",
+   "rebuilt": "407e872916fe7cdb7cc84a766e2dd47785a907092b06a77af6842ddd61e69de4"
+  }
+ ]
+}

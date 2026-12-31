@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/find-comment",
+ "tag": "v4.0.0",
+ "sha": "b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad",
+ "checked": "2026-12-31T13:27:26.797Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "8a95a0d12d77e19bd06c2f4420757265c96931811af5905aeb091eeeb2127b14",
+   "rebuilt": "8a95a0d12d77e19bd06c2f4420757265c96931811af5905aeb091eeeb2127b14"
+  }
+ ]
+}

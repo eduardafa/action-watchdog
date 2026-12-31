@@ -1,0 +1,21 @@
+{
+ "name": "actions-ecosystem/action-remove-labels",
+ "tag": "v1.2.0",
+ "sha": "2ce5d41b4b6aa8503e285553f75ed56e0a40bae0",
+ "checked": "2026-12-31T13:27:26.776Z",
+ "verdict": "different",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "567c702ccf6f5f525f435261d311d448f6cf2f3d7ffab8cf62e1df474bdb292b",
+   "rebuilt": "20318f60bc20c13b6dde93ee6758683978668ba7317ada08865b2b019eb70578"
+  }
+ ]
+}
