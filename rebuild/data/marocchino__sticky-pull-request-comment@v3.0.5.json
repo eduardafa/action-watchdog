@@ -1,0 +1,22 @@
+{
+ "name": "marocchino/sticky-pull-request-comment",
+ "tag": "v3.0.5",
+ "sha": "5770ad5eb8f42dd2c4f34da00c94c5381e49af88",
+ "checked": "2026-12-31T17:26:52.174Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "204479f886c669d89a463c1109b90cf1ca2889bf7d455b3195c5dfa98fb0d9cc",
+   "rebuilt": "204479f886c669d89a463c1109b90cf1ca2889bf7d455b3195c5dfa98fb0d9cc"
+  }
+ ]
+}

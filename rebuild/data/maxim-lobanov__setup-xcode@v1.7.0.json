@@ -1,0 +1,21 @@
+{
+ "name": "maxim-lobanov/setup-xcode",
+ "tag": "v1.7.0",
+ "sha": "ed7a3b1fda3918c0306d1b724322adc0b8cc0a90",
+ "checked": "2026-12-31T17:26:51.743Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "4b7a1d661a1e7a5e29767c2f27ca356018c896e2d492266d4aa19217821fb9cb",
+   "rebuilt": "4b7a1d661a1e7a5e29767c2f27ca356018c896e2d492266d4aa19217821fb9cb"
+  }
+ ]
+}

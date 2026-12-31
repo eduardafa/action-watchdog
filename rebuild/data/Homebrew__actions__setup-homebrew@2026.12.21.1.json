@@ -1,0 +1,8 @@
+{
+ "name": "Homebrew/actions/setup-homebrew",
+ "tag": "2026.12.21.1",
+ "sha": "adc387859055a3361ce97cd8b835d79563269a3f",
+ "checked": "2026-12-31T17:26:52.934Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}

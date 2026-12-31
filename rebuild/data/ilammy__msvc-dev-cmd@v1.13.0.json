@@ -1,0 +1,8 @@
+{
+ "name": "ilammy/msvc-dev-cmd",
+ "tag": "v1.13.0",
+ "sha": "0b201ec74fa43914dc39ae48a89fd1d8cb592756",
+ "checked": "2026-12-31T17:26:51.704Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
