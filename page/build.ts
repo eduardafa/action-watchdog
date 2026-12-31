@@ -156,7 +156,7 @@ ${lateNotice}
 ${rows.map(listRow).join('\n')}
 </tbody>
 </table>
-<nav id="pager" class="pager" aria-label="Pages of the list" hidden></nav>
+<nav id="pager" class="pager" aria-label="Pages of the list" hidden><div id="numbers" class="pager"></div><form id="jump" class="pager" novalidate><label for="to">Go to page</label><input id="to" type="number" inputmode="numeric" min="1" required><button class="plain">Go</button></form></nav>
 <p id="empty" hidden>We don’t watch that action. The list covers the ${count(repos.length)} projects we picked, nearly all by how many others use them.</p>
 <section>
 <h2>What the words mean</h2>

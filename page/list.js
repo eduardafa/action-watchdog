@@ -6,6 +6,9 @@ const table = document.getElementById('list')
 const body = table.tBodies[0]
 const shown = document.getElementById('shown')
 const pager = document.getElementById('pager')
+const numbers = document.getElementById('numbers')
+const jump = document.getElementById('jump')
+const wanted = document.getElementById('to')
 const empty = document.getElementById('empty')
 const number = (text) => (text ? Number(text) : undefined)
 const rows = [...body.rows].map((row, place) => ({ row, place, name: row.cells[0].textContent, stars: number(row.dataset.stars), used: number(row.dataset.used) }))
@@ -40,7 +43,9 @@ function draw() {
   const total = found.length.toLocaleString('en-US')
   shown.textContent = !found.length ? 'No projects found' : pages === 1 ? `${total} ${found.length === 1 ? 'project' : 'projects'}` : `${first.toLocaleString('en-US')} to ${last.toLocaleString('en-US')} of ${total} projects`
   pager.hidden = pages === 1
-  pager.replaceChildren(
+  wanted.max = pages
+  wanted.value = ''
+  numbers.replaceChildren(
     button('Previous', current > 1 ? current - 1 : undefined),
     ...pageNumbers(current, pages).map((n) => (n ? button(String(n), n, { 'aria-label': `Page ${n}`, ...(n === current && { 'aria-current': 'page' }) }) : gap())),
     button('Next', current < pages ? current + 1 : undefined),
@@ -68,5 +73,10 @@ function fromAddress() {
 
 box.addEventListener('input', () => go({ search: box.value }))
 choice.addEventListener('change', () => go({ sort: choice.value }))
+jump.addEventListener('submit', (event) => {
+  event.preventDefault()
+  if (wanted.value) go({ page: Math.trunc(Number(wanted.value)) }, true)
+  else wanted.focus()
+})
 addEventListener('popstate', fromAddress)
 fromAddress()
