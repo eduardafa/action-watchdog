@@ -4,6 +4,7 @@ import { feed } from '../alerts/feed.ts'
 import { type Result, newest } from '../rebuild/release.ts'
 import { shareAnswered } from '../rebuild/used.ts'
 import { type Event, kindOf } from '../watch/rules.ts'
+import { FIRST_SORT, PER_PAGE, SORTS } from './order.js'
 import { attacksOn, rebuildsOf, recordFile, recordOf } from './records.ts'
 import { releasesBody } from './releases.ts'
 import { replayBody } from './replay.ts'
@@ -120,6 +121,13 @@ ${usage ? shareText() : ''}
 </section>
 <script type="module" src="check/page.js"></script>`, '', "'self' https://api.github.com https://raw.githubusercontent.com")
 
+const popularity = optional('page/popularity.json', { repos: {} })
+const short = (n: number | undefined) => (n === undefined ? '–' : n.toLocaleString('en-US', { notation: 'compact', maximumFractionDigits: 1 }))
+function listRow(r: Row, place: number): string {
+  const { stars, usedBy } = popularity.repos[r.repo] ?? {}
+  return `<tr data-stars="${h(stars ?? '')}" data-used="${h(usedBy ?? '')}"${place >= PER_PAGE ? ' hidden' : ''}><th scope="row"><a href="a/${h(encodeURIComponent(r.file))}">${h(r.repo)}</a></th><td>${badge(r.tags)}</td><td>${badge(r.code)}${r.regular[0] && r.code.label !== 'Waiting for rebuild' ? ` <span class="quiet mono">${h(r.regular[0].tag)}</span>` : ''}</td><td class="number"><span class="unit">Used by </span>${short(usedBy)}</td><td class="number">${short(stars)}<span class="unit"> stars</span></td></tr>`
+}
+
 const replayFile = join(root, 'replay/results.json')
 const count = (n: number) => n.toLocaleString('en-US')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
@@ -136,13 +144,19 @@ ${lateNotice}
 <div><dt>Match their source exactly</dt><dd>${matching} <small>of ${rebuilt.length} rebuilt</small></dd></div>
 <div><dt>Last check</dt><dd class="time">${when(lastCheck)}</dd></div>
 </dl>
+<noscript><link rel="stylesheet" href="no-script.css"></noscript>
+<div class="tools">
 <p class="search"><label for="q">Find an action</label><input id="q" type="search" placeholder="actions/checkout" autocomplete="off" spellcheck="false"></p>
-<table>
-<thead><tr><th scope="col">Action</th><th scope="col">Versions</th><th scope="col">Compiled code</th></tr></thead>
+<p class="search"><label for="sort">Sort by</label><select id="sort">${Object.entries(SORTS).map(([value, label]) => `<option value="${value}"${value === FIRST_SORT ? ' selected' : ''}>${h(label)}</option>`).join('')}</select></p>
+</div>
+<p id="shown" class="quiet" role="status" tabindex="-1"></p>
+<table id="list">
+<thead><tr><th scope="col">Action</th><th scope="col">Versions</th><th scope="col">Compiled code</th><th scope="col" class="number">Used by</th><th scope="col" class="number">Stars</th></tr></thead>
 <tbody>
-${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file))}">${h(r.repo)}</a></th><td>${badge(r.tags)}</td><td>${badge(r.code)}${r.regular[0] && r.code.label !== 'Waiting for rebuild' ? ` <span class="quiet mono">${h(r.regular[0].tag)}</span>` : ''}</td></tr>`).join('\n')}
+${rows.map(listRow).join('\n')}
 </tbody>
 </table>
+<nav id="pager" class="pager" aria-label="Pages of the list" hidden></nav>
 <p id="empty" hidden>We don’t watch that action. The list covers the ${count(repos.length)} projects we picked, nearly all by how many others use them.</p>
 <section>
 <h2>What the words mean</h2>
@@ -156,9 +170,10 @@ ${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file)
 <dt>Some versions</dt><dd>We rebuilt the versions that well-known repositories use, not every new one.</dd>
 <dt>Tags only</dt><dd>We watch its versions but don’t rebuild it. Many of these have no compiled file.</dd>
 </dl>
+${popularity.usedByFrom ? `<p>“Used by” counts the public repositories that use an action, according to <a href="https://packages.ecosyste.ms/">ecosyste.ms</a> on ${day(popularity.usedByFrom)}. GitHub doesn’t publish downloads for actions. Stars are for the whole project, which may be much more than an action.</p>` : ''}
 <p>We can only see changes made after we started watching a project: ${day(WATCHING_SINCE)} at the earliest.</p>
 </section>
-<script src="search.js"></script><script src="go.js"></script>`)
+<script type="module" src="list.js"></script><script src="go.js"></script>`)
 
 const SHOWN = 30
 function detail(r: Row): string {
@@ -200,7 +215,7 @@ writeFileSync(join(out, 'feed.xml'), feed(events, h))
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
 if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying real attacks · Action Watchdog', replayBody(read('replay/results.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE, watched })))
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
-for (const f of ['style.css', 'search.js', 'go.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
+for (const f of ['style.css', 'no-script.css', 'order.js', 'list.js', 'go.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
 cpSync(join(import.meta.dirname, '../check'), join(out, 'check'), { recursive: true, filter: (f) => !/(\.test|\/find)\.js$/.test(f) })
 const cases = optional('replay/cases.json', [])
 const records = [

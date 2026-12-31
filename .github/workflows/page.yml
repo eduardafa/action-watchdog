@@ -32,7 +32,12 @@ jobs:
         with:
           node-version: 24
           package-manager-cache: false
-      - run: node --test page/page.test.ts
+      - run: node --test page/page.test.ts page/order.test.js
+      - name: Update the star counts, or keep the saved ones
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node page/popularity.ts
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |

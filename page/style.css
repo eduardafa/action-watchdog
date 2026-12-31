@@ -36,6 +36,18 @@ main li { max-width: 65ch; margin-block: .3rem; }
 .totals .time { font-size: 1.1rem; line-height: 2.2; }
 .totals .bad { color: var(--bad); }
 .search label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.tools { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.tools .search { flex: 1 1 16rem; max-width: 28rem; margin-bottom: 0; }
+.search select { width: 100%; }
+#shown { margin: 1rem 0 .5rem; scroll-margin-top: 1rem; }
+#shown:focus { outline: none; }
+main .number { text-align: right; font-variant-numeric: tabular-nums; }
+main .number:last-child { padding-right: 0; }
+.unit { display: none; }
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 1.25rem 0; }
+.pager button { min-width: 2.6rem; }
+.pager button:disabled { color: var(--quiet); border-color: var(--line); cursor: default; }
+.pager [aria-current] { background: var(--link); color: var(--bg); font-weight: 600; }
 .search input { width: 100%; max-width: 28rem; font: inherit; color: inherit; background: transparent; padding: .55rem .7rem; border: 1px solid var(--quiet); border-radius: 4px; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: .55rem 1rem .55rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -117,6 +129,8 @@ footer { padding-block: 2rem; margin-top: 3rem; border-top: 1px solid var(--line
   main > table tr { display: grid; grid-template-columns: 1fr; padding: .65rem 0; border-bottom: 1px solid var(--line); }
   main > table tr > * { border: 0; padding: .1rem 0; }
   main > table td { font-size: .92rem; }
+  main > table .number { text-align: left; color: var(--quiet); }
+  .unit { display: inline; }
   main .tags.wide td:first-child { white-space: normal; }
   .cases th, .cases td { padding-right: .6rem; }
   .cases .status { white-space: normal; }
