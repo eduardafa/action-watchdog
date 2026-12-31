@@ -22,3 +22,5 @@
 | [0018](0018-job-reach.md) | What each job can reach |
 | [0019](0019-lock-files.md) | Reading lock files |
 | [0020](0020-check-page.md) | The page that checks a repository |
+| [0021](0021-replay-button.md) | The "Replay the attack" button |
+| [0022](0022-used-versions.md) | Rebuilding the versions people use |

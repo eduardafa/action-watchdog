@@ -2,8 +2,9 @@ import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync,
 import { dirname, join } from 'node:path'
 import { feed } from '../alerts/feed.ts'
 import { type Result, newest } from '../rebuild/release.ts'
+import { shareAnswered } from '../rebuild/used.ts'
 import { type Event, kindOf } from '../watch/rules.ts'
-import { attacksOn, recordFile, recordOf } from './records.ts'
+import { attacksOn, rebuildsOf, recordFile, recordOf } from './records.ts'
 import { releasesBody } from './releases.ts'
 import { replayBody } from './replay.ts'
 import { type Status, codeStatus, latestStatus, tagStatus } from './status.ts'
@@ -65,17 +66,31 @@ ${body}
 </html>
 `
 
+const optional = (f: string, otherwise: any) => (existsSync(join(root, f)) ? read(f) : otherwise)
+const everyVersion: string[] | undefined = optional('data/actions.json', undefined)?.map((a: any) => a.name)
+const isRegular = (r: Result) => everyVersion?.includes(r.name) ?? true
+const usedOnly = (n: number): Status => ({ label: 'Some versions', detail: `We don’t rebuild every version of this one. We rebuilt ${n} that well-known repositories use, listed below.`, tone: 'none' })
+
 const repos = watched.filter((r) => state.repos[r]).map((repo, rank) => {
   const mine = events.filter((e) => e.repo === repo)
   const all = results.filter((r) => r.name === repo || r.name.startsWith(`${repo}/`)).sort((a, b) => newestFirst(a.tag, b.tag))
   const tags = state.repos[repo].tags
   const latest = newest(tags)
-  return { repo, rank, events: mine, results: all, tags: tagStatus(mine), code: latestStatus(latest, latest && tags[latest], all, notes), file: `${repo.replace('/', '__')}.html`, down: state.unreachable[repo] as string | undefined }
+  const regular = all.filter(isRegular)
+  return { repo, rank, events: mine, results: all, tags: tagStatus(mine), regular, code: all.length && !regular.length ? usedOnly(all.length) : latestStatus(latest, latest && tags[latest], regular, notes), file: `${repo.replace('/', '__')}.html`, down: state.unreachable[repo] as string | undefined }
 })
 type Row = (typeof repos)[number]
 const urgency = (r: Row) => (r.tags.tone === 'bad' ? 0 : r.tags.tone === 'look' || r.code.label === 'Under review' ? 1 : 2)
 const rows = [...repos].sort((a, b) => urgency(a) - urgency(b) || a.rank - b.rank)
 
+const known = { results, past: optional('data/past-releases.json', []), corrections: optional('data/corrections.json', {}), notes }
+const usage = optional('usage/versions.json', undefined)
+function shareText(): string {
+  const answered = new Set(watched.flatMap((repo) => rebuildsOf(repo, known).filter((r) => r.label !== 'Can’t check').flatMap((r) => [repo, renamed[repo]].filter(Boolean).map((name) => `${name}${r.path && `/${r.path}`}`.toLowerCase() + `@${r.sha}`))))
+  const share = shareAnswered(usage.versions, (name, sha) => answered.has(`${name}@${sha}`))
+  const percent = (n: number) => `${Math.floor(n * 100)}%`
+  return `<p>How often can we answer? We looked at ${usage.repositories} well-known repositories. Counting every time one of them uses a JavaScript action, we have rebuilt <strong>${percent(share.uses)}</strong>. Counting each version once, it is <strong>${percent(share.versions)}</strong>, because many versions are used by one repository only. We rebuild the most used ones first.</p>`
+}
 const repoForm = (button: string) => `<form id="check" class="check" action="check.html">
 <label for="repo">Check a public repository</label>
 <div><input id="repo" type="text" inputmode="url" placeholder="owner/name or its GitHub address" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="mistake"><button>${button}</button></div>
@@ -100,6 +115,7 @@ ${lateNotice}
 <dt>Known bad</dt><dd>This exact commit was part of a published attack.</dd>
 <dt>Not watched, or commit not recognised</dt><dd>We can’t answer. That is neither good nor bad.</dd>
 </dl>
+${usage ? shareText() : ''}
 <p>The check runs in your browser, which asks GitHub for the files directly. We never learn which repository you checked. For other workflow mistakes, such as risky triggers, try <a href="https://github.com/zizmorcore/zizmor">zizmor</a>.</p>
 </section>
 <script type="module" src="check/page.js"></script>`, '', "'self' https://api.github.com https://raw.githubusercontent.com")
@@ -107,7 +123,7 @@ ${lateNotice}
 const replayFile = join(root, 'replay/results.json')
 const count = (n: number) => n.toLocaleString('en-US')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
-const rebuilt = repos.filter((r) => r.results.length)
+const rebuilt = repos.filter((r) => r.regular.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
 <p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${count(repos.length)} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
@@ -124,7 +140,7 @@ ${lateNotice}
 <table>
 <thead><tr><th scope="col">Action</th><th scope="col">Versions</th><th scope="col">Compiled code</th></tr></thead>
 <tbody>
-${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file))}">${h(r.repo)}</a></th><td>${badge(r.tags)}</td><td>${badge(r.code)}${r.results[0] && r.code.label !== 'Waiting for rebuild' ? ` <span class="quiet mono">${h(r.results[0].tag)}</span>` : ''}</td></tr>`).join('\n')}
+${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file))}">${h(r.repo)}</a></th><td>${badge(r.tags)}</td><td>${badge(r.code)}${r.regular[0] && r.code.label !== 'Waiting for rebuild' ? ` <span class="quiet mono">${h(r.regular[0].tag)}</span>` : ''}</td></tr>`).join('\n')}
 </tbody>
 </table>
 <p id="empty" hidden>We don’t watch that action. The list covers the ${count(repos.length)} projects we picked, nearly all by how many others use them.</p>
@@ -137,6 +153,7 @@ ${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file)
 <dt>Under review</dt><dd>Our build came out different and nobody has looked yet. It isn’t an accusation: different tool versions are the usual cause.</dd>
 <dt>Explained</dt><dd>It differs, and we know why.</dd>
 <dt>Waiting for rebuild</dt><dd>There is a newer version we haven’t rebuilt yet. The next rebuild run picks it up.</dd>
+<dt>Some versions</dt><dd>We rebuilt the versions that well-known repositories use, not every new one.</dd>
 <dt>Tags only</dt><dd>We watch its versions but don’t rebuild it. Many of these have no compiled file.</dd>
 </dl>
 <p>We can only see changes made after we started watching a project: ${day(WATCHING_SINCE)} at the earliest.</p>
@@ -161,7 +178,7 @@ ${r.down ? `<p class="notice">We haven’t been able to reach this project since
 ${lateNotice}
 <div class="pair">
 <section><h2>Versions</h2>${more(r.tags)}<p class="quiet">Last check: ${when(lastCheck)}</p></section>
-<section><h2>Compiled code</h2>${more(r.code)}${r.results[0] ? `<p class="quiet"><span class="mono">${h(r.results[0].tag)}</span>, rebuilt ${when(r.results[0].checked)}</p>` : ''}</section>
+<section><h2>Compiled code</h2>${more(r.code)}${r.regular[0] ? `<p class="quiet"><span class="mono">${h(r.regular[0].tag)}</span>, rebuilt ${when(r.regular[0].checked)}</p>` : ''}</section>
 </div>
 ${r.results.length ? `<section><h2>Rebuilds</h2>${r.results.map((x) => {
     const s = codeStatus(x, notes)
@@ -185,9 +202,7 @@ if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replay
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
 for (const f of ['style.css', 'search.js', 'go.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
 cpSync(join(import.meta.dirname, '../check'), join(out, 'check'), { recursive: true, filter: (f) => !/(\.test|\/find)\.js$/.test(f) })
-const optional = (f: string, otherwise: any) => (existsSync(join(root, f)) ? read(f) : otherwise)
 const cases = optional('replay/cases.json', [])
-const known = { results, past: optional('data/past-releases.json', []), corrections: optional('data/corrections.json', {}), notes }
 const records = [
   ...repos.map((r) => recordOf(r.repo, state.repos[r.repo], r.events, known, cases, r.down)),
   ...cases.filter((c: any) => !state.repos[c.repo]).map((c: any) => ({ repo: c.repo, watched: false, attacks: attacksOn(c.repo, cases) })),

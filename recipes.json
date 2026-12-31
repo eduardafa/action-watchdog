@@ -86,5 +86,17 @@
   },
   "actions-rs/toolchain": {
     "why": "Can't be rebuilt: @actions-rs/core is only on GitHub Packages, which needs a login. Untrusted code never gets one."
+  },
+  "actions/dependency-review-action": {
+    "build": [
+      "build",
+      "package"
+    ]
+  },
+  "dorny/paths-filter": {
+    "build": [
+      "build",
+      "pack"
+    ]
   }
 }

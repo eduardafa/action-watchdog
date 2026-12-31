@@ -79,16 +79,23 @@ function pinFor({ target, verdict, kind }) {
   return known ? { replacement: `${target.repo}${folderOf(target.path)}@${verdict.sha} # ${verdict.version}` } : { how: 'We don’t know which release this is. Pick one from the project, and use its full commit.' }
 }
 
+export function isYours(part, repo) {
+  if (!part.path || !Array.isArray(part.path)) return true
+  const file = (part.action ?? part.workflow).toLowerCase()
+  return file.endsWith('@head') && [`${repo.toLowerCase()}/`, `${repo.toLowerCase()}@`].some((start) => file.startsWith(start))
+}
+
 export function toPin(repo, uses, jobs) {
   const exposed = new Set(jobs.filter((job) => job.exposed).map(jobKey))
-  const open = uses.filter((use) => canChange(use) && use.repo?.toLowerCase() !== repo.toLowerCase() && !['bad', 'moved'].includes(use.verdict.status))
-  return [...Map.groupBy(open, (use) => use.written).values()]
-    .map((same) => ({ written: same[0].written, uses: same.length, exposed: same.some((use) => exposed.has(jobKey(use))), ...pinFor(same[0]) }))
+  const places = uses.flatMap((use) => [use, ...use.inside.filter((part) => isYours(part, repo))].map((part) => ({ part, exposed: exposed.has(jobKey(use)), place: JSON.stringify([part.action ?? part.workflow, part.line]) })))
+  const open = places.filter(({ part }) => canChange(part) && part.repo?.toLowerCase() !== repo.toLowerCase() && !['bad', 'moved'].includes(part.verdict.status))
+  return [...Map.groupBy(open, ({ part }) => part.written).values()]
+    .map((same) => ({ written: same[0].part.written, uses: new Set(same.map(({ place }) => place)).size, exposed: same.some((use) => use.exposed), ...pinFor(same[0].part) }))
     .sort((a, b) => b.exposed - a.exposed || b.uses - a.uses || a.written.localeCompare(b.written))
 }
 
-export function looseInside(uses) {
-  const found = uses.filter((use) => !canChange(use)).flatMap((use) => use.inside.filter(canChange).map((part) => [...part.path, part.written].join(' → ')))
+export function looseInside(repo, uses) {
+  const found = uses.filter((use) => !canChange(use)).flatMap((use) => use.inside.filter((part) => canChange(part) && !isYours(part, repo)).map((part) => [...part.path, part.written].join(' → ')))
   return [...new Set(found)].sort()
 }
 

@@ -1,12 +1,15 @@
 // Lists the releases to rebuild, as JSON. Usage: node rebuild/plan.ts new|baseline|ACTION,ACTION
-//   new:      versions without a result: each action's newest, and any that appeared or moved in the last 7 days
+//   new:      versions without a result: each action's newest, any that appeared or moved in the last 7 days,
+//             and a few of the versions other people use, most used first
 //   baseline: the 50 releases from the first experiment
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Event } from '../watch/rules.ts'
 import { type Release, type Result, idOf, newest } from './release.ts'
+import { usedReleases } from './used.ts'
 
 const MOST = 20
+const USED_PER_RUN = 4
 const root = join(import.meta.dirname, '..')
 const actions: (Release & { repo: string })[] = JSON.parse(readFileSync(join(root, 'data/actions.json'), 'utf8'))
 const what = process.argv[2] ?? 'new'
@@ -36,5 +39,6 @@ function fresh(): Release[] {
   }
   return [...latest.values()].filter((r) => { try { return !done(r) } catch { return false } })
 }
-const list = what === 'new' ? fresh().slice(0, MOST) : actions.filter((a) => what === 'baseline' || what.split(',').includes(a.name)).map(pick)
+const once = (list: Release[]) => [...new Map(list.map((r) => [idOf(r), r])).values()]
+const list = what === 'new' ? once([...fresh().slice(0, MOST), ...usedReleases(root).slice(0, USED_PER_RUN)]) : actions.filter((a) => what === 'baseline' || what.split(',').includes(a.name)).map(pick)
 console.log(JSON.stringify(list.map((r) => ({ ...r, id: idOf(r) }))))

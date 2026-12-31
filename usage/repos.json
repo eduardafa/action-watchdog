@@ -1,0 +1,205 @@
+{
+ "chosen": "2026-12-31T04:31:59.307Z",
+ "languages": [
+  {
+   "language": "JavaScript",
+   "measured": [
+    "affaan-m/ECC",
+    "react/react",
+    "DietrichGebert/ponytail",
+    "twbs/bootstrap",
+    "Snailclimb/JavaGuide",
+    "vercel/next.js",
+    "Chalarangelo/30-seconds-of-code",
+    "addyosmani/agent-skills",
+    "mrdoob/three.js",
+    "nodejs/node"
+   ],
+   "reserved": [
+    "CyC2018/CS-Notes",
+    "Leonxlnx/taste-skill",
+    "tt-a1i/archify"
+   ]
+  },
+  {
+   "language": "TypeScript",
+   "measured": [
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "microsoft/vscode",
+    "anthropics/claude-code",
+    "iptv-org/iptv",
+    "yangshun/tech-interview-handbook"
+   ],
+   "reserved": [
+    "nilbuild/developer-roadmap",
+    "n8n-io/n8n",
+    "garrytan/gstack"
+   ]
+  },
+  {
+   "language": "Python",
+   "measured": [
+    "public-apis/public-apis",
+    "EbookFoundation/free-programming-books",
+    "vinta/awesome-python",
+    "NousResearch/hermes-agent",
+    "TheAlgorithms/Python",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "huggingface/transformers",
+    "langgenius/dify"
+   ],
+   "reserved": [
+    "practical-tutorials/project-based-learning",
+    "microsoft/markitdown",
+    "Graphify-Labs/graphify"
+   ]
+  },
+  {
+   "language": "Go",
+   "measured": [
+    "avelino/awesome-go",
+    "ollama/ollama",
+    "JuliusBrussee/caveman",
+    "fatedier/frp",
+    "infiniflow/ragflow",
+    "syncthing/syncthing",
+    "gin-gonic/gin",
+    "junegunn/fzf",
+    "jesseduffield/lazygit",
+    "caddyserver/caddy"
+   ],
+   "reserved": [
+    "microsoft/TypeScript",
+    "gohugoio/hugo",
+    "netdata/netdata"
+   ]
+  },
+  {
+   "language": "Rust",
+   "measured": [
+    "anomalyco/opencode",
+    "ultraworkers/claw-code",
+    "clash-verge-rev/clash-verge-rev",
+    "openai/codex",
+    "rustdesk/rustdesk",
+    "pbakaus/impeccable",
+    "rust-lang/rust",
+    "tauri-apps/tauri",
+    "denoland/deno",
+    "oven-sh/bun"
+   ],
+   "reserved": [
+    "farion1231/cc-switch",
+    "ruvnet/RuView",
+    "zed-industries/zed"
+   ]
+  },
+  {
+   "language": "Java",
+   "measured": [
+    "NationalSecurityAgency/ghidra",
+    "iluwatar/java-design-patterns",
+    "spring-projects/spring-boot",
+    "doocs/advanced-java",
+    "MisterBooo/LeetCodeAnimation",
+    "termux/termux-app",
+    "dbeaver/dbeaver",
+    "skylot/jadx",
+    "google/guava",
+    "lysine-dev/retrofit"
+   ],
+   "reserved": [
+    "elastic/elasticsearch",
+    "TheAlgorithms/Java",
+    "ReactiveX/RxJava"
+   ]
+  },
+  {
+   "language": "C++",
+   "measured": [
+    "tensorflow/tensorflow",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "electron/electron",
+    "godotengine/godot",
+    "bitcoin/bitcoin",
+    "tesseract-ocr/tesseract",
+    "ocornut/imgui",
+    "protocolbuffers/protobuf",
+    "boykopovar/AnyPS5"
+   ],
+   "reserved": [
+    "microsoft/terminal",
+    "opencv/opencv",
+    "Niko1221/Strata"
+   ]
+  },
+  {
+   "language": "C#",
+   "measured": [
+    "2dust/v2rayN",
+    "jellyfin/jellyfin",
+    "PowerShell/PowerShell",
+    "ShareX/ShareX",
+    "KnifeLemon/Filee",
+    "huiyadanli/RevokeMsgPatcher",
+    "iOfficeAI/OfficeCLI",
+    "k1tbyte/Wand-Enhancer",
+    "AvaloniaUI/Avalonia",
+    "BeyondDimension/SteamTools"
+   ],
+   "reserved": [
+    "files-community/Files",
+    "dotnet/aspnetcore",
+    "microsoft/calculator"
+   ]
+  },
+  {
+   "language": "PHP",
+   "measured": [
+    "danielmiessler/SecLists",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "laravel/framework",
+    "symfony/symfony",
+    "composer/composer",
+    "monicahq/monica",
+    "firefly-iii/firefly-iii",
+    "krayin/laravel-crm",
+    "guzzle/guzzle"
+   ],
+   "reserved": [
+    "filamentphp/filament",
+    "bagisto/bagisto",
+    "livewire/livewire"
+   ]
+  },
+  {
+   "language": "Ruby",
+   "measured": [
+    "rails/rails",
+    "jekyll/jekyll",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "discourse/discourse",
+    "fastlane/fastlane",
+    "rapid7/metasploit-framework",
+    "freeCodeCamp/devdocs",
+    "hashicorp/vagrant",
+    "heartcombo/devise"
+   ],
+   "reserved": [
+    "huginn/huginn",
+    "chatwoot/chatwoot",
+    "matteocrippa/awesome-swift"
+   ]
+  }
+ ]
+}
