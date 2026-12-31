@@ -1,0 +1,13 @@
+{
+ "name": "actions-rs/cargo",
+ "tag": "v1.0.3",
+ "sha": "844f36862e911db73fe0815f00a4a2602c279505",
+ "checked": "2026-12-31T20:27:21.399Z",
+ "verdict": "install failed",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

@@ -1,0 +1,27 @@
+{
+ "name": "thollander/actions-comment-pull-request",
+ "tag": "v3.0.1",
+ "sha": "24bffb9b452ba05a4f3f77933840a6a841d1b32b",
+ "checked": "2026-12-31T20:27:21.343Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/index.js",
+   "kind": "exact match",
+   "released": "a762ba77a6a51d2c51aa9736772207c17160bfc08c06f1f76f4062414a6b8db3",
+   "rebuilt": "a762ba77a6a51d2c51aa9736772207c17160bfc08c06f1f76f4062414a6b8db3"
+  },
+  {
+   "file": "lib/cleanup/index.js",
+   "kind": "exact match",
+   "released": "50895370530e80e413228bf6ccd97a27e968df6bbe73231df89136ef2a117c52",
+   "rebuilt": "50895370530e80e413228bf6ccd97a27e968df6bbe73231df89136ef2a117c52"
+  }
+ ]
+}

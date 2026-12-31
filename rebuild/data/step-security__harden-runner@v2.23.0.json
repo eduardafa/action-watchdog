@@ -1,0 +1,33 @@
+{
+ "name": "step-security/harden-runner",
+ "tag": "v2.23.0",
+ "sha": "aebdcf6156ab6691adf63218240e476564a1ed4c",
+ "checked": "2026-12-31T20:27:21.991Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "425c4c81b8b2568c19b7318dd05977d944fe7fc668e2eb8c1b41ce8069ec0dc3",
+   "rebuilt": "425c4c81b8b2568c19b7318dd05977d944fe7fc668e2eb8c1b41ce8069ec0dc3"
+  },
+  {
+   "file": "dist/pre/index.js",
+   "kind": "exact match",
+   "released": "ed013fac5a17b38e063052e4016dc3ccd197ec6139c4a07ef6e0c945b57a1c54",
+   "rebuilt": "ed013fac5a17b38e063052e4016dc3ccd197ec6139c4a07ef6e0c945b57a1c54"
+  },
+  {
+   "file": "dist/post/index.js",
+   "kind": "exact match",
+   "released": "778160ded02e6b00e83d214e756d7c4b6421c0b006545dcc697968f5e664bf22",
+   "rebuilt": "778160ded02e6b00e83d214e756d7c4b6421c0b006545dcc697968f5e664bf22"
+  }
+ ]
+}
