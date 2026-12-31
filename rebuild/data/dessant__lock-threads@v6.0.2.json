@@ -1,0 +1,21 @@
+{
+ "name": "dessant/lock-threads",
+ "tag": "v6.0.2",
+ "sha": "89ae32b08ed1a541efecbab17912962a5e38981c",
+ "checked": "2026-12-31T06:27:50.678Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "a6e53c49c5be18be84cbfcc42a62a8f3844a51dd3ea2e11adc31c1c2b7c4d6b8",
+   "rebuilt": "a6e53c49c5be18be84cbfcc42a62a8f3844a51dd3ea2e11adc31c1c2b7c4d6b8"
+  }
+ ]
+}

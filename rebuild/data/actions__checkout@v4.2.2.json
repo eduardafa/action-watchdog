@@ -1,0 +1,21 @@
+{
+ "name": "actions/checkout",
+ "tag": "v4.2.2",
+ "sha": "11bd71901bbe5b1630ceea73d27597364c9af683",
+ "checked": "2026-12-31T06:27:50.660Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "9a320e563c4dc21e2291453f0c922906ef8d98cbf4961dfadb2eb4f1a0fcc15e",
+   "rebuilt": "9a320e563c4dc21e2291453f0c922906ef8d98cbf4961dfadb2eb4f1a0fcc15e"
+  }
+ ]
+}
