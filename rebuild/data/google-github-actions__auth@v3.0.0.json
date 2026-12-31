@@ -1,0 +1,27 @@
+{
+ "name": "google-github-actions/auth",
+ "tag": "v3.0.0",
+ "sha": "7c6bc770dae815cd3e89ee6cdf493a5fab2cc093",
+ "checked": "2026-12-31T12:27:00.294Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/main/index.js",
+   "kind": "exact match",
+   "released": "9f4584c50974e46628292feacae77eaa4bf4b49bb529a154a9321fcefe0c226f",
+   "rebuilt": "9f4584c50974e46628292feacae77eaa4bf4b49bb529a154a9321fcefe0c226f"
+  },
+  {
+   "file": "dist/post/index.js",
+   "kind": "exact match",
+   "released": "6b49c062009deebaaec487cfafd706c1838c2b6bb549398ca34c218831752647",
+   "rebuilt": "6b49c062009deebaaec487cfafd706c1838c2b6bb549398ca34c218831752647"
+  }
+ ]
+}

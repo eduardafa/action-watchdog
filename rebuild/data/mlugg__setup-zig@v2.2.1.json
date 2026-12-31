@@ -1,0 +1,8 @@
+{
+ "name": "mlugg/setup-zig",
+ "tag": "v2.2.1",
+ "sha": "d1434d08867e3ee9daa34448df10607b98908d29",
+ "checked": "2026-12-31T12:27:00.942Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
