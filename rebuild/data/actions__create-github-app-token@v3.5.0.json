@@ -1,0 +1,27 @@
+{
+ "name": "actions/create-github-app-token",
+ "tag": "v3.5.0",
+ "sha": "acaece7d8da19e4b5d04e168913c70a76932682e",
+ "checked": "2026-12-31T08:27:38.134Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/main.cjs",
+   "kind": "exact match",
+   "released": "5a1f2751d24ed88a2e968e010e800bfea843a1e502d345ebb131a5fcff9cb906",
+   "rebuilt": "5a1f2751d24ed88a2e968e010e800bfea843a1e502d345ebb131a5fcff9cb906"
+  },
+  {
+   "file": "dist/post.cjs",
+   "kind": "exact match",
+   "released": "e0e41783be7599a013dabf725a00326e6366c38148d857f0f521ffcd334e09d9",
+   "rebuilt": "e0e41783be7599a013dabf725a00326e6366c38148d857f0f521ffcd334e09d9"
+  }
+ ]
+}

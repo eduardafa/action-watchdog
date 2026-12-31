@@ -1,0 +1,21 @@
+{
+ "name": "actions/cache/save",
+ "tag": "v4.3.0",
+ "sha": "0057852bfaa89a56745cba8c7296529d2fc39830",
+ "checked": "2026-12-31T08:27:38.236Z",
+ "verdict": "whitespace only",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/save-only/index.js",
+   "kind": "whitespace only",
+   "released": "7f64677407a4befe523854fb28794faa4e2d344dfed5d6cd4887fa9ae5428b3f",
+   "rebuilt": "31797a9aca9b67c83f8a3eda62b665111cc233dfcd14c44441e18b5374103dc4"
+  }
+ ]
+}
