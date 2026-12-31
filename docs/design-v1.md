@@ -91,7 +91,7 @@ The page states facts and never calls a project malicious. "Matches except forma
 past releases fall there.
 
 ## Milestones
-1. **Watch.** Tag list and hourly job for the 100 most used action repositories of any type. *(1,003 since 2026-12-30, see decision 0011.)* *Done when* it has run
+1. **Watch.** Tag list and hourly job for the 100 most used action repositories of any type. *(1,003 since 2026-12-30.)* *Done when* it has run
    for two weeks and we know the false alarm rate.
 2. **Rebuild.** The three changes above, on GitHub's machines. *Done when* the 44 current releases that matched still do,
    and a planted change is reported as different.

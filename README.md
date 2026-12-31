@@ -98,7 +98,7 @@ Rebuilding a release also needs Linux and `bwrap`.
 | `alerts/` | Tells people when a version moves |
 | `page/` | Makes the public page |
 | `timer/` | Starts the hourly checks on time from Cloudflare, because GitHub skips many of its own |
-| `docs/` | [Design](docs/design-v1.md), [every decision and its alternatives](docs/decisions/README.md), and [the first experiment](docs/experiment-rules.md) |
+| `docs/` | Design of [version 1](docs/design-v1.md) and [version 2](docs/design-v2.md), and [the first experiment](docs/experiment-rules.md) |
 
 The scripts in the top folder belong to the first experiment. The rebuild service shares some of them.
 

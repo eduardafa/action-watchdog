@@ -50,5 +50,5 @@ The follow-up runs for `setup-bun` (`diagnose.ts`) are **not** counted above. Co
 
 ## The tj-actions attack
 The malicious commit is no longer downloadable. A replay without it was added on 2026-12-30:
-see [decision 0008](decisions/0008-replay-and-write-up.md). Every genuine release rebuilt around
+see [the replays](https://eduardafa.github.io/action-watchdog/replay.html). Every genuine release rebuilt around
 it matches exactly, so a changed compiled file would have been reported as `different`.

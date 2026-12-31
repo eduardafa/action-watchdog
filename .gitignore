@@ -6,3 +6,4 @@ data/results/*.diff
 .wrangler/
 node_modules/
 site/
+docs/decisions/
