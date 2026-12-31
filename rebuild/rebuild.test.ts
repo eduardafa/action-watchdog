@@ -50,6 +50,13 @@ test('a build cannot reach the network or the home folder', () => {
 })
 test('a link to a file outside is refused', () =>
   assert.equal(verdict('link', "require('fs').rmSync('dist',{recursive:true});require('fs').mkdirSync('dist');require('fs').symlinkSync('/etc/hostname','dist/index.js')"), 'error'))
+test('compiling comes before packing, and a build.json is not a build script', async () => {
+  const { guesses } = await import('../lib.ts')
+  const list = (scripts: Record<string, string>) => guesses({ name: 'o/none', scripts } as any).map((s) => s.join(' '))
+  assert.deepEqual(list({ build: 'tsc', pack: 'ncc build' }).slice(0, 2), ['build', 'build pack'])
+  assert.ok(list({ build: 'tsc -p tsconfig.build.json', package: 'ncc build' }).includes('build package'))
+  assert.deepEqual(list({ package: 'tsdown' }), ['package'])
+})
 test('the lock file the project uses wins over a leftover one', async () => {
   const { inspect } = await import('../lib.ts')
   const d = join(dir, 'locks')

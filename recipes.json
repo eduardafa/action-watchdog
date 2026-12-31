@@ -87,16 +87,20 @@
   "actions-rs/toolchain": {
     "why": "Can't be rebuilt: @actions-rs/core is only on GitHub Packages, which needs a login. Untrusted code never gets one."
   },
-  "actions/dependency-review-action": {
+  "gradle/actions/dependency-submission": {
+    "root": "sources",
+    "lock": "package-lock.json",
     "build": [
-      "build",
-      "package"
-    ]
+      "build"
+    ],
+    "after": "cp -r dist .."
   },
-  "dorny/paths-filter": {
+  "gradle/actions/wrapper-validation": {
+    "root": "sources",
+    "lock": "package-lock.json",
     "build": [
-      "build",
-      "pack"
-    ]
+      "build"
+    ],
+    "after": "cp -r dist .."
   }
 }

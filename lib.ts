@@ -130,7 +130,7 @@ export function compare(old: Buffer, now: Buffer): Verdict {
 }
 
 export type Attempt = { scripts: string[]; node: number }
-const BUNDLER = /\b(ncc|esbuild|rollup|webpack|tsup|vite|rolldown|parcel|microbundle)\b|build[\w-]*\.m?js/
+const BUNDLER = /\b(ncc|esbuild|rollup|webpack|tsup|tsdown|vite|rolldown|parcel|microbundle)\b|build[\w-]*\.m?js\b/
 /** Script combinations worth trying, best guess first. */
 export function guesses(a: Action): string[][] {
   const scripts = a.scripts ?? {}
@@ -139,7 +139,7 @@ export function guesses(a: Action): string[][] {
   const tsc = scripts.build && !BUNDLER.test(scripts.build)
   const all = [
     recipes[a.name]?.build ?? ['build'],
-    ...['build', 'package', 'release', 'prepare', 'bundle', 'dist'].filter((s) => bundles.includes(s)).flatMap((s) => (tsc && s !== 'build' ? [['build', s], [s]] : [[s]])),
+    ...['build', 'package', 'pack', 'release', 'prepare', 'bundle', 'dist'].filter((s) => bundles.includes(s)).flatMap((s) => (tsc && s !== 'build' ? [['build', s], [s]] : [[s]])),
     ...bundles.map((s) => [s]),
     ['build'],
   ].filter(has)

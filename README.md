@@ -94,6 +94,7 @@ Rebuilding a release also needs Linux and `bwrap`.
 | `rebuild/` | Builds releases from source and compares them |
 | `replay/` | Runs real attacks through the tag check |
 | `check/` | Finds every action a repository uses, also inside other actions, gives our verdict on each, reads lock files, and shows which jobs can reach secrets. It runs in the visitor’s browser (`page.js`) or in a terminal (`find.js`). Part of [version 2](docs/design-v2.md) |
+| `usage/` | Which action versions 100 well-known repositories use, so that we rebuild those first. The rules are in [the plan](docs/usage-plan.md) |
 | `alerts/` | Tells people when a version moves |
 | `page/` | Makes the public page |
 | `timer/` | Optional outside timer for the hourly checks, not switched on |
