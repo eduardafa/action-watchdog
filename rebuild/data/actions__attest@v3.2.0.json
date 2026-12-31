@@ -1,0 +1,21 @@
+{
+ "name": "actions/attest",
+ "tag": "v3.2.0",
+ "sha": "e59cbc1ad1ac2d59339667419eb8cdde6eb61e3d",
+ "checked": "2026-12-31T21:27:38.935Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "1345fee578db567e6c02c26d8235f8ac8734b1de2a73c54b1999ff5b51be8827",
+   "rebuilt": "1345fee578db567e6c02c26d8235f8ac8734b1de2a73c54b1999ff5b51be8827"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "name": "actions/cache",
+ "tag": "v3.5.0",
+ "sha": "6f8efc29b200d32929f49075959781ed54ec270c",
+ "checked": "2026-12-31T21:27:38.854Z",
+ "verdict": "whitespace only",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/restore/index.js",
+   "kind": "whitespace only",
+   "released": "f5bfd15a028fc18482b49cb7d3c331f938011b033e103864acb38e1a104111ef",
+   "rebuilt": "b207eeb7875712d4237d7be9f80295666b77eb45c8631f470fc26afbfab3152a"
+  },
+  {
+   "file": "dist/save/index.js",
+   "kind": "whitespace only",
+   "released": "b8a0a055ffa973c810cdc1b6a1af425c2e68490331c6e5ce9cd96b97806f59f5",
+   "rebuilt": "026ce9a27a8570adacaa3560694408dd5a4dee6e0fcf473dcf9275997ae3be90"
+  }
+ ]
+}

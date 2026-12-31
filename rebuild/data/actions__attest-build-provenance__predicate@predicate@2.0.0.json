@@ -1,0 +1,21 @@
+{
+ "name": "actions/attest-build-provenance/predicate",
+ "tag": "predicate@2.0.0",
+ "sha": "864457a58d4733d7f1574bd8821fa24e02cf7538",
+ "checked": "2026-12-31T21:27:38.880Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "d02ae036050617eb4dc94e2d59f391724a7812297636ad21e1f079c8df8534c2",
+   "rebuilt": "d02ae036050617eb4dc94e2d59f391724a7812297636ad21e1f079c8df8534c2"
+  }
+ ]
+}
