@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T11:05:50.316Z",
+ "checked": "2026-12-31T12:05:50.758Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -34648,8 +34648,9 @@
     "v2.3.0": "64aa569aea81305305c6e92bd236d8c427debff8",
     "v2.4.0": "08259812c8ebdbf1973747f9297e332fa078d3c1",
     "v3.0.0": "10c7d268152480ae859347db45dc69086cef1d9c",
-    "v4": "4b81ce657e255acd677cc6c55c9c763654be3aef",
-    "v4.0.0": "4b81ce657e255acd677cc6c55c9c763654be3aef"
+    "v4": "8d5801eaf5769d8ee26034caf2bab29404c0d4a2",
+    "v4.0.0": "4b81ce657e255acd677cc6c55c9c763654be3aef",
+    "v4.0.1": "8d5801eaf5769d8ee26034caf2bab29404c0d4a2"
    },
    "waiting": {},
    "deleted": {},
