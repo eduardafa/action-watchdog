@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T13:05:43.804Z",
+ "checked": "2026-12-31T16:05:53.239Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -32076,8 +32076,9 @@
     "v3.0.0": "e913548694400f275b4070efcd90f47dbbc8914c",
     "v3.1.0": "7e553dedcb968f1fde07d1566c39f3f97ea60b5b",
     "v3.2.0": "59d701a33c3333f6537b49f7ae554dc1bf4e8893",
-    "v4": "c954543d62a32c416224732ded80d255db2b4c0f",
-    "v4.0.0": "c954543d62a32c416224732ded80d255db2b4c0f"
+    "v4": "9f66d221c808d7ffe596e51c4512fa9501627828",
+    "v4.0.0": "c954543d62a32c416224732ded80d255db2b4c0f",
+    "v4.1.0": "9f66d221c808d7ffe596e51c4512fa9501627828"
    },
    "waiting": {},
    "deleted": {},
@@ -34592,12 +34593,13 @@
     "v3.0.2": "f996d7b7aae9059759ac55e978cff76d91853301",
     "v4": "13bc09769d122a64f75aa5037256f6f2d78be8c4",
     "v4.0.0": "13bc09769d122a64f75aa5037256f6f2d78be8c4",
-    "v5": "ad5895abeb40d2d987cb86ec89aecdb9aa68ade6",
+    "v5": "0c3925dc05de862a991a91f27754cdd0088df6e1",
     "v5.0.0": "e1b4e266bc781656359bb7e462e228daf68c04f6",
     "v5.0.1": "5c11dc7efead556e3bdabf664302212f79eb26fa",
     "v5.0.2": "9bdcd7914ec1b75590b790b844aa3b8eee7c683a",
     "v5.0.3": "bd8f7821bf5a9bd2298333307f9068097c44dcb0",
-    "v5.0.4": "ad5895abeb40d2d987cb86ec89aecdb9aa68ade6"
+    "v5.0.4": "ad5895abeb40d2d987cb86ec89aecdb9aa68ade6",
+    "v5.0.5": "0c3925dc05de862a991a91f27754cdd0088df6e1"
    },
    "waiting": {},
    "deleted": {},
@@ -50605,6 +50607,7 @@
     "v0.5.61": "af455595f0bd2f34a8d2fdd0ee3e9099fc3386e7",
     "v0.5.62": "ec843dd76fade309a1ce64a88ad82a83cc950f54",
     "v0.5.63": "889dff4635ba1ee3832d29c54b9de9cb5a5ee995",
+    "v0.5.65": "3c4828a70d2c7e7a90469cb1b635ae9529190671",
     "v0.5.7": "725f421d6d9df834fe4bfa6d7455b35ee08ed718",
     "v0.5.8": "9881d74c3492fcba25d772177a47221c6873e210",
     "v0.5.9": "4fc498bafc2ab8c571abdc65f2c3e3212a973aa8"
