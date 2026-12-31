@@ -1,0 +1,21 @@
+{
+ "name": "gradle/actions/wrapper-validation",
+ "tag": "v6.5.0",
+ "sha": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+ "checked": "2026-12-31T16:43:40.315Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/wrapper-validation/main/index.js",
+   "kind": "exact match",
+   "released": "f4952e2da299d3d8f164b95f5aad039cd8db1a6d706cfb4aca06017785f396ed",
+   "rebuilt": "f4952e2da299d3d8f164b95f5aad039cd8db1a6d706cfb4aca06017785f396ed"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "google-github-actions/setup-gcloud",
+ "tag": "v3.0.1",
+ "sha": "aa5489c8933f4cc7a4f7d45035b3b1440c9c10db",
+ "checked": "2026-12-31T16:43:38.059Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "cfe1bacc07e1b15e28ec8d8a9b26bd734d6a2087a939eda9d94bb7c004d0d5ae",
+   "rebuilt": "cfe1bacc07e1b15e28ec8d8a9b26bd734d6a2087a939eda9d94bb7c004d0d5ae"
+  }
+ ]
+}
