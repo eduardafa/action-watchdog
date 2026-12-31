@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-go",
+ "tag": "v5.3.0",
+ "sha": "f111f3307d8850f501ac008e886eec1fd1932a34",
+ "checked": "2026-12-31T22:51:15.723Z",
+ "verdict": "whitespace only",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "whitespace only",
+   "released": "4d9b779a1affcd73585e6424e05d332b8a2910bbf3fb252b022a4f6146a868e0",
+   "rebuilt": "6fe79ade8a31eaf8cb0c446a544bc7ddc324bfc0d02dd25353c886f03fcb7862"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "whitespace only",
+   "released": "dc7d7d0daef0893a35a80a05c1c07c0b06a3a2a37cc55827b27c6d0bac33f1b9",
+   "rebuilt": "fc8c651e934c33af7e8719bb952c6b6164a38e93d54aa09ffbaa1082465dc4bc"
+  }
+ ]
+}

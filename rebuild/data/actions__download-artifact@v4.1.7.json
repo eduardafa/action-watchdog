@@ -1,0 +1,21 @@
+{
+ "name": "actions/download-artifact",
+ "tag": "v4.1.7",
+ "sha": "65a9edc5881444af0b9093a5e628f2fe47ea3b2e",
+ "checked": "2026-12-31T22:51:15.816Z",
+ "verdict": "whitespace only",
+ "node": 20,
+ "scripts": [
+  "release"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "whitespace only",
+   "released": "aabb6438b24df816fcf54ad37286e779953fb11710bda0634908c5248e96a781",
+   "rebuilt": "fb03fac3249b557cf6013a2d49288fb35148b0df6dcc22e6ea53bb18273945e4"
+  }
+ ]
+}

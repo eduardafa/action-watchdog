@@ -1,0 +1,27 @@
+{
+ "name": "actions/setup-dotnet",
+ "tag": "v3.4.2",
+ "sha": "55ec9447dda3d1cf6bd587150f3262f30ee10815",
+ "checked": "2026-12-31T22:51:15.578Z",
+ "verdict": "whitespace only",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "whitespace only",
+   "released": "acec1c2b992c85bf0bc9556343771cf907bb2229568971b61721c12b489861bd",
+   "rebuilt": "67cc68c1d1a36301d73835ff3e2738a6e0f4da1225db856fae9c5be5bbcaa601"
+  },
+  {
+   "file": "dist/cache-save/index.js",
+   "kind": "exact match",
+   "released": "7f2ad63de371b74be315b3c1c3fc3a5099c07732c1c51417e70735fd277cb7cf",
+   "rebuilt": "7f2ad63de371b74be315b3c1c3fc3a5099c07732c1c51417e70735fd277cb7cf"
+  }
+ ]
+}
