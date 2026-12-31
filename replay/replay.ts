@@ -46,7 +46,7 @@ export async function replay(attack: Case): Promise<Replay> {
     const first = await check(attacked)
     const second = await check(attacked)
     await run(process.execPath, [join(here, '../page/build.ts'), join(root, 'out'), root])
-    const page = readFileSync(join(root, 'out/index.html'), 'utf8').match(/<tbody>\s*<tr>.*?<span class="status \w+">([^<]+)</s)![1]
+    const page = readFileSync(join(root, 'out/index.html'), 'utf8').match(/<tbody>\s*<tr[^>]*>.*?<span class="status \w+">([^<]+)</s)![1]
     const restored = await check(attack.before)
     const moved = Object.keys(attack.moved)
     const versions = moved.filter((tag) => kindOf(tag, attack.before) === 'version')
