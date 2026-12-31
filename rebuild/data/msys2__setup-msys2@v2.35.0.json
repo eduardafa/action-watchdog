@@ -1,0 +1,8 @@
+{
+ "name": "msys2/setup-msys2",
+ "tag": "v2.35.0",
+ "sha": "44f5200f40cc9c28b5d3fdc83540783f92d61f5e",
+ "checked": "2026-12-31T18:27:11.357Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}

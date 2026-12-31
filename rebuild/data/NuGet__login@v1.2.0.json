@@ -1,0 +1,21 @@
+{
+ "name": "NuGet/login",
+ "tag": "v1.2.0",
+ "sha": "8d196754b4036150537f80ac539e15c2f1028841",
+ "checked": "2026-12-31T18:27:11.354Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "e15d423e834299b6528029b22e26e4d8e881fee28a71cf9c208e1f46740e9c56",
+   "rebuilt": "e15d423e834299b6528029b22e26e4d8e881fee28a71cf9c208e1f46740e9c56"
+  }
+ ]
+}
