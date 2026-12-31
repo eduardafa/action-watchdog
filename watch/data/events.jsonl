@@ -152,3 +152,5 @@
 {"time":"2026-12-31T16:05:53.239Z","repo":"peter-evans/slash-command-dispatch","tag":"v5","what":"moved","kind":"short","level":"info","from":"ad5895abeb40d2d987cb86ec89aecdb9aa68ade6","to":"0c3925dc05de862a991a91f27754cdd0088df6e1"}
 {"time":"2026-12-31T16:05:53.239Z","repo":"peter-evans/slash-command-dispatch","tag":"v5.0.5","what":"new","kind":"version","level":"info","to":"0c3925dc05de862a991a91f27754cdd0088df6e1"}
 {"time":"2026-12-31T16:05:53.239Z","repo":"ultralytics/actions","tag":"v0.5.65","what":"new","kind":"version","level":"info","to":"3c4828a70d2c7e7a90469cb1b635ae9529190671"}
+{"time":"2026-12-31T18:05:53.327Z","repo":"pullfrog/pullfrog","tag":"v0","what":"moved","kind":"short","level":"info","from":"40ec803566e90ddf421051726892476428764bbd","to":"3ed90456b5bd6fb78658a9140568296ce3be52a4"}
+{"time":"2026-12-31T18:05:53.327Z","repo":"pullfrog/pullfrog","tag":"v0.1.215","what":"new","kind":"version","level":"info","to":"3ed90456b5bd6fb78658a9140568296ce3be52a4"}
