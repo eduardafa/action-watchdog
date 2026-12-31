@@ -82,6 +82,19 @@ button.plain { font-weight: 400; padding: .35rem .8rem; background: transparent;
 main .pins li { max-width: none; margin-block: .9rem; }
 .pins p { margin: 0; }
 .pins code { display: block; font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; font-size: .85rem; overflow-wrap: anywhere; user-select: all; background: light-dark(#f2f5f8, #1a222c); border-radius: 4px; padding: .5rem .7rem; margin-top: .3rem; }
+.replay label { display: block; font-weight: 600; margin: 1rem 0 .35rem; }
+.choose { display: flex; flex-wrap: wrap; gap: .6rem; }
+select { flex: 1 1 14rem; max-width: 28rem; min-width: 0; font: inherit; color: inherit; background: var(--bg); padding: .55rem .7rem; border: 1px solid var(--quiet); border-radius: 4px; }
+.spread { list-style: none; padding: 0; }
+main .spread li { max-width: none; margin: .4rem 0; padding: .45rem .8rem; border-left: 4px solid var(--line); overflow-wrap: anywhere; }
+.fate { display: block; font-size: .9rem; color: var(--bad); }
+main .hit li { border-color: var(--bad); }
+@media (prefers-reduced-motion: no-preference) {
+  main .hit li { animation: spread .35s calc(min(var(--turn), 12) * .12s) backwards; }
+  .hit .fate { animation: arrive .35s calc(min(var(--turn), 12) * .12s) backwards; }
+}
+@keyframes spread { from { border-color: var(--line); } }
+@keyframes arrive { from { opacity: 0; } }
 .words dt { font-weight: 600; margin-top: .9rem; }
 .words dd { margin: 0; max-width: 65ch; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 3rem; }

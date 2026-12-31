@@ -136,8 +136,8 @@ export function reachOf(jobs) {
   })
 }
 
-const usesSecrets = ({ secrets, passesAllSecrets }) => secrets.names.length > 0 || secrets.all || secrets.someUnknown || passesAllSecrets
-const canWrite = (job) => job.writesEverything || job.writes.length > 0
+export const usesSecrets = ({ secrets, passesAllSecrets }) => secrets.names.length > 0 || secrets.all || secrets.someUnknown || passesAllSecrets
+export const canWrite = (job) => job.writesEverything || job.writes.length > 0
 const rank = (job) => (job.oidc ? 8 : 0) + (usesSecrets(job) ? 4 : 0) + (canWrite(job) ? 2 : 0) + (job.notStated ? 1 : 0)
 
 export function describe(job) {

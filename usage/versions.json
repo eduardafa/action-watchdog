@@ -1,0 +1,4991 @@
+{
+ "measured": "2026-12-31T04:32:37.050Z",
+ "records": "2026-12-31T01:08:28Z",
+ "repositories": 100,
+ "kinds": {
+  "JavaScript": 1366,
+  "composite": 263,
+  "workflow": 49,
+  "local action": 31,
+  "docker": 42,
+  "image": 29,
+  "built into GitHub": 1,
+  "action": 3,
+  "local workflow": 8
+ },
+ "problems": 56,
+ "versions": [
+  {
+   "name": "actions/checkout",
+   "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
+   "version": "v7.0.1",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "mrdoob/three.js",
+    "nodejs/node",
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "iptv-org/iptv",
+    "EbookFoundation/free-programming-books",
+    "vinta/awesome-python",
+    "NousResearch/hermes-agent",
+    "TheAlgorithms/Python",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "avelino/awesome-go",
+    "JuliusBrussee/caveman",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "gin-gonic/gin",
+    "junegunn/fzf",
+    "jesseduffield/lazygit",
+    "caddyserver/caddy",
+    "clash-verge-rev/clash-verge-rev",
+    "pbakaus/impeccable",
+    "rust-lang/rust",
+    "tauri-apps/tauri",
+    "oven-sh/bun",
+    "spring-projects/spring-boot",
+    "doocs/advanced-java",
+    "skylot/jadx",
+    "google/guava",
+    "lysine-dev/retrofit",
+    "react/react-native",
+    "electron/electron",
+    "godotengine/godot",
+    "tesseract-ocr/tesseract",
+    "boykopovar/AnyPS5",
+    "2dust/v2rayN",
+    "jellyfin/jellyfin",
+    "PowerShell/PowerShell",
+    "KnifeLemon/Filee",
+    "AvaloniaUI/Avalonia",
+    "BeyondDimension/SteamTools",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "laravel/framework",
+    "symfony/symfony",
+    "composer/composer",
+    "monicahq/monica",
+    "firefly-iii/firefly-iii",
+    "rails/rails",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "discourse/discourse",
+    "fastlane/fastlane",
+    "freeCodeCamp/devdocs",
+    "hashicorp/vagrant"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "version": "v7.0.2",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "Snailclimb/JavaGuide",
+    "mrdoob/three.js",
+    "nodejs/node",
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "stablyai/orca",
+    "microsoft/vscode",
+    "EbookFoundation/free-programming-books",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "avelino/awesome-go",
+    "JuliusBrussee/caveman",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "junegunn/fzf",
+    "caddyserver/caddy",
+    "clash-verge-rev/clash-verge-rev",
+    "pbakaus/impeccable",
+    "rust-lang/rust",
+    "tauri-apps/tauri",
+    "NationalSecurityAgency/ghidra",
+    "spring-projects/spring-boot",
+    "skylot/jadx",
+    "google/guava",
+    "lysine-dev/retrofit",
+    "ggml-org/llama.cpp",
+    "electron/electron",
+    "godotengine/godot",
+    "bitcoin/bitcoin",
+    "tesseract-ocr/tesseract",
+    "boykopovar/AnyPS5",
+    "2dust/v2rayN",
+    "jellyfin/jellyfin",
+    "PowerShell/PowerShell",
+    "ShareX/ShareX",
+    "KnifeLemon/Filee",
+    "AvaloniaUI/Avalonia",
+    "BeyondDimension/SteamTools",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "laravel/framework",
+    "composer/composer",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "discourse/discourse",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+   "version": "v8.0.2",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "nodejs/node",
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "stablyai/orca",
+    "microsoft/vscode",
+    "EbookFoundation/free-programming-books",
+    "NousResearch/hermes-agent",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "avelino/awesome-go",
+    "JuliusBrussee/caveman",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "junegunn/fzf",
+    "clash-verge-rev/clash-verge-rev",
+    "pbakaus/impeccable",
+    "tauri-apps/tauri",
+    "NationalSecurityAgency/ghidra",
+    "skylot/jadx",
+    "lysine-dev/retrofit",
+    "ggml-org/llama.cpp",
+    "electron/electron",
+    "bitcoin/bitcoin",
+    "boykopovar/AnyPS5",
+    "2dust/v2rayN",
+    "jellyfin/jellyfin",
+    "ShareX/ShareX",
+    "KnifeLemon/Filee",
+    "iOfficeAI/OfficeCLI",
+    "AvaloniaUI/Avalonia",
+    "BeyondDimension/SteamTools",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "composer/composer",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "discourse/discourse",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "3a2844b7e9c422d3c10d287c895573f7108da1b3",
+   "version": "v9.0.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "vercel/next.js",
+    "mrdoob/three.js",
+    "nodejs/node",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "EbookFoundation/free-programming-books",
+    "NousResearch/hermes-agent",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "jesseduffield/lazygit",
+    "caddyserver/caddy",
+    "clash-verge-rev/clash-verge-rev",
+    "oven-sh/bun",
+    "skylot/jadx",
+    "electron/electron",
+    "boykopovar/AnyPS5",
+    "PowerShell/PowerShell",
+    "KnifeLemon/Filee",
+    "AvaloniaUI/Avalonia",
+    "nextcloud/server",
+    "laravel/framework",
+    "composer/composer",
+    "firefly-iii/firefly-iii",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "version": "v6.1.0",
+   "status": "matches",
+   "usedBy": [
+    "react/react",
+    "mrdoob/three.js",
+    "nodejs/node",
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "NousResearch/hermes-agent",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "avelino/awesome-go",
+    "syncthing/syncthing",
+    "gin-gonic/gin",
+    "electron/electron",
+    "tesseract-ocr/tesseract",
+    "KnifeLemon/Filee",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "laravel/framework",
+    "composer/composer",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "d23441a48e516b6c34aea4fa41551a30e30af803",
+   "version": "v6.1.0",
+   "status": "matches",
+   "usedBy": [
+    "Snailclimb/JavaGuide",
+    "addyosmani/agent-skills",
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "yangshun/tech-interview-handbook",
+    "Significant-Gravitas/AutoGPT",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "infiniflow/ragflow",
+    "tauri-apps/tauri",
+    "NationalSecurityAgency/ghidra",
+    "termux/termux-app",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "godotengine/godot",
+    "bitcoin/bitcoin",
+    "ocornut/imgui",
+    "ShareX/ShareX",
+    "symfony/symfony",
+    "guzzle/guzzle",
+    "jekyll/jekyll",
+    "heartcombo/devise"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+   "version": "v7.2.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "mrdoob/three.js",
+    "morluto/rea",
+    "freeCodeCamp/freeCodeCamp",
+    "yt-dlp/yt-dlp",
+    "ollama/ollama",
+    "fatedier/frp",
+    "clash-verge-rev/clash-verge-rev",
+    "pbakaus/impeccable",
+    "tauri-apps/tauri",
+    "doocs/advanced-java",
+    "electron/electron",
+    "boykopovar/AnyPS5",
+    "laravel/framework",
+    "monicahq/monica",
+    "firefly-iii/firefly-iii",
+    "rails/rails",
+    "mastodon/mastodon",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "version": "v6.1.0",
+   "status": "release",
+   "usedBy": [
+    "react/react",
+    "morluto/rea",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "vinta/awesome-python",
+    "NousResearch/hermes-agent",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "jesseduffield/lazygit",
+    "rustdesk/rustdesk",
+    "oven-sh/bun",
+    "spring-projects/spring-boot",
+    "godotengine/godot",
+    "boykopovar/AnyPS5",
+    "KnifeLemon/Filee",
+    "nextcloud/server",
+    "composer/composer",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+   "version": "v6.1.0",
+   "status": "release",
+   "usedBy": [
+    "react/react",
+    "morluto/rea",
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "vinta/awesome-python",
+    "NousResearch/hermes-agent",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "jesseduffield/lazygit",
+    "rustdesk/rustdesk",
+    "oven-sh/bun",
+    "spring-projects/spring-boot",
+    "godotengine/godot",
+    "boykopovar/AnyPS5",
+    "KnifeLemon/Filee",
+    "nextcloud/server",
+    "composer/composer",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "11d5960a326750d5838078e36cf38b85af677262",
+   "version": "v4.4.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "Chalarangelo/30-seconds-of-code",
+    "firecrawl/firecrawl",
+    "anthropics/claude-code",
+    "public-apis/public-apis",
+    "Significant-Gravitas/AutoGPT",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "huggingface/transformers",
+    "ollama/ollama",
+    "ultraworkers/claw-code",
+    "iluwatar/java-design-patterns",
+    "MisterBooo/LeetCodeAnimation",
+    "dbeaver/dbeaver",
+    "huiyadanli/RevokeMsgPatcher",
+    "danielmiessler/SecLists",
+    "krayin/laravel-crm",
+    "jekyll/jekyll",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+   "version": "v7.1.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "nodejs/node",
+    "morluto/rea",
+    "openclaw/openclaw",
+    "microsoft/vscode",
+    "TheAlgorithms/Python",
+    "yt-dlp/yt-dlp",
+    "huggingface/transformers",
+    "langgenius/dify",
+    "JuliusBrussee/caveman",
+    "rust-lang/rust",
+    "electron/electron",
+    "godotengine/godot",
+    "2dust/v2rayN",
+    "jellyfin/jellyfin",
+    "KnifeLemon/Filee",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "4391f3da665fdf50b6810c1a66712fb9ba21aa93",
+   "version": "v11.0.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "react/react",
+    "twbs/bootstrap",
+    "nodejs/node",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "oven-sh/bun",
+    "electron/electron",
+    "boykopovar/AnyPS5",
+    "jellyfin/jellyfin",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "composer/composer",
+    "firefly-iii/firefly-iii",
+    "rails/rails",
+    "Homebrew/brew",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "ed597411d8f924073f98dfc5c65a23a2325f34cd",
+   "version": "v8.0.0",
+   "status": "matches",
+   "usedBy": [
+    "nodejs/node",
+    "stablyai/orca",
+    "yt-dlp/yt-dlp",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "gin-gonic/gin",
+    "anomalyco/opencode",
+    "openai/codex",
+    "tensorflow/tensorflow",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "bitcoin/bitcoin",
+    "protocolbuffers/protobuf",
+    "nextcloud/server",
+    "mastodon/mastodon",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "ea165f8d65b6e75b540449e92b4886f43607fa02",
+   "version": "v4.6.2",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "NousResearch/hermes-agent",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "huggingface/transformers",
+    "ollama/ollama",
+    "infiniflow/ragflow",
+    "anomalyco/opencode",
+    "ultraworkers/claw-code",
+    "tauri-apps/tauri",
+    "PowerShell/PowerShell",
+    "ShareX/ShareX",
+    "huiyadanli/RevokeMsgPatcher",
+    "krayin/laravel-crm",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
+   "version": "v7.0.1",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "vinta/awesome-python",
+    "NousResearch/hermes-agent",
+    "TheAlgorithms/Python",
+    "huggingface/transformers",
+    "rustdesk/rustdesk",
+    "oven-sh/bun",
+    "doocs/advanced-java",
+    "react/react-native",
+    "protocolbuffers/protobuf",
+    "boykopovar/AnyPS5",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "a26af69be951a213d495a4c3e4e4022e16d87065",
+   "version": "v5.6.0",
+   "status": "matches",
+   "usedBy": [
+    "DietrichGebert/ponytail",
+    "firecrawl/firecrawl",
+    "public-apis/public-apis",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "ollama/ollama",
+    "infiniflow/ragflow",
+    "ultraworkers/claw-code",
+    "rustdesk/rustdesk",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "iOfficeAI/OfficeCLI",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "c3c9e263c25d99ce0380d002d59b67737d91b0dc",
+   "version": "v7.4.0",
+   "status": "matches",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "oven-sh/bun",
+    "2dust/v2rayN",
+    "coollabsio/coolify",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "freeCodeCamp/devdocs"
+   ]
+  },
+  {
+   "name": "docker/setup-buildx-action",
+   "commit": "f87e5991a6d7451dcb8d9637bfbc97413f497069",
+   "version": "v4.4.1",
+   "status": "matches",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "oven-sh/bun",
+    "bitcoin/bitcoin",
+    "2dust/v2rayN",
+    "coollabsio/coolify",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "249970729cb0ef3589644e2896645e5dc5ba9c38",
+   "version": "v6.5.0",
+   "status": "matches",
+   "usedBy": [
+    "Snailclimb/JavaGuide",
+    "addyosmani/agent-skills",
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "EbookFoundation/free-programming-books",
+    "Significant-Gravitas/AutoGPT",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "iOfficeAI/OfficeCLI",
+    "guzzle/guzzle"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "8aa5831fb8d48d8f76594c7ddde61ae58019f550",
+   "version": "v4.8.0",
+   "status": "matches",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "coollabsio/coolify",
+    "monicahq/monica",
+    "rails/rails",
+    "mastodon/mastodon",
+    "Homebrew/brew",
+    "freeCodeCamp/devdocs"
+   ]
+  },
+  {
+   "name": "oven-sh/setup-bun",
+   "commit": "0c5077e51419868618aeaa5fe8019c62421857d6",
+   "version": "v2.2.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "openclaw/openclaw",
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "anthropics/claude-code",
+    "yt-dlp/yt-dlp",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "langgenius/dify",
+    "anomalyco/opencode",
+    "pbakaus/impeccable",
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "actions/attest",
+   "commit": "1e69f48acb82d1966a394da916b4c1698aa569d6",
+   "version": "v4.2.2",
+   "status": "release",
+   "usedBy": [
+    "react/react",
+    "openclaw/openclaw",
+    "Significant-Gravitas/AutoGPT",
+    "fatedier/frp",
+    "anomalyco/opencode",
+    "ggml-org/llama.cpp",
+    "composer/composer",
+    "monicahq/monica",
+    "Homebrew/brew",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "0057852bfaa89a56745cba8c7296529d2fc39830",
+   "version": "v4.3.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "ollama/ollama",
+    "anomalyco/opencode",
+    "tauri-apps/tauri",
+    "iluwatar/java-design-patterns",
+    "react/react-native",
+    "ShareX/ShareX",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "actions/labeler",
+   "commit": "bf12e9b00b37c5c0ca2b87b79b2daf7891dbda13",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "openclaw/openclaw",
+    "Significant-Gravitas/AutoGPT",
+    "langgenius/dify",
+    "junegunn/fzf",
+    "boykopovar/AnyPS5",
+    "KnifeLemon/Filee",
+    "rails/rails",
+    "discourse/discourse",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "d8cbb8045d7f43706b9177cceb36c1f91a6644d5",
+   "version": "v7.1.0",
+   "status": "matches",
+   "usedBy": [
+    "morluto/rea",
+    "langgenius/dify",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "gin-gonic/gin",
+    "junegunn/fzf",
+    "jesseduffield/lazygit",
+    "caddyserver/caddy",
+    "electron/electron",
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "49933ea5288caeca8642d1e84afbd3f7d6820020",
+   "version": "v4.4.0",
+   "status": "matches",
+   "usedBy": [
+    "DietrichGebert/ponytail",
+    "vercel/next.js",
+    "firecrawl/firecrawl",
+    "Significant-Gravitas/AutoGPT",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "infiniflow/ragflow",
+    "anomalyco/opencode",
+    "openai/codex",
+    "MisterBooo/LeetCodeAnimation",
+    "krayin/laravel-crm"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "668228422ae6a00e4ad889ee87cd7109ec5666a7",
+   "version": "v5.0.4",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "stablyai/orca",
+    "syncthing/syncthing",
+    "anomalyco/opencode",
+    "openai/codex",
+    "pbakaus/impeccable",
+    "denoland/deno",
+    "electron/electron",
+    "ShareX/ShareX"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+   "version": "v6.0.2",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "nodejs/node",
+    "huggingface/transformers",
+    "caddyserver/caddy",
+    "anomalyco/opencode",
+    "openai/codex",
+    "denoland/deno",
+    "tensorflow/tensorflow",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c",
+   "version": "v8.0.1",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "NousResearch/hermes-agent",
+    "huggingface/transformers",
+    "openai/codex",
+    "rustdesk/rustdesk",
+    "ggml-org/llama.cpp",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "0f4a354dd5547a28c70b7853dbd95d5b67886e73",
+   "version": "v6.1.0",
+   "status": "matches",
+   "usedBy": [
+    "morluto/rea",
+    "openclaw/openclaw",
+    "junegunn/fzf",
+    "skylot/jadx",
+    "2dust/v2rayN",
+    "PowerShell/PowerShell",
+    "KnifeLemon/Filee",
+    "AvaloniaUI/Avalonia",
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "949feb2413d6458794dcd2491c4babbbce0c15c1",
+   "version": "v7.1.0",
+   "status": "matches",
+   "usedBy": [
+    "nodejs/node",
+    "openclaw/openclaw",
+    "microsoft/vscode",
+    "iptv-org/iptv",
+    "langgenius/dify",
+    "JuliusBrussee/caveman",
+    "fatedier/frp",
+    "nextcloud/server",
+    "freeCodeCamp/devdocs"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "a309ff8b426b58ec0e2a45f0f869d46889d02405",
+   "version": "v6.2.0",
+   "status": "matches",
+   "usedBy": [
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "yt-dlp/yt-dlp",
+    "huggingface/transformers",
+    "JuliusBrussee/caveman",
+    "openai/codex",
+    "denoland/deno",
+    "protocolbuffers/protobuf",
+    "iOfficeAI/OfficeCLI"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "d3f86a106a0bac45b974a628896c90dbdf5c8093",
+   "version": "v4.3.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "firecrawl/firecrawl",
+    "huggingface/transformers",
+    "ollama/ollama",
+    "anomalyco/opencode",
+    "PowerShell/PowerShell",
+    "ShareX/ShareX",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "commit": "b6effb05e454b25005698d916606bdc6ffcbf961",
+   "version": "v5.7.0",
+   "status": "matches",
+   "usedBy": [
+    "stablyai/orca",
+    "tauri-apps/tauri",
+    "NationalSecurityAgency/ghidra",
+    "termux/termux-app",
+    "dbeaver/dbeaver",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "c91f2a269170e088f7ac26baf75b2ed61772ce8a",
+   "version": "2.41.0",
+   "status": "matches",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "laravel/framework",
+    "symfony/symfony",
+    "composer/composer",
+    "monicahq/monica",
+    "firefly-iii/firefly-iii",
+    "krayin/laravel-crm",
+    "guzzle/guzzle"
+   ]
+  },
+  {
+   "name": "actions/deploy-pages",
+   "commit": "368f82528645a54fb793d4d04e342629a3f51346",
+   "version": "v5.0.1",
+   "status": "matches",
+   "usedBy": [
+    "morluto/rea",
+    "deepseek-ai/deepseek-harness",
+    "vinta/awesome-python",
+    "TheAlgorithms/Python",
+    "doocs/advanced-java",
+    "boykopovar/AnyPS5",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "f28e40c7f34bde8b3046d885e986cb6290c5673b",
+   "version": "v7.1.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "firecrawl/firecrawl",
+    "anthropics/claude-code",
+    "Significant-Gravitas/AutoGPT",
+    "anomalyco/opencode",
+    "rustdesk/rustdesk",
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "820762786026740c76f36085b0efc47a31fe5020",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "deepseek-ai/deepseek-harness",
+    "microsoft/vscode",
+    "NousResearch/hermes-agent",
+    "huggingface/transformers",
+    "oven-sh/bun",
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "ece7cb06caefa5fff74198d8649806c4678c61a1",
+   "version": "v6.3.0",
+   "status": "matches",
+   "usedBy": [
+    "deepseek-ai/deepseek-harness",
+    "stablyai/orca",
+    "EbookFoundation/free-programming-books",
+    "Significant-Gravitas/AutoGPT",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "tauri-apps/tauri",
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "b7c566a772e6b6bfb58ed0dc250532a479d7789f",
+   "version": "v6.0.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers",
+    "denoland/deno",
+    "termux/termux-app",
+    "tensorflow/tensorflow",
+    "ggml-org/llama.cpp",
+    "protocolbuffers/protobuf",
+    "iOfficeAI/OfficeCLI"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+   "version": "v4.39.7",
+   "status": "matches",
+   "usedBy": [
+    "twbs/bootstrap",
+    "mrdoob/three.js",
+    "langgenius/dify",
+    "gin-gonic/gin",
+    "tesseract-ocr/tesseract",
+    "mastodon/mastodon",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+   "version": "v4.39.7",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap",
+    "mrdoob/three.js",
+    "langgenius/dify",
+    "gin-gonic/gin",
+    "tesseract-ocr/tesseract",
+    "mastodon/mastodon",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "pnpm/action-setup",
+   "commit": "73e46992e05b19abd31f2f3c20e0e7370d762115",
+   "version": "v6.1.1",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "freeCodeCamp/freeCodeCamp",
+    "Significant-Gravitas/AutoGPT",
+    "JuliusBrussee/caveman",
+    "clash-verge-rev/clash-verge-rev",
+    "doocs/advanced-java",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "v1",
+   "status": "unrecognised",
+   "usedBy": [
+    "stablyai/orca",
+    "EbookFoundation/free-programming-books",
+    "react/react-native",
+    "rails/rails",
+    "jekyll/jekyll",
+    "discourse/discourse",
+    "heartcombo/devise"
+   ]
+  },
+  {
+   "name": "golangci/golangci-lint-action",
+   "commit": "ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a",
+   "version": "v9.3.0",
+   "status": "matches",
+   "usedBy": [
+    "langgenius/dify",
+    "ollama/ollama",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "gin-gonic/gin",
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "0057852bfaa89a56745cba8c7296529d2fc39830",
+   "version": "v4.3.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "ollama/ollama",
+    "anomalyco/opencode",
+    "denoland/deno",
+    "ShareX/ShareX"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "11bd71901bbe5b1630ceea73d27597364c9af683",
+   "version": "v4.2.2",
+   "status": "release",
+   "usedBy": [
+    "affaan-m/ECC",
+    "anthropics/claude-code",
+    "anomalyco/opencode",
+    "tensorflow/tensorflow",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "34e114876b0b11c390a56381ad16ebd13914f8d5",
+   "version": "v4.3.1",
+   "status": "release",
+   "usedBy": [
+    "DietrichGebert/ponytail",
+    "vercel/next.js",
+    "Significant-Gravitas/AutoGPT",
+    "anomalyco/opencode",
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "8e8c483db84b4bee98b60c0593521ed34d9990e8",
+   "version": "v6.0.1",
+   "status": "matches",
+   "usedBy": [
+    "NousResearch/hermes-agent",
+    "Significant-Gravitas/AutoGPT",
+    "gin-gonic/gin",
+    "tensorflow/tensorflow",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09",
+   "version": "v5.1.0",
+   "status": "matches",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "Significant-Gravitas/AutoGPT",
+    "protocolbuffers/protobuf",
+    "iOfficeAI/OfficeCLI",
+    "k1tbyte/Wand-Enhancer"
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "commit": "d1374f8ac74474200d16ef8ecee22c7ae7a51880",
+   "version": "v6.3.0",
+   "status": "matches",
+   "usedBy": [
+    "react/react",
+    "spring-projects/spring-boot",
+    "skylot/jadx",
+    "google/guava",
+    "lysine-dev/retrofit"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "1e223db275d687790206a7acac4d1a11bd6fe629",
+   "version": "v10.4.0",
+   "status": "matches",
+   "usedBy": [
+    "EbookFoundation/free-programming-books",
+    "fatedier/frp",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "ShareX/ShareX"
+   ]
+  },
+  {
+   "name": "dessant/lock-threads",
+   "commit": "89ae32b08ed1a541efecbab17912962a5e38981c",
+   "version": "v6.0.2",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js",
+    "coollabsio/coolify",
+    "nextcloud/server",
+    "monicahq/monica",
+    "hashicorp/vagrant"
+   ]
+  },
+  {
+   "name": "docker/metadata-action",
+   "commit": "dc802804100637a589fabce1cb79ff13a1411302",
+   "version": "v6.2.0",
+   "status": "matches",
+   "usedBy": [
+    "langgenius/dify",
+    "oven-sh/bun",
+    "monicahq/monica",
+    "mastodon/mastodon",
+    "freeCodeCamp/devdocs"
+   ]
+  },
+  {
+   "name": "docker/setup-qemu-action",
+   "commit": "99012661954931238ded8c8b007157a8430204e1",
+   "version": "v4.4.0",
+   "status": "matches",
+   "usedBy": [
+    "yt-dlp/yt-dlp",
+    "fatedier/frp",
+    "syncthing/syncthing",
+    "tauri-apps/tauri",
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+   "version": "v4.39.5",
+   "status": "matches",
+   "usedBy": [
+    "nodejs/node",
+    "morluto/rea",
+    "NousResearch/hermes-agent",
+    "PowerShell/PowerShell",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+   "version": "v4.39.5",
+   "status": "release",
+   "usedBy": [
+    "nodejs/node",
+    "morluto/rea",
+    "NousResearch/hermes-agent",
+    "PowerShell/PowerShell",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "915412ff23e8b7659517e607487dbeae018f2934",
+   "version": "v4.39.5",
+   "status": "release",
+   "usedBy": [
+    "nodejs/node",
+    "caddyserver/caddy",
+    "electron/electron",
+    "PowerShell/PowerShell",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "goreleaser/goreleaser-action",
+   "commit": "a4f02ab5355a589de60d917a659ce617ed19b3de",
+   "version": "v7.3.0",
+   "status": "matches",
+   "usedBy": [
+    "fatedier/frp",
+    "gin-gonic/gin",
+    "junegunn/fzf",
+    "jesseduffield/lazygit",
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "peter-evans/create-or-update-comment",
+   "commit": "e8674b075228eee787fea43ef493e45ece1004c9",
+   "version": "v5.0.0",
+   "status": "release",
+   "usedBy": [
+    "mrdoob/three.js",
+    "huggingface/transformers",
+    "jellyfin/jellyfin",
+    "nextcloud/server",
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "pnpm/action-setup",
+   "commit": "fc06bc1257f339d1d5d8b3a19a8cae5388b55320",
+   "version": "v4.4.0",
+   "status": "release",
+   "usedBy": [
+    "Snailclimb/JavaGuide",
+    "deepseek-ai/deepseek-harness",
+    "firecrawl/firecrawl",
+    "openai/codex",
+    "k1tbyte/Wand-Enhancer"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "4b16ca36ffa01f3b44351ceb81325d21f48602d5",
+   "version": "v3.1.1",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "clash-verge-rev/clash-verge-rev",
+    "skylot/jadx",
+    "ShareX/ShareX",
+    "iOfficeAI/OfficeCLI"
+   ]
+  },
+  {
+   "name": "Swatinem/rust-cache",
+   "commit": "d1527c8f67ef9af357290475d4af4b0fab8f12e0",
+   "version": "v2.9.3",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "anomalyco/opencode",
+    "clash-verge-rev/clash-verge-rev",
+    "pbakaus/impeccable",
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "actions/attest",
+   "commit": "508db95dd578ae2727ebd6217d5ba78e4fbda05d",
+   "version": "v4.2.1",
+   "status": "release",
+   "usedBy": [
+    "syncthing/syncthing",
+    "anomalyco/opencode",
+    "clash-verge-rev/clash-verge-rev",
+    "KnifeLemon/Filee"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "27d5ce7f107fe9357f9df03efb73ab90386fccae",
+   "version": "v5.0.5",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "gin-gonic/gin"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "caa296126883cff596d87d8935842f9db880ef25",
+   "version": "v5.1.0",
+   "status": "matches",
+   "usedBy": [
+    "stablyai/orca",
+    "Significant-Gravitas/AutoGPT",
+    "rustdesk/rustdesk",
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "0057852bfaa89a56745cba8c7296529d2fc39830",
+   "version": "v4.3.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "ollama/ollama",
+    "anomalyco/opencode",
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "actions/create-github-app-token",
+   "commit": "64ab729a6294000f5aa4a4bc0b73d1f32bc45510",
+   "version": "v3.3.0",
+   "status": "release",
+   "usedBy": [
+    "openclaw/openclaw",
+    "stablyai/orca",
+    "Significant-Gravitas/AutoGPT",
+    "ollama/ollama"
+   ]
+  },
+  {
+   "name": "actions/create-github-app-token",
+   "commit": "acaece7d8da19e4b5d04e168913c70a76932682e",
+   "version": "v3.5.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "stablyai/orca",
+    "AvaloniaUI/Avalonia",
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "actions/create-github-app-token",
+   "commit": "bcd2ba49218906704ab6c1aa796996da409d3eb1",
+   "version": "v3.2.0",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js",
+    "deepseek-ai/deepseek-harness",
+    "NousResearch/hermes-agent",
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "actions/create-github-app-token",
+   "commit": "f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc",
+   "version": "v3.4.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "Significant-Gravitas/AutoGPT",
+    "huggingface/transformers",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "37930b1c2abaa49bbe596cd826c3c89aef350131",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "denoland/deno",
+    "ggml-org/llama.cpp",
+    "react/react-native",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "26b0ec14cb23fa6904739307f278c14f94c95bf1",
+   "version": "v5.4.0",
+   "status": "matches",
+   "usedBy": [
+    "deepseek-ai/deepseek-harness",
+    "godotengine/godot",
+    "ShareX/ShareX",
+    "iOfficeAI/OfficeCLI"
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "commit": "cf277c60eb25467037889841efdb72551f06f6c3",
+   "version": "v4.9.1",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "iluwatar/java-design-patterns",
+    "dbeaver/dbeaver",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "53b83947a5a98c8d113130e565377fae1a50d02f",
+   "version": "v6.3.0",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "openai/codex",
+    "denoland/deno",
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "NousResearch/hermes-agent",
+    "openai/codex",
+    "ggml-org/llama.cpp",
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "a641126d1b8aa4d1fa005f4f92df94a3a4c4c906",
+   "version": "v3.1.0",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "stablyai/orca",
+    "pbakaus/impeccable",
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "docker/setup-buildx-action",
+   "commit": "8d2750c68a42422c14e847fe6c8ac0403b4cbd6f",
+   "version": "v3.12.0",
+   "status": "matches",
+   "usedBy": [
+    "NousResearch/hermes-agent",
+    "ollama/ollama",
+    "infiniflow/ragflow",
+    "anomalyco/opencode"
+   ]
+  },
+  {
+   "name": "eps1lon/actions-label-merge-conflict",
+   "commit": "0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1",
+   "version": "v3.1.0",
+   "status": "release",
+   "usedBy": [
+    "EbookFoundation/free-programming-books",
+    "Significant-Gravitas/AutoGPT",
+    "jellyfin/jellyfin",
+    "mastodon/mastodon"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "version": "v4.39.3",
+   "status": "release",
+   "usedBy": [
+    "yt-dlp/yt-dlp",
+    "google/guava",
+    "symfony/symfony",
+    "composer/composer"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+   "version": "v4.39.7",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap",
+    "gin-gonic/gin",
+    "Homebrew/brew",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "gradle/actions/setup-gradle",
+   "commit": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+   "version": "v6.5.0",
+   "status": "matches",
+   "usedBy": [
+    "spring-projects/spring-boot",
+    "skylot/jadx",
+    "lysine-dev/retrofit",
+    "ocornut/imgui"
+   ]
+  },
+  {
+   "name": "nick-fields/retry",
+   "commit": "ad984534de44a9489a53aefd81eb77f87c70dc60",
+   "version": "v4.0.0",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca",
+    "electron/electron",
+    "protocolbuffers/protobuf",
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "3ffccacd46053766916f087ce41d627c0b8cf2d1",
+   "version": "v8.1.3",
+   "status": "matches",
+   "usedBy": [
+    "nodejs/node",
+    "openclaw/openclaw",
+    "Significant-Gravitas/AutoGPT",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "reactivecircus/android-emulator-runner",
+   "commit": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+   "version": "v2.38.0",
+   "status": "release",
+   "usedBy": [
+    "morluto/rea",
+    "tauri-apps/tauri",
+    "lysine-dev/retrofit",
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "rust-lang/crates-io-auth-action",
+   "commit": "3268eb413133e2960fa4ae0e963ca76380c54cd9",
+   "version": "v1.0.6",
+   "status": "release",
+   "usedBy": [
+    "react/react",
+    "firecrawl/firecrawl",
+    "anomalyco/opencode",
+    "rust-lang/rust"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "9255dc7a253b0ccc959486e2bca901246202afeb",
+   "version": "v5.0.1",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT",
+    "gin-gonic/gin",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "caa296126883cff596d87d8935842f9db880ef25",
+   "version": "v5.1.0",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca",
+    "react/react-native",
+    "bitcoin/bitcoin"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "caa296126883cff596d87d8935842f9db880ef25",
+   "version": "v5.1.0",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca",
+    "react/react-native",
+    "bitcoin/bitcoin"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "a37ce9120846195fa4ece8f58b268e6043cb2f26",
+   "version": "v3.7.0",
+   "status": "release",
+   "usedBy": [
+    "BeyondDimension/SteamTools",
+    "danielmiessler/SecLists",
+    "rails/rails"
+   ]
+  },
+  {
+   "name": "actions/configure-pages",
+   "commit": "45bfe0192ca1faeb007ade9deae92b16b8254a0d",
+   "version": "v6.0.0",
+   "status": "matches",
+   "usedBy": [
+    "morluto/rea",
+    "deepseek-ai/deepseek-harness",
+    "TheAlgorithms/Python"
+   ]
+  },
+  {
+   "name": "actions/dependency-review-action",
+   "commit": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+   "version": "v5.0.1",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT",
+    "caddyserver/caddy",
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "018cc2cf5baa6db3ef3c5f8a56943fffe632ef53",
+   "version": "v6.0.0",
+   "status": "matches",
+   "usedBy": [
+    "denoland/deno",
+    "tensorflow/tensorflow",
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "60a0d83039c74a4aee543508d2ffcb1c3799cdea",
+   "version": "v7.0.1",
+   "status": "matches",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT",
+    "iluwatar/java-design-patterns",
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "40f1582b2485089dde7abd97c1529aa768e1baff",
+   "version": "v5.6.0",
+   "status": "matches",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "ollama/ollama",
+    "infiniflow/ragflow"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "b7ad1dad31e06c5925ef5d2fc7ad053ef454303e",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js",
+    "JuliusBrussee/caveman",
+    "fatedier/frp"
+   ]
+  },
+  {
+   "name": "amannn/action-semantic-pull-request",
+   "commit": "66e72920af32222769c386d81f89656ebcb6d6d5",
+   "version": "v6.1.4",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify",
+    "electron/electron",
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "36300bab3f61b84e19f32b6bd26b7897f3c7e951",
+   "version": "v10.4.2",
+   "status": "matches",
+   "usedBy": [
+    "vinta/awesome-python",
+    "Significant-Gravitas/AutoGPT",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "a457da9ea143d694b1b9c7c869ebb04ebe844ef5",
+   "version": "v2.3.0",
+   "status": "matches",
+   "usedBy": [
+    "anomalyco/opencode",
+    "openai/codex",
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "c94ce9fb468520275223c153574b00df6fe4bcc9",
+   "version": "v3.7.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "ollama/ollama",
+    "infiniflow/ragflow"
+   ]
+  },
+  {
+   "name": "dorny/paths-filter",
+   "commit": "ceb8a2b8f2d89434be7ff52d3de7ec3738c5cc9d",
+   "version": "v4.0.3",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify",
+    "nextcloud/server",
+    "mastodon/mastodon"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "version": "v4.39.1",
+   "status": "matches",
+   "usedBy": [
+    "microsoft/vscode",
+    "spring-projects/spring-boot",
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "version": "v4.39.1",
+   "status": "release",
+   "usedBy": [
+    "microsoft/vscode",
+    "spring-projects/spring-boot",
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "google-github-actions/auth",
+   "commit": "7c6bc770dae815cd3e89ee6cdf493a5fab2cc093",
+   "version": "v3.0.0",
+   "status": "release",
+   "usedBy": [
+    "Snailclimb/JavaGuide",
+    "openai/codex",
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "mlugg/setup-zig",
+   "commit": "d1434d08867e3ee9daa34448df10607b98908d29",
+   "version": "v2.2.1",
+   "status": "release",
+   "usedBy": [
+    "syncthing/syncthing",
+    "openai/codex",
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "peter-evans/find-comment",
+   "commit": "b30e6a3c0ed37e7c023ccd3f1db5c6c0b0c23aad",
+   "version": "v4.0.0",
+   "status": "release",
+   "usedBy": [
+    "mrdoob/three.js",
+    "huggingface/transformers",
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "d04e0ade5751d863a3a446549819cebffb0a6973",
+   "version": "v1.349.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC",
+    "firecrawl/firecrawl",
+    "mastodon/mastodon"
+   ]
+  },
+  {
+   "name": "rubygems/configure-rubygems-credentials",
+   "commit": "c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f",
+   "version": "v2.2.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "jekyll/jekyll",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "eb7c497e18156a6bbabfef1d3a82760b9eda3962",
+   "version": "2.40.0",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf",
+    "coollabsio/coolify",
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "3bb12739c298aeb8a4eeaf626c5b8d85266b0e65",
+   "version": "v2.6.2",
+   "status": "matches",
+   "usedBy": [
+    "infiniflow/ragflow",
+    "ultraworkers/claw-code",
+    "k1tbyte/Wand-Enhancer"
+   ]
+  },
+  {
+   "name": "tailscale/github-action",
+   "commit": "064b10558093f38325e838ddea35486bdc6b1d5c",
+   "version": "v4.4.0",
+   "status": "release",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "firecrawl/firecrawl",
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "actions-ecosystem/action-remove-labels",
+   "commit": "2ce5d41b4b6aa8503e285553f75ed56e0a40bae0",
+   "version": "v1.2.0",
+   "status": "release",
+   "usedBy": [
+    "EbookFoundation/free-programming-books",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "0400d5f644dc74513175e3cd8d07132dd4860809",
+   "version": "v4.2.4",
+   "status": "matches",
+   "usedBy": [
+    "openai/codex",
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "668228422ae6a00e4ad889ee87cd7109ec5666a7",
+   "version": "v5.0.4",
+   "status": "release",
+   "usedBy": [
+    "openai/codex",
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "668228422ae6a00e4ad889ee87cd7109ec5666a7",
+   "version": "v5.0.4",
+   "status": "release",
+   "usedBy": [
+    "openai/codex",
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "9255dc7a253b0ccc959486e2bca901246202afeb",
+   "version": "v5.0.1",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT",
+    "gin-gonic/gin"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "0717577d45739eb3c851188b29f50ed6c0b2194e",
+   "version": "v2.8.0",
+   "status": "release",
+   "usedBy": [
+    "danielmiessler/SecLists",
+    "krayin/laravel-crm"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a",
+   "status": "unrecognised",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "actions/dependency-review-action",
+   "commit": "v5",
+   "status": "unrecognised",
+   "usedBy": [
+    "junegunn/fzf",
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "634f93cb2916e3fdff6788551b99b062d0335ce0",
+   "version": "v5.0.0",
+   "status": "matches",
+   "usedBy": [
+    "ollama/ollama",
+    "infiniflow/ragflow"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "d7906e4ad0b1822421a7e6a35d5ca353c962f410",
+   "version": "v6.4.1",
+   "status": "matches",
+   "usedBy": [
+    "rustdesk/rustdesk",
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "67a3573c9a986a3f9c594539f4ab511d57bb3ce9",
+   "version": "v4.3.1",
+   "status": "matches",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "a98b56852c35b8e3190ac28c8c2271da59106c68",
+   "version": "v6.0.0",
+   "status": "matches",
+   "usedBy": [
+    "microsoft/vscode",
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "997185467fa4f803885201cee163a9f38240193d",
+   "version": "v10.1.1",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact/merge",
+   "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+   "version": "v7.0.2",
+   "status": "release",
+   "usedBy": [
+    "react/react",
+    "discourse/discourse"
+   ]
+  },
+  {
+   "name": "autofix-ci/action",
+   "commit": "c5b2d67aa2274e7b5a18224e8171550871fc7e4a",
+   "version": "v1.3.4",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify",
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "aws-actions/configure-aws-credentials",
+   "commit": "789683517d297d8e6dae7a179e3ab5483a61a739",
+   "version": "v6.3.3",
+   "status": "matches",
+   "usedBy": [
+    "rust-lang/rust",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "bazel-contrib/setup-bazel",
+   "commit": "c5acdfb288317d0b5c0bbd7a396a3dc868bb0f86",
+   "version": "0.19.0",
+   "status": "release",
+   "usedBy": [
+    "openai/codex",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "cloudflare/wrangler-action",
+   "commit": "953926a2e2182532811c01a25e53647d93bf07c0",
+   "version": "v4.1.3",
+   "status": "release",
+   "usedBy": [
+    "morluto/rea",
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "dependabot/fetch-metadata",
+   "commit": "25dd0e34f4fe68f24cc83900b1fe3fe149efef98",
+   "version": "v3.1.0",
+   "status": "release",
+   "usedBy": [
+    "nextcloud/server",
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "docker/bake-action",
+   "commit": "59cb1203cd42bcefd40a1b6d73b589e48c86040e",
+   "version": "v7.5.0",
+   "status": "release",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp",
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "10e90e3645eae34f1e60eeb005ba3a3d33f178e8",
+   "version": "v6.19.2",
+   "status": "matches",
+   "usedBy": [
+    "ollama/ollama",
+    "infiniflow/ragflow"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "dbcb813823bdd20940b903addbd779551569679f",
+   "version": "v4.6.0",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw",
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "github/codeql-action/autobuild",
+   "commit": "536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
+   "version": "v4.39.7",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap",
+    "mrdoob/three.js"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "24c54180a607b1449ed407dd24f251e4e9147c8d",
+   "version": "v4.38.3",
+   "status": "release",
+   "usedBy": [
+    "morluto/rea",
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "google-github-actions/setup-gcloud",
+   "commit": "aa5489c8933f4cc7a4f7d45035b3b1440c9c10db",
+   "version": "v3.0.1",
+   "status": "release",
+   "usedBy": [
+    "react/react-native",
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "gradle/actions/dependency-submission",
+   "commit": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+   "version": "v6.5.0",
+   "status": "release",
+   "usedBy": [
+    "NationalSecurityAgency/ghidra",
+    "termux/termux-app"
+   ]
+  },
+  {
+   "name": "gradle/actions/setup-gradle",
+   "commit": "8da46b539cd8fe6ab27ca75128919a18d757604c",
+   "version": "v6.4.1",
+   "status": "release",
+   "usedBy": [
+    "openclaw/openclaw",
+    "google/guava"
+   ]
+  },
+  {
+   "name": "gradle/actions/wrapper-validation",
+   "commit": "e8fca55a592a1b6a1217db26eec54c8faaf5aceb",
+   "version": "v6.5.0",
+   "status": "release",
+   "usedBy": [
+    "termux/termux-app",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "Homebrew/actions/setup-homebrew",
+   "commit": "adc387859055a3361ce97cd8b835d79563269a3f",
+   "version": "2026.12.21.1",
+   "status": "release",
+   "usedBy": [
+    "spring-projects/spring-boot",
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "ilammy/msvc-dev-cmd",
+   "commit": "0b201ec74fa43914dc39ae48a89fd1d8cb592756",
+   "version": "v1.13.0",
+   "status": "release",
+   "usedBy": [
+    "ggml-org/llama.cpp",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "JamesIves/github-pages-deploy-action",
+   "commit": "fa24774553152dd7873cd16ebd8d959b010c5445",
+   "version": "v4.9.0",
+   "status": "matches",
+   "usedBy": [
+    "iptv-org/iptv",
+    "lysine-dev/retrofit"
+   ]
+  },
+  {
+   "name": "marocchino/sticky-pull-request-comment",
+   "commit": "5770ad5eb8f42dd2c4f34da00c94c5381e49af88",
+   "version": "v3.0.5",
+   "status": "release",
+   "usedBy": [
+    "avelino/awesome-go",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "maxim-lobanov/setup-xcode",
+   "commit": "ed7a3b1fda3918c0306d1b724322adc0b8cc0a90",
+   "version": "v1.7.0",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca",
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "microsoft/setup-msbuild",
+   "commit": "30375c66a4eea26614e0d39710365f22f8b0af57",
+   "version": "v3.0.0",
+   "status": "release",
+   "usedBy": [
+    "tesseract-ocr/tesseract",
+    "huiyadanli/RevokeMsgPatcher"
+   ]
+  },
+  {
+   "name": "msys2/setup-msys2",
+   "commit": "44f5200f40cc9c28b5d3fdc83540783f92d61f5e",
+   "version": "v2.35.0",
+   "status": "release",
+   "usedBy": [
+    "tesseract-ocr/tesseract",
+    "boykopovar/AnyPS5"
+   ]
+  },
+  {
+   "name": "ncipollo/release-action",
+   "commit": "339a81892b84b4eeb0f6e744e4574d79d0d9b8dd",
+   "version": "v1.21.0",
+   "status": "matches",
+   "usedBy": [
+    "lysine-dev/retrofit",
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "NuGet/login",
+   "commit": "8d196754b4036150537f80ac539e15c2f1028841",
+   "version": "v1.2.0",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap",
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "peakoss/anti-slop",
+   "commit": "57858eead489d08b255fab2af45a506c2ca6eab2",
+   "status": "unwatched",
+   "usedBy": [
+    "huggingface/transformers",
+    "coollabsio/coolify"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "197560e40247a4a511e4a792e6dbcfbcabd37b03",
+   "version": "v8.1.4",
+   "status": "matches",
+   "usedBy": [
+    "jesseduffield/lazygit",
+    "mastodon/mastodon"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "5f6978faf089d4d20b00c7766989d076bb2fc7f1",
+   "version": "v8.1.1",
+   "status": "differs",
+   "usedBy": [
+    "tauri-apps/tauri",
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "peter-evans/repository-dispatch",
+   "commit": "28959ce8df70de7be546dd1250a005dd32156697",
+   "version": "v4.0.1",
+   "status": "matches",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT",
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "pnpm/action-setup",
+   "commit": "b906affcce14559ad1aafd4ab0e942779e9f58b1",
+   "version": "v4.3.0",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js",
+    "deepseek-ai/deepseek-harness"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "95ef2b042f9d7a56d8268cba8559e2842e2ad01b",
+   "version": "v1.321.0",
+   "status": "release",
+   "usedBy": [
+    "junegunn/fzf",
+    "hashicorp/vagrant"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "f3e473d116dcccaddc5834248c87452386958240",
+   "version": "2.37.2",
+   "status": "matches",
+   "usedBy": [
+    "laravel/framework",
+    "composer/composer"
+   ]
+  },
+  {
+   "name": "signpath/github-action-submit-signing-request",
+   "commit": "f6fab66967157cd0cb21458b70a4dcf0d0c273eb",
+   "version": "v3.3",
+   "status": "release",
+   "usedBy": [
+    "clash-verge-rev/clash-verge-rev",
+    "tesseract-ocr/tesseract"
+   ]
+  },
+  {
+   "name": "slackapi/slack-github-action",
+   "commit": "6c661ce58804a1a20f6dc5fbee7f0381b469e001",
+   "version": "v1.25.0",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js",
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "de2c0eb89ae2a093876385947365aca7b0e5f844",
+   "version": "v0.1.15",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk",
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "step-security/harden-runner",
+   "commit": "aebdcf6156ab6691adf63218240e476564a1ed4c",
+   "version": "v2.23.0",
+   "status": "release",
+   "usedBy": [
+    "nodejs/node",
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "Swatinem/rust-cache",
+   "commit": "6323deb102c322ba6fcbdcafc7e3dddab59af2b6",
+   "version": "v2.9.2",
+   "status": "matches",
+   "usedBy": [
+    "anomalyco/opencode",
+    "ultraworkers/claw-code"
+   ]
+  },
+  {
+   "name": "Swatinem/rust-cache",
+   "commit": "e18b497796c12c097a38f9edb9d0641fb99eee32",
+   "status": "unrecognised",
+   "usedBy": [
+    "vercel/next.js",
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "thollander/actions-comment-pull-request",
+   "commit": "24bffb9b452ba05a4f3f77933840a6a841d1b32b",
+   "version": "v3.0.1",
+   "status": "release",
+   "usedBy": [
+    "huggingface/transformers",
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "useblacksmith/build-push-action",
+   "commit": "9b0579bbec7a6cad2f171596c57e7ac1e7658850",
+   "status": "unwatched",
+   "usedBy": [
+    "firecrawl/firecrawl",
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "actions-ecosystem/action-add-labels",
+   "commit": "18f1af5e3544586314bbe15c0273249c770b2daf",
+   "version": "v1.1.3",
+   "status": "release",
+   "usedBy": [
+    "EbookFoundation/free-programming-books"
+   ]
+  },
+  {
+   "name": "actions-rs/cargo",
+   "commit": "844f36862e911db73fe0815f00a4a2602c279505",
+   "version": "v1.0.3",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "actions/attest",
+   "commit": "59d89421af93a897026c735860bf21b6eb4f7b26",
+   "version": "v4.1.0",
+   "status": "release",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/attest",
+   "commit": "e59cbc1ad1ac2d59339667419eb8cdde6eb61e3d",
+   "version": "v3.2.0",
+   "status": "release",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "actions/attest-build-provenance/predicate",
+   "commit": "864457a58d4733d7f1574bd8821fa24e02cf7538",
+   "version": "predicate@2.0.0",
+   "status": "release",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "6f8efc29b200d32929f49075959781ed54ec270c",
+   "version": "v3.5.0",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "8b402f58fbc84540c8b491a91e594a4576fec3d7",
+   "version": "v5.0.2",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "9255dc7a253b0ccc959486e2bca901246202afeb",
+   "version": "v5.0.1",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/cache",
+   "commit": "cdf6c1fa76f9f475f3d7449005a359c84ca0f306",
+   "version": "v5.0.3",
+   "status": "matches",
+   "usedBy": [
+    "composer/composer"
+   ]
+  },
+  {
+   "name": "actions/cache/restore",
+   "commit": "27d5ce7f107fe9357f9df03efb73ab90386fccae",
+   "version": "v5.0.5",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "actions/cache/save",
+   "commit": "27d5ce7f107fe9357f9df03efb73ab90386fccae",
+   "version": "v5.0.5",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+   "version": "v5.0.0",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "692973e3d937129bcbf40652eb9f2f61becf3332",
+   "version": "v4.1.7",
+   "status": "release",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "93cb6efe18208431cddfb8368fd83d5badbf9bfd",
+   "version": "v5.0.1",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "f43a0e5ff2bd294095638e18286ca9a3d1956744",
+   "version": "v3.6.0",
+   "status": "release",
+   "usedBy": [
+    "anomalyco/opencode"
+   ]
+  },
+  {
+   "name": "actions/checkout",
+   "commit": "master",
+   "status": "unrecognised",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "actions/create-github-app-token",
+   "commit": "fee1f7d63c2ff003460e3d139729b119787bc349",
+   "version": "v2.2.2",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "65a9edc5881444af0b9093a5e628f2fe47ea3b2e",
+   "version": "v4.1.7",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "actions/download-artifact",
+   "commit": "fa0a91b85d4f404e444e00e005971372dc801d16",
+   "version": "v4.1.8",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "actions/github-script",
+   "commit": "e69ef5462fd455e02edcaf4dd7708eda96b9eda0",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/labeler",
+   "commit": "ac9175f8a1f3625fd0d4fb234536d26811351594",
+   "version": "v4.3.0",
+   "status": "matches",
+   "usedBy": [
+    "Chalarangelo/30-seconds-of-code"
+   ]
+  },
+  {
+   "name": "actions/labeler",
+   "commit": "b8dd2d9be0f68b860e7dae5dae7d772984eacd6d",
+   "version": "v6.2.0",
+   "status": "matches",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "55ec9447dda3d1cf6bd587150f3262f30ee10815",
+   "version": "v3.4.2",
+   "status": "release",
+   "usedBy": [
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "baa11fbfe1d6520db94683bd5c7a3818018e4309",
+   "version": "v5.1.0",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/setup-dotnet",
+   "commit": "c2fa09f4bde5ebb9d1777cf28262a3eb3db3ced7",
+   "version": "v5.2.0",
+   "status": "matches",
+   "usedBy": [
+    "PowerShell/PowerShell"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "4a3601121dd01d1626a1e23e37211e3254c1c06c",
+   "version": "v6.4.0",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "7a3fe6cf4cb3a834922a1244abfce67bcef6a0c5",
+   "version": "v6.2.0",
+   "status": "matches",
+   "usedBy": [
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "90ad2b35f69faf97585ad74d28fa006d2739b7af",
+   "status": "unrecognised",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "924ae3a1cded613372ab5595356fb5720e22ba16",
+   "version": "v6.5.0",
+   "status": "matches",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "actions/setup-go",
+   "commit": "f111f3307d8850f501ac008e886eec1fd1932a34",
+   "version": "v5.3.0",
+   "status": "release",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "commit": "be666c2fcd27ec809703dec50e508c2fdc7f6654",
+   "version": "v5.2.0",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "actions/setup-java",
+   "commit": "dded0888837ed1f317902acf8a20df0ad188d165",
+   "version": "v5.0.0",
+   "status": "release",
+   "usedBy": [
+    "skylot/jadx"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e",
+   "version": "v6.4.0",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "a0853c24544627f65ddf259abe73b1d18a591444",
+   "version": "v5.0.0",
+   "status": "matches",
+   "usedBy": [
+    "k1tbyte/Wand-Enhancer"
+   ]
+  },
+  {
+   "name": "actions/setup-node",
+   "commit": "f1f314fca9dfce2769ece7d933488f076716723e",
+   "version": "v1.4.6",
+   "status": "release",
+   "usedBy": [
+    "Chalarangelo/30-seconds-of-code"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "5fda3b95a4ea91299a34e894583c3862153e4b97",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "actions/setup-python",
+   "commit": "83679a892e2d95755f2dac6acb0bfd1e9ac5d548",
+   "version": "v6.1.0",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "5bef64f19d7facfb25b37b414482c7164d639639",
+   "version": "v9.1.0",
+   "status": "matches",
+   "usedBy": [
+    "iluwatar/java-design-patterns"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "98ed4cb500039dbcccf4bd9bedada4d0187f2757",
+   "version": "v3.0.19",
+   "status": "release",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "actions/stale",
+   "commit": "f7176fd3007623b69d27091f9b9d4ab7995f0a06",
+   "version": "v5.2.1",
+   "status": "release",
+   "usedBy": [
+    "Chalarangelo/30-seconds-of-code"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "330a01c490aca151604b8cf639adc76d48f6c5d4",
+   "version": "v5.0.0",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "65c4c4a1ddee5b72f698fdd19549f0f0fb45cf08",
+   "version": "v4.6.0",
+   "status": "matches",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "actions/upload-artifact",
+   "commit": "ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5",
+   "version": "v3.2.1",
+   "status": "release",
+   "usedBy": [
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "ad-m/github-push-action",
+   "commit": "4cc74773234f74829a8c21bc4d69dd4be9cfa599",
+   "version": "v1.1.0",
+   "status": "release",
+   "usedBy": [
+    "danielmiessler/SecLists"
+   ]
+  },
+  {
+   "name": "ad-m/github-push-action",
+   "commit": "881a6320fdb16eb5318c5054f31c218aec2b324c",
+   "version": "v1.3.0",
+   "status": "release",
+   "usedBy": [
+    "doocs/advanced-java"
+   ]
+  },
+  {
+   "name": "advanced-security/component-detection-dependency-submission-action",
+   "commit": "v0.2",
+   "status": "unwatched",
+   "usedBy": [
+    "AvaloniaUI/Avalonia"
+   ]
+  },
+  {
+   "name": "al-cheb/configure-pagefile-action",
+   "commit": "9b6da52fb72a3c6147c1aad2df22d8d905681adc",
+   "version": "v1.5",
+   "status": "release",
+   "usedBy": [
+    "ollama/ollama"
+   ]
+  },
+  {
+   "name": "alexwilson/enable-github-automerge-action",
+   "commit": "2c32e18a76e0726ffe7a573bfff2d42a20885126",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "amannn/action-semantic-pull-request",
+   "commit": "0723387faaf9b38adef4775cd42cfd5155ed6017",
+   "version": "v5.5.3",
+   "status": "release",
+   "usedBy": [
+    "jekyll/jekyll"
+   ]
+  },
+  {
+   "name": "anchore/sbom-action/download-syft",
+   "commit": "dfcb83b97731532d72be422cbc51ee64adb6fd56",
+   "version": "v0.24.4",
+   "status": "release",
+   "usedBy": [
+    "caddyserver/caddy"
+   ]
+  },
+  {
+   "name": "android-actions/setup-android",
+   "commit": "be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd",
+   "version": "v4.0.4",
+   "status": "matches",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "apple-actions/import-codesign-certs",
+   "commit": "253ddeeac23f2bdad1646faac5c8c2832e800071",
+   "version": "v1.0.4",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "apple-actions/import-codesign-certs",
+   "commit": "63fff01cd422d4b7b855d40ca1e9d34d2de9427d",
+   "version": "v3.0.0",
+   "status": "release",
+   "usedBy": [
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "07a047e608db84b3d8c06cd9a7c7dcc9c355c18e",
+   "version": "v10.3.2",
+   "status": "matches",
+   "usedBy": [
+    "openai/codex"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
+   "version": "v10.4.0",
+   "status": "matches",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "37802adc94f370d6bfd71619e3f0bf239e1f3b78",
+   "version": "v7.6.0",
+   "status": "release",
+   "usedBy": [
+    "TheAlgorithms/Python"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "bec219d24cd3e171d82865faccec33120bb574f4",
+   "version": "v10.1.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+   "version": "v5.4.2",
+   "status": "release",
+   "usedBy": [
+    "infiniflow/ragflow"
+   ]
+  },
+  {
+   "name": "astral-sh/setup-uv",
+   "commit": "fac544c07dec837d0ccb6301d7b5580bf5edae39",
+   "version": "v8.2.0",
+   "status": "release",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "aws-actions/amazon-ecr-login",
+   "commit": "4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47",
+   "version": "v2.2.1",
+   "status": "matches",
+   "usedBy": [
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "aws-actions/closed-issue-message",
+   "commit": "10aaf6366131b673a7c8b7742f8b3849f1d44f18",
+   "status": "unrecognised",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "aws-actions/configure-aws-credentials",
+   "commit": "e1253824e5c10ff9df46874f81ed3ec929e19cfd",
+   "version": "v6.3.0",
+   "status": "matches",
+   "usedBy": [
+    "anomalyco/opencode"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "532459ea530d8321f2fb9bb10d1e0bcf23869a43",
+   "version": "v3.0.0",
+   "status": "matches",
+   "usedBy": [
+    "openai/codex"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "cb79c773a3cfa27f31f25eb3f677781210c9ce3d",
+   "version": "v1.6.1",
+   "status": "release",
+   "usedBy": [
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "dd104cccd42cbd608de2c6d3d0c5822097a29b4e",
+   "version": "v3.1.1",
+   "status": "matches",
+   "usedBy": [
+    "ShareX/ShareX"
+   ]
+  },
+  {
+   "name": "azure/login",
+   "commit": "f5d393ae46f8fde4be8b75f32e3fc50e654ad0ca",
+   "version": "v3.0.1",
+   "status": "differs",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "bazel-contrib/publish-to-bcr",
+   "commit": "301f65edec7118166379e2ef5f29a05d2868a449",
+   "status": "unwatched",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "benc-uk/workflow-dispatch",
+   "commit": "d004979be141727c7a17c28f603e2facc40d0855",
+   "version": "v1.3.3",
+   "status": "release",
+   "usedBy": [
+    "syncthing/syncthing"
+   ]
+  },
+  {
+   "name": "biomejs/setup-biome",
+   "commit": "77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7",
+   "version": "v2.8.0",
+   "status": "release",
+   "usedBy": [
+    "clash-verge-rev/clash-verge-rev"
+   ]
+  },
+  {
+   "name": "bots-house/ghcr-delete-image-action",
+   "commit": "3827559c68cb4dcdf54d813ea9853be6d468d3a4",
+   "status": "unwatched",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "cachix/cachix-action",
+   "commit": "38b082610b782e7e93e209c35fd730d399dee866",
+   "status": "unrecognised",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "chrisdickinson/setup-yq",
+   "commit": "fa3192edd79d6eb0e4e12de8dde3a0c26f2b853b",
+   "status": "unwatched",
+   "usedBy": [
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "chromaui/action",
+   "commit": "b46fae7df99a74cc2201b00cb59ec498c3346530",
+   "version": "v18.15.0",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "chromaui/action",
+   "commit": "b89b03bdfe16d94ac5117dde8d322d02d278d9ff",
+   "version": "v19.0.3",
+   "status": "release",
+   "usedBy": [
+    "mastodon/mastodon"
+   ]
+  },
+  {
+   "name": "codecov/test-results-action",
+   "commit": "0fa95f0e1eeaafde2c782583b36b28ad0d8c77d3",
+   "version": "v1.2.1",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "codespell-project/codespell-problem-matcher",
+   "commit": "b80729f885d32f78a716c2f107b4db1025001c42",
+   "status": "unwatched",
+   "usedBy": [
+    "openai/codex"
+   ]
+  },
+  {
+   "name": "conda-incubator/setup-miniconda",
+   "commit": "8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+   "version": "v4.0.1",
+   "status": "release",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "contributor-assistant/github-action",
+   "commit": "ca4a40a7d1004f18d9960b404b97e5f30a505a08",
+   "version": "v2.6.1",
+   "status": "release",
+   "usedBy": [
+    "openai/codex"
+   ]
+  },
+  {
+   "name": "crazy-max/ghaction-import-gpg",
+   "commit": "2dc316deee8e90f13e1a351ab510b4d5bc0c82cd",
+   "version": "v7.0.0",
+   "status": "release",
+   "usedBy": [
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "crazy-max/ghaction-import-gpg",
+   "commit": "a5df6135843fedd691afbe38f541d68ee155b7fb",
+   "version": "v7.1.0",
+   "status": "release",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "cycjimmy/semantic-release-action",
+   "commit": "ad51787758d9654d5a75150a89a6fa9b3ccef95e",
+   "version": "v8.1.4",
+   "status": "release",
+   "usedBy": [
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "danielpalme/ReportGenerator-GitHub-Action",
+   "commit": "861674232075b2c6bd1405a04c4bb9b150653e81",
+   "version": "5.5.12",
+   "status": "release",
+   "usedBy": [
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "denoland/setup-deno",
+   "commit": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+   "version": "v2.0.5",
+   "status": "release",
+   "usedBy": [
+    "yt-dlp/yt-dlp"
+   ]
+  },
+  {
+   "name": "denoland/setup-deno",
+   "commit": "667a34cdef165d8d2b2e98dde39547c9daac7282",
+   "version": "v2.0.4",
+   "status": "release",
+   "usedBy": [
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "denoland/setup-deno",
+   "commit": "v2",
+   "status": "unrecognised",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "dependabot/fetch-metadata",
+   "commit": "21025c705c08248db411dc16f3619e6b5f9ea21a",
+   "version": "v2.5.0",
+   "status": "release",
+   "usedBy": [
+    "krayin/laravel-crm"
+   ]
+  },
+  {
+   "name": "depot/build-push-action",
+   "commit": "0f27be7c41d76663a98518dfe68f1c46582242c4",
+   "version": "v1.19.0",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "depot/setup-action",
+   "commit": "91bc8495a33ebfc504ffc89e5674379ccf23c29c",
+   "version": "v1.7.2",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "dessant/label-actions",
+   "commit": "65225c179d3b2502f6eda7b3d15101a3f412366b",
+   "version": "v5.0.3",
+   "status": "release",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "dessant/lock-threads",
+   "commit": "main",
+   "status": "unrecognised",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "devcontainers/ci",
+   "commit": "513af61f4de4f75d37e4438f184ba4358f0fc1ca",
+   "version": "v0.3.1900000450",
+   "status": "release",
+   "usedBy": [
+    "TheAlgorithms/Python"
+   ]
+  },
+  {
+   "name": "devcontainers/ci",
+   "commit": "8bf61b26e9c3a98f69cb6ce2f88d24ff59b785c6",
+   "version": "v0.3.1900000417",
+   "status": "release",
+   "usedBy": [
+    "rails/rails"
+   ]
+  },
+  {
+   "name": "digitalocean/action-doctl",
+   "commit": "3cb3953159719656269e044e0e24ca16dd2a690f",
+   "version": "v2.5.2",
+   "status": "release",
+   "usedBy": [
+    "freeCodeCamp/freeCodeCamp"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "1104d471370f9806843c095c1db02b5a90c5f8b6",
+   "version": "v3.3.1",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "263435318d21b8e681c14492fe198d362a7d2c83",
+   "version": "v6.18.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "d08e5c354a6adb9ed34480a06d141179aa583294",
+   "version": "v7.0.0",
+   "status": "matches",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "docker/build-push-action",
+   "commit": "f9f3042f7e2789586610d6e8b85c8f03e5195baf",
+   "version": "v7.2.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "465a07811f14bebb1938fbed4728c6a1ff8901fc",
+   "version": "v2.2.0",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "4907a6ddec9925e35a0a9e82d7399ccc52663121",
+   "version": "v4.1.0",
+   "status": "matches",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "650006c6eb7dba73a995cc03b0b2d7f5ca915bee",
+   "version": "v4.2.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "docker/login-action",
+   "commit": "b45d80f862d83dbcd57f89517bcf500b2ab88fb2",
+   "version": "v4.0.0",
+   "status": "matches",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "docker/metadata-action",
+   "commit": "818d4b7b91585d195f67373fd9cb0332e31a7175",
+   "version": "v4.6.0",
+   "status": "release",
+   "usedBy": [
+    "ollama/ollama"
+   ]
+  },
+  {
+   "name": "docker/setup-buildx-action",
+   "commit": "4d04d5d9486b7bd6fa91e7baf45bbb4f8b9deedd",
+   "version": "v4.0.0",
+   "status": "matches",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "docker/setup-buildx-action",
+   "commit": "885d1462b80bc1c1c7f0b00334ad271f09369c55",
+   "version": "v2.10.0",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "docker/setup-buildx-action",
+   "commit": "d7f5e7f509e45cec5c76c4d5afdd7de93d0b3df5",
+   "version": "v4.1.0",
+   "status": "matches",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "docker/setup-qemu-action",
+   "commit": "2b82ce82d56a2a04d2637cd93a637ae1b359c0a7",
+   "version": "v2.2.0",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "docker/setup-qemu-action",
+   "commit": "c7c53464625b32c7a7e944ae62b3e17d2b600130",
+   "version": "v3.7.0",
+   "status": "matches",
+   "usedBy": [
+    "anomalyco/opencode"
+   ]
+  },
+  {
+   "name": "dorny/paths-filter",
+   "commit": "0e4a8c6effa4802afeda77dc8d303f8176d7dfad",
+   "version": "v3.0.4",
+   "status": "release",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "dorny/paths-filter",
+   "commit": "209e61402dbca8aa44f967535da6666b284025ed",
+   "status": "unrecognised",
+   "usedBy": [
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "dorny/test-reporter",
+   "commit": "3eeb9fc888e82e8be2fb356bbeec2750231672bc",
+   "status": "unrecognised",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/add-item",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/close-project",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/completed-by",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/copy-project",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/delete-item",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/edit-item",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/find-project",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/get-item",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "dsanders11/project-actions/github-script",
+   "commit": "d5490cb5784c8570b072fbf02f974fd5ee3e145f",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "editorconfig-checker/action-editorconfig-checker",
+   "commit": "840e866d93b8e032123c23bac69dece044d4d84c",
+   "version": "v2.2.0",
+   "status": "release",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "egorpugin/sw-action",
+   "commit": "master",
+   "status": "unwatched",
+   "usedBy": [
+    "tesseract-ocr/tesseract"
+   ]
+  },
+  {
+   "name": "electron/github-app-auth-action",
+   "commit": "5f70a3726af01b612f29aac96d05aa524389c9e9",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "emscripten-core/setup-emsdk",
+   "commit": "4528d102f7230f0e7b276855c01ea1159be0e984",
+   "status": "unrecognised",
+   "usedBy": [
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "eps1lon/actions-label-merge-conflict",
+   "commit": "v3",
+   "status": "unrecognised",
+   "usedBy": [
+    "boykopovar/AnyPS5"
+   ]
+  },
+  {
+   "name": "erlef/setup-beam",
+   "commit": "54075bcc5e249e4758d363f27d099f55d843f124",
+   "version": "v1.24.1",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "fastlane/github-actions/communicate-on-pull-request-merged",
+   "commit": "0f64d079e31de0c707831cedb420443931098984",
+   "status": "unwatched",
+   "usedBy": [
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "fastlane/github-actions/communicate-on-pull-request-released",
+   "commit": "0f64d079e31de0c707831cedb420443931098984",
+   "status": "unwatched",
+   "usedBy": [
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "fastlane/github-actions/fastlane-env-reminder",
+   "commit": "0f64d079e31de0c707831cedb420443931098984",
+   "status": "unwatched",
+   "usedBy": [
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "fastlane/github-actions/lock",
+   "commit": "0f64d079e31de0c707831cedb420443931098984",
+   "status": "unwatched",
+   "usedBy": [
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "ffurrer2/extract-release-notes",
+   "commit": "273da39a24fb7db106a35526c8162815faffd31d",
+   "version": "v3.1.0",
+   "status": "release",
+   "usedBy": [
+    "lysine-dev/retrofit"
+   ]
+  },
+  {
+   "name": "fkirc/skip-duplicate-actions",
+   "commit": "b974a9395958c231af965b70070979a577efa578",
+   "version": "v5.3.2",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "ggml-org/action-create-release",
+   "commit": "v1",
+   "status": "unwatched",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "ggml-org/ccache-action",
+   "commit": "v1.2.28",
+   "status": "unwatched",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "ggml-org/setup-xcode",
+   "commit": "v1",
+   "status": "unwatched",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "107d1bed955603d0450c957e04541fd3660ec063",
+   "version": "v3.39.7",
+   "status": "release",
+   "usedBy": [
+    "dbeaver/dbeaver"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+   "version": "v4.39.4",
+   "status": "matches",
+   "usedBy": [
+    "junegunn/fzf"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "1fc58d04a4d4374f921bdac573c3811c240f9c26",
+   "version": "v4.39.2",
+   "status": "matches",
+   "usedBy": [
+    "JuliusBrussee/caveman"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "24c54180a607b1449ed407dd24f251e4e9147c8d",
+   "version": "v4.38.3",
+   "status": "matches",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "version": "v4.39.3",
+   "status": "matches",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "9e0d7b8d25671d64c341c19c0152d693099fb5ba",
+   "version": "v4.35.5",
+   "status": "release",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "github/codeql-action/analyze",
+   "commit": "b8d3b6e8af63cde30bdc382c0bc28114f4346c88",
+   "version": "v2.28.1",
+   "status": "release",
+   "usedBy": [
+    "jekyll/jekyll"
+   ]
+  },
+  {
+   "name": "github/codeql-action/autobuild",
+   "commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+   "version": "v4.39.4",
+   "status": "release",
+   "usedBy": [
+    "junegunn/fzf"
+   ]
+  },
+  {
+   "name": "github/codeql-action/autobuild",
+   "commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "version": "v4.39.1",
+   "status": "release",
+   "usedBy": [
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "github/codeql-action/autobuild",
+   "commit": "b8d3b6e8af63cde30bdc382c0bc28114f4346c88",
+   "version": "v2.28.1",
+   "status": "release",
+   "usedBy": [
+    "jekyll/jekyll"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "107d1bed955603d0450c957e04541fd3660ec063",
+   "version": "v3.39.7",
+   "status": "release",
+   "usedBy": [
+    "dbeaver/dbeaver"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+   "version": "v4.39.4",
+   "status": "release",
+   "usedBy": [
+    "junegunn/fzf"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "1fc58d04a4d4374f921bdac573c3811c240f9c26",
+   "version": "v4.39.2",
+   "status": "release",
+   "usedBy": [
+    "JuliusBrussee/caveman"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "24c54180a607b1449ed407dd24f251e4e9147c8d",
+   "version": "v4.38.3",
+   "status": "release",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "33d7b85da1a04171e211befe2c739303b9a4c066",
+   "version": "v4.39.3",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "9e0d7b8d25671d64c341c19c0152d693099fb5ba",
+   "version": "v4.35.5",
+   "status": "release",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "github/codeql-action/init",
+   "commit": "b8d3b6e8af63cde30bdc382c0bc28114f4346c88",
+   "version": "v2.28.1",
+   "status": "release",
+   "usedBy": [
+    "jekyll/jekyll"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "0d579ffd059c29b07949a3cce3983f0780820c98",
+   "version": "v4.32.6",
+   "status": "release",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "107d1bed955603d0450c957e04541fd3660ec063",
+   "version": "v3.39.7",
+   "status": "release",
+   "usedBy": [
+    "krayin/laravel-crm"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "1fc58d04a4d4374f921bdac573c3811c240f9c26",
+   "version": "v4.39.2",
+   "status": "release",
+   "usedBy": [
+    "JuliusBrussee/caveman"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "5d4e8d1aca955e8d8589aabd499c5cae939e33c7",
+   "version": "v4.31.9",
+   "status": "release",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
+   "version": "v4.39.1",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "cdefb33c0f6224e58673d9004f47f7cb3e328b89",
+   "version": "v4.31.10",
+   "status": "release",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "github/codeql-action/upload-sarif",
+   "commit": "cf1bb45a277cb3c205638b2cd5c984db1c46a412",
+   "version": "v4.31.7",
+   "status": "release",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "github/command",
+   "commit": "v2.0.3",
+   "status": "unwatched",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "github/gh-aw-actions/setup",
+   "commit": "29b01478ccbdb65ea27177feaa565e847ff2c698",
+   "version": "v1.5.6",
+   "status": "release",
+   "usedBy": [
+    "clash-verge-rev/clash-verge-rev"
+   ]
+  },
+  {
+   "name": "github/gh-aw-actions/setup",
+   "commit": "924af5fdc64061cfbf66fb584c8b07e2ac230c60",
+   "version": "v0.89.21",
+   "status": "release",
+   "usedBy": [
+    "microsoft/vscode"
+   ]
+  },
+  {
+   "name": "GitHubSecurityLab/actions-permissions/advisor",
+   "commit": "bf82d13b9b10051d224345ab9184f5ede0a94289",
+   "status": "unwatched",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "golangci/golangci-lint-action",
+   "commit": "7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6",
+   "version": "v10.0.0",
+   "status": "matches",
+   "usedBy": [
+    "jesseduffield/lazygit"
+   ]
+  },
+  {
+   "name": "google-github-actions/auth",
+   "commit": "9f7340860df7cdfaba9f643d21e26ff0024a5e77",
+   "version": "v3.1.0",
+   "status": "release",
+   "usedBy": [
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "google-github-actions/auth",
+   "commit": "c200f3691d83b41bf9bbd8638997a462592937ed",
+   "version": "v2.1.13",
+   "status": "release",
+   "usedBy": [
+    "ollama/ollama"
+   ]
+  },
+  {
+   "name": "googleapis/release-please-action",
+   "commit": "45996ed1f6d02564a971a2fa1b5860e934307cf7",
+   "version": "v5.0.0",
+   "status": "release",
+   "usedBy": [
+    "morluto/rea"
+   ]
+  },
+  {
+   "name": "googleapis/release-please-action",
+   "commit": "5c625bfb5d1ff62eadeeb3772007f7f66fdcf071",
+   "version": "v4.4.1",
+   "status": "release",
+   "usedBy": [
+    "jekyll/jekyll"
+   ]
+  },
+  {
+   "name": "goto-bus-stop/setup-zig",
+   "commit": "abea47f85e598557f500fa1fd2ab7464fcb39406",
+   "version": "v2.2.1",
+   "status": "release",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "gr2m/create-or-update-pull-request-action",
+   "commit": "b65137ca591da0b9f43bad7b24df13050ea45d1b",
+   "version": "v1.10.1",
+   "status": "release",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "gradle/actions/dependency-submission",
+   "commit": "8da46b539cd8fe6ab27ca75128919a18d757604c",
+   "version": "v6.4.1",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca"
+   ]
+  },
+  {
+   "name": "gradle/actions/setup-gradle",
+   "commit": "ed408507eac070d1f99cc633dbcf757c94c7933a",
+   "version": "v4.4.3",
+   "status": "release",
+   "usedBy": [
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "hendrikmuhs/ccache-action",
+   "commit": "d13549f86cd58e3d99fb3f66158fef93990948af",
+   "version": "v1.2.28",
+   "status": "release",
+   "usedBy": [
+    "boykopovar/AnyPS5"
+   ]
+  },
+  {
+   "name": "Homebrew/actions/check-commit-format",
+   "commit": "adc387859055a3361ce97cd8b835d79563269a3f",
+   "version": "2026.12.21.1",
+   "status": "release",
+   "usedBy": [
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "Homebrew/actions/create-or-update-issue",
+   "commit": "adc387859055a3361ce97cd8b835d79563269a3f",
+   "version": "2026.12.21.1",
+   "status": "release",
+   "usedBy": [
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "Homebrew/actions/git-try-push",
+   "commit": "adc387859055a3361ce97cd8b835d79563269a3f",
+   "version": "2026.12.21.1",
+   "status": "release",
+   "usedBy": [
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "Homebrew/actions/git-user-config",
+   "commit": "adc387859055a3361ce97cd8b835d79563269a3f",
+   "version": "2026.12.21.1",
+   "status": "release",
+   "usedBy": [
+    "Homebrew/brew"
+   ]
+  },
+  {
+   "name": "hoverkraft-tech/compose-action",
+   "commit": "cdaf49f2d715a87c3387e86cb35c772b14f0efe0",
+   "version": "v3.2.1",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "icewind1991/blueprint",
+   "commit": "00504403f76cb2a09efd0d16793575055e6f63cb",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "j178/prek-action",
+   "commit": "4e14d07f9231acabce116ccfca13b13dd9755ece",
+   "version": "v3.0.0",
+   "status": "release",
+   "usedBy": [
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "JamesIves/github-sponsors-readme-action",
+   "commit": "02650b8cd445fc16dfef73195f9c406dce041623",
+   "version": "v1.6.1",
+   "status": "release",
+   "usedBy": [
+    "jesseduffield/lazygit"
+   ]
+  },
+  {
+   "name": "jbolda/covector/packages/action",
+   "commit": "covector-v0",
+   "status": "unwatched",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "jfrog/setup-jfrog-cli",
+   "commit": "68c0efdc951dd2359bbbfa15c48bc67b3ae8e4d6",
+   "version": "v5.2.0",
+   "status": "release",
+   "usedBy": [
+    "spring-projects/spring-boot"
+   ]
+  },
+  {
+   "name": "jitterbit/await-check-suites",
+   "commit": "292a541bb7618078395b2ce711a0d89cfb8a568a",
+   "status": "unwatched",
+   "usedBy": [
+    "jellyfin/jellyfin"
+   ]
+  },
+  {
+   "name": "JustinBeckwith/linkinator-action",
+   "commit": "12f7a61a56e5e75d659f0dfd6357e2d852ede281",
+   "version": "v2.5.0",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap"
+   ]
+  },
+  {
+   "name": "KyleMayes/install-llvm-action",
+   "commit": "ebc0426251bc40c7cd31162802432c68818ab8f0",
+   "version": "v2.0.9",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "LoveToKnow/slackify-markdown-action",
+   "commit": "698a1d4d0ff1794152a93c03ee8ca5e03a310d4e",
+   "status": "unwatched",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "lukka/run-vcpkg",
+   "commit": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2",
+   "version": "v11.6",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "marcelklehr/get-github-handles-from-website-action",
+   "commit": "06b2239db0a48fe1484ba0bfd966a3ab81a08308",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "MarshallOfSound/download-artifact",
+   "commit": "bbfa5717ecb46c82dc6248b7d261d45f77a7c71a",
+   "status": "unwatched",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "MatteoGabriele/agentscan-action",
+   "commit": "7ad606f1e21df2119da8be99b763f282a670a1c5",
+   "status": "unwatched",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "MatteoGabriele/agentscan-action",
+   "commit": "cf04c35d68aaf0f556a82d91f02d455a6e6d8823",
+   "status": "unwatched",
+   "usedBy": [
+    "mrdoob/three.js"
+   ]
+  },
+  {
+   "name": "maxim-lobanov/setup-xamarin",
+   "commit": "v1",
+   "status": "unwatched",
+   "usedBy": [
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "maxim-lobanov/setup-xcode",
+   "commit": "60606e260d2fc5762a71e64e74b2174e8ea3c8bd",
+   "version": "v1.6.0",
+   "status": "release",
+   "usedBy": [
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "mdecoleman/pr-branch-name",
+   "commit": "55795d86b4566d300d237883103f052125cc7508",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "mheap/github-action-required-labels",
+   "commit": "23e10fde7e062233401931a0eece796cd9bf3177",
+   "version": "v5.6.0",
+   "status": "release",
+   "usedBy": [
+    "jesseduffield/lazygit"
+   ]
+  },
+  {
+   "name": "microsoft/microsoft-store-apppublisher",
+   "commit": "cc9910a8d59f2eb55cbb83df0a3800cf3b5300e0",
+   "status": "unwatched",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "microsoft/setup-msbuild",
+   "commit": "6fb02220983dee41ce7ae257b6f4d8f9bf5ed4ce",
+   "version": "v2.0.0",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "microsoft/setup-msbuild",
+   "commit": "ede762b26a2de8d110bb5a3db4d7e0e080c0e917",
+   "version": "v1.3.3",
+   "status": "release",
+   "usedBy": [
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "mikepenz/action-junit-report",
+   "commit": "a16be3a69023e9bd7e748ede768b3282ea7b30ce",
+   "version": "v6.7.1",
+   "status": "release",
+   "usedBy": [
+    "tesseract-ocr/tesseract"
+   ]
+  },
+  {
+   "name": "mlugg/setup-zig",
+   "commit": "8d6198c65fb0feaa111df26e6b467fea8345e46f",
+   "version": "v2.0.5",
+   "status": "release",
+   "usedBy": [
+    "anomalyco/opencode"
+   ]
+  },
+  {
+   "name": "mmastrac/mmm-matrix",
+   "commit": "3edd85c30addba11887c770740309c979a446aa9",
+   "status": "unwatched",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "mozilla-actions/sccache-action",
+   "commit": "9e7fa8a12102821edf02ca5dbea1acd0f89a2696",
+   "version": "v0.0.10",
+   "status": "release",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "Mozilla-Actions/sccache-action",
+   "commit": "fc920bf0ec8de6ee65d409111f7ec508035751ba",
+   "version": "v0.0.11",
+   "status": "release",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "msys2/setup-msys2",
+   "commit": "cafece8e6baf9247cf9b1bf95097b0b983cc558d",
+   "version": "v2.31.0",
+   "status": "release",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "MyAlbum/purge-cache",
+   "commit": "881eb5957687193fa612bf74c0042adc78ea5e54",
+   "version": "v2.2.0",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "namespacelabs/nscloud-cache-action",
+   "commit": "1124a6f3ce44e5cf84cc22111530961f4d2a15f9",
+   "status": "unwatched",
+   "usedBy": [
+    "pbakaus/impeccable"
+   ]
+  },
+  {
+   "name": "nextcloud-libraries/npm-audit-action",
+   "commit": "93a763ab26bff47ab61dc2e69eec79884957c3fa",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "nextcloud-libraries/parse-package-engines-action",
+   "commit": "39fcc545a815c353dd0a3fd8fd2ef6e59fd02b92",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "nextcloud-libraries/pr-feedback-action",
+   "commit": "4738cf661995d96df3512409ec17c900a4081d33",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "nextcloud/profiler",
+   "commit": "6a74c915048285b35b8e1cd96c0835a635945044",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "nix-community/cache-nix-action",
+   "commit": "7df957e333c1e5da7721f60227dbba6d06080569",
+   "version": "v7.0.2",
+   "status": "release",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "nodejs/node-pr-labeler",
+   "commit": "dfe5eb3b099a487644e32567a482744620876ab3",
+   "status": "unwatched",
+   "usedBy": [
+    "nodejs/node"
+   ]
+  },
+  {
+   "name": "NousResearch/hermes-agent/.github/actions/setup-pm/prune",
+   "commit": "HEAD",
+   "status": "depends",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "nttld/setup-ndk",
+   "commit": "8c3b609ff4d54576ea420551943fd34b4d03b0dc",
+   "version": "v1.2.0",
+   "status": "release",
+   "usedBy": [
+    "BeyondDimension/SteamTools"
+   ]
+  },
+  {
+   "name": "nttld/setup-ndk",
+   "commit": "ed92fe6cadad69be94a966a7ee3271275e62f779",
+   "version": "v1.6.0",
+   "status": "release",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "nuget/setup-nuget",
+   "commit": "fd55a6f3b34392fa83fde1454582407d8c714123",
+   "version": "v4.0",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap"
+   ]
+  },
+  {
+   "name": "nwtgck/actions-netlify",
+   "commit": "d22a32a27c918fe470bbc562e984f80ec48c2668",
+   "version": "v4.0.0",
+   "status": "release",
+   "usedBy": [
+    "avelino/awesome-go"
+   ]
+  },
+  {
+   "name": "openai/fence",
+   "commit": "e017427978b91977d79a3023842166ab79b5b816",
+   "status": "unwatched",
+   "usedBy": [
+    "openai/codex"
+   ]
+  },
+  {
+   "name": "openclaw/openclaw/.github/actions/ios-signing-keychain",
+   "commit": "HEAD",
+   "status": "depends",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "22a9089034f40e5a961c8808d113e2c98fb63676",
+   "version": "v7.0.11",
+   "status": "matches",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "98357b18bf14b5342f975ff684046ec3b2a07725",
+   "version": "v8.0.0",
+   "status": "matches",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "peter-evans/create-pull-request",
+   "commit": "e5b5aa8e18f676760a46ca8f5678522165749f77",
+   "version": "v8.1.5",
+   "status": "matches",
+   "usedBy": [
+    "2dust/v2rayN"
+   ]
+  },
+  {
+   "name": "peter-evans/dockerhub-description",
+   "commit": "1b9a80c056b620d92cedb9d9b5a223409c68ddfa",
+   "version": "v5.0.0",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "peter-evans/repository-dispatch",
+   "commit": "ff45666b9427631e3450c54a1bcbee4d9ff4d7c0",
+   "version": "v3.0.0",
+   "status": "matches",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "peter-evans/slash-command-dispatch",
+   "commit": "9bdcd7914ec1b75590b790b844aa3b8eee7c683a",
+   "version": "v5.0.2",
+   "status": "release",
+   "usedBy": [
+    "Significant-Gravitas/AutoGPT"
+   ]
+  },
+  {
+   "name": "pnpm/action-setup",
+   "commit": "ea17c68df8912ef543352723c149a84f56e3d413",
+   "version": "v6.1.0",
+   "status": "matches",
+   "usedBy": [
+    "microsoft/vscode"
+   ]
+  },
+  {
+   "name": "pnpm/setup",
+   "commit": "703c52620218391530e48b9e8870d5c0082e1b9b",
+   "version": "v2.1.0",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca"
+   ]
+  },
+  {
+   "name": "pnpm/setup",
+   "commit": "731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1",
+   "version": "v3.2.0",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "pnpm/setup",
+   "commit": "a0881977cd8ea73b1ed212236c99ca10dcc80cf4",
+   "version": "v3.1.1",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "pozetroninc/github-action-get-latest-release",
+   "commit": "5ac6001ed175b443484c81ab32a20e12132be99c",
+   "status": "unrecognised",
+   "usedBy": [
+    "firefly-iii/firefly-iii"
+   ]
+  },
+  {
+   "name": "presubmit/ai-reviewer",
+   "commit": "latest",
+   "status": "unwatched",
+   "usedBy": [
+    "iluwatar/java-design-patterns"
+   ]
+  },
+  {
+   "name": "pullfrog/pullfrog",
+   "commit": "40ec803566e90ddf421051726892476428764bbd",
+   "version": "v0.1.214",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca"
+   ]
+  },
+  {
+   "name": "py-actions/flake8",
+   "commit": "84ec6726560b6d5bd68f2a5bed83d62b52bb50ba",
+   "version": "v2.3.0",
+   "status": "release",
+   "usedBy": [
+    "ggml-org/llama.cpp"
+   ]
+  },
+  {
+   "name": "qoomon/actions--create-commit",
+   "commit": "7102b1a8b3cb8716dc70dbeb6d774c375d779d2f",
+   "status": "unwatched",
+   "usedBy": [
+    "composer/composer"
+   ]
+  },
+  {
+   "name": "r0adkll/sign-android-release",
+   "commit": "349ebdef58775b1e0d8099458af0816dc79b6407",
+   "status": "unrecognised",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "react-native-community/needs-attention",
+   "commit": "v2.0.0",
+   "status": "unwatched",
+   "usedBy": [
+    "react/react-native"
+   ]
+  },
+  {
+   "name": "RedCrafter07/release-notes-action",
+   "commit": "304edb57ff4d0cb822b39a00556c015790dee977",
+   "status": "unwatched",
+   "usedBy": [
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "145243922b4465b78e04dd66294782c7de45901f",
+   "version": "v1.345.0",
+   "status": "matches",
+   "usedBy": [
+    "freeCodeCamp/devdocs"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "14594264cd68ce8a2345dd349bc3d138a4ef85c8",
+   "version": "v1.327.0",
+   "status": "release",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b",
+   "version": "v1.353.0",
+   "status": "matches",
+   "usedBy": [
+    "fastlane/fastlane"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "6e5d382445ae5590b7449d8b3bc8cb1c2c27f617",
+   "version": "v1.317.0",
+   "status": "release",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "7f797815d8adceb1c412e7abefdd1ab4abc47a5f",
+   "version": "v1.335.0",
+   "status": "release",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "824c0e29fdfc7d689c191c27acc969d2d04b7dd8",
+   "version": "v1.331.0",
+   "status": "release",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "a0102e0972be65f351c307e2d64b9314a57c8073",
+   "version": "v1.324.0",
+   "status": "release",
+   "usedBy": [
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18",
+   "version": "v1.343.0",
+   "status": "matches",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "ruby/setup-ruby",
+   "commit": "f9c4492e86def3e644ab32a0ef185eda5b0c20d0",
+   "version": "v1.342.0",
+   "status": "matches",
+   "usedBy": [
+    "syncthing/syncthing"
+   ]
+  },
+  {
+   "name": "rubygems/configure-rubygems-credentials",
+   "commit": "bc6dd217f8a4f919d6835fcfefd470ef821f5c44",
+   "version": "v1.0.0",
+   "status": "release",
+   "usedBy": [
+    "rails/rails"
+   ]
+  },
+  {
+   "name": "runs-on/action",
+   "commit": "17b59092eb37ebfdbb034460892887c09100eaa3",
+   "status": "unwatched",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "rustdesk-org/install-llvm-action-32bit",
+   "commit": "6aa7d9ad3df84dff01cd4596dd0fc880a7f47fce",
+   "status": "unwatched",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "rustdesk-org/run-on-arch-action",
+   "commit": "d3fcfbb632b84cf7f6bc772bfaaa2c2f4f8789a8",
+   "status": "unwatched",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "rustsec/audit-check",
+   "commit": "v2",
+   "status": "unrecognised",
+   "usedBy": [
+    "clash-verge-rev/clash-verge-rev"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "accd6127cb78bee3e8082180cb391013d204ef9f",
+   "version": "2.37.0",
+   "status": "matches",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "c541c155eee45413f5b09a52248675b1a2575231",
+   "version": "2.31.1",
+   "status": "release",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "shivammathur/setup-php",
+   "commit": "fc14643b0a99ee9db10a3c025a33d76544fa3761",
+   "version": "2.30.5",
+   "status": "release",
+   "usedBy": [
+    "rapid7/metasploit-framework"
+   ]
+  },
+  {
+   "name": "signpath/github-action-submit-signing-request",
+   "commit": "c92b958760219087e01f8d67a1669ed57afe2627",
+   "version": "v2.3",
+   "status": "release",
+   "usedBy": [
+    "stablyai/orca"
+   ]
+  },
+  {
+   "name": "skjnldsv/block-fixup-merge-action",
+   "commit": "c138ea99e45e186567b64cf065ce90f7158c236a",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "skjnldsv/check-actor-permission",
+   "commit": "69e92a3c4711150929bca9fcf34448c5bf5526e7",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "skjnldsv/parse-command-comment",
+   "commit": "5c955203c52424151e6d0e58fb9de8a9f6a605a1",
+   "status": "unwatched",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "skjnldsv/read-package-engines-version-actions",
+   "commit": "06d6db44aa62f4609ba070f556ec24bc99fb85cb",
+   "status": "unrecognised",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "slackapi/slack-github-action",
+   "commit": "0bc3581177d9a0f8d555e07689384b376528e8fa",
+   "version": "v4.1.0",
+   "status": "release",
+   "usedBy": [
+    "electron/electron"
+   ]
+  },
+  {
+   "name": "slackapi/slack-github-action",
+   "commit": "45a88b9581bfab2566dc881e2cd66d334e621e2c",
+   "version": "v3.0.3",
+   "status": "release",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "slsa-framework/slsa-github-generator/.github/actions/compute-sha256",
+   "commit": "v2.1.0",
+   "status": "unwatched",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "slsa-framework/slsa-github-generator/.github/actions/detect-workflow-js",
+   "commit": "v2.1.0",
+   "status": "unwatched",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "153bb8e04406b158c6c84fc1615b65b24149a1fe",
+   "version": "v2.6.1",
+   "status": "matches",
+   "usedBy": [
+    "denoland/deno"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "50195ba7f6f93d1ac97ba8332a178e008ad176aa",
+   "status": "unrecognised",
+   "usedBy": [
+    "tauri-apps/tauri"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "b4309332981a82ec1c5618f44dd2e27cc8bfbfda",
+   "version": "v3.0.0",
+   "status": "matches",
+   "usedBy": [
+    "protocolbuffers/protobuf"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "b8fc24e13ab96efed5a0dd7ec0e96411a26065e3",
+   "version": "v3.1.0",
+   "status": "matches",
+   "usedBy": [
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "softprops/action-gh-release",
+   "commit": "c95fe1489396fe8a9eb87c0abf8aa5b2ef267fda",
+   "version": "v2.2.1",
+   "status": "release",
+   "usedBy": [
+    "affaan-m/ECC"
+   ]
+  },
+  {
+   "name": "SonarSource/sonarqube-auth-action",
+   "commit": "b372e2c2930aadfcc4f4399446da1e12772709ad",
+   "status": "unwatched",
+   "usedBy": [
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "SonarSource/sonarqube-scan-action",
+   "commit": "df8fcbf68e4d0aa897a60b23717c13dec6bfe079",
+   "version": "v9.0.0",
+   "status": "release",
+   "usedBy": [
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "stefanzweifel/git-auto-commit-action",
+   "commit": "b863ae1933cb653a53c021fe36dbb774e1fb9403",
+   "version": "v5.2.0",
+   "status": "release",
+   "usedBy": [
+    "krayin/laravel-crm"
+   ]
+  },
+  {
+   "name": "stefanzweifel/git-auto-commit-action",
+   "commit": "ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
+   "version": "v7.3.1",
+   "status": "release",
+   "usedBy": [
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "stefanzweifel/git-auto-commit-action",
+   "commit": "d0b01107b5db882071f96de5dd4b54961ea93f4c",
+   "version": "v7.2.1",
+   "status": "release",
+   "usedBy": [
+    "laravel/framework"
+   ]
+  },
+  {
+   "name": "streetsidesoftware/cspell-action",
+   "commit": "8b9cb07fd664a567beafb195df6be8dd0e0aa510",
+   "version": "v10.0.0",
+   "status": "release",
+   "usedBy": [
+    "twbs/bootstrap"
+   ]
+  },
+  {
+   "name": "svenstaro/upload-release-action",
+   "commit": "29e53e917877a24fad85510ded594ab3c9ca12de",
+   "version": "2.11.5",
+   "status": "release",
+   "usedBy": [
+    "2dust/v2rayN"
+   ]
+  },
+  {
+   "name": "Swatinem/rust-cache",
+   "commit": "c19371144df3bb44fab255c43d04cbc2ab54d1c4",
+   "version": "v2.9.1",
+   "status": "matches",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "tauri-apps/tauri-action",
+   "commit": "2bdb93444bec41549fade7826d20ae1631b599eb",
+   "version": "action-v1.0.1",
+   "status": "release",
+   "usedBy": [
+    "clash-verge-rev/clash-verge-rev"
+   ]
+  },
+  {
+   "name": "tibdex/github-app-token",
+   "commit": "0d49dd721133f900ebd5e0dff2810704e8defbc6",
+   "version": "v1.8.2",
+   "status": "release",
+   "usedBy": [
+    "iptv-org/iptv"
+   ]
+  },
+  {
+   "name": "timheuer/base64-to-file",
+   "commit": "adaa40c0c581f276132199d4cf60afa07ce60eac",
+   "status": "unrecognised",
+   "usedBy": [
+    "rustdesk/rustdesk"
+   ]
+  },
+  {
+   "name": "tj-actions/changed-files",
+   "commit": "24d32ffd492484c1d75e0c0b894501ddb9d30d62",
+   "version": "v47.0.0",
+   "status": "release",
+   "usedBy": [
+    "godotengine/godot"
+   ]
+  },
+  {
+   "name": "tj-actions/changed-files",
+   "commit": "9426d40962ed5378910ee2e21d5f8c6fcbf2dd96",
+   "version": "v47.0.6",
+   "status": "release",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "tj-actions/changed-files",
+   "commit": "ed68ef82c095e0d48ec87eccea555d944a631a4c",
+   "version": "v46.0.5",
+   "status": "release",
+   "usedBy": [
+    "EbookFoundation/free-programming-books"
+   ]
+  },
+  {
+   "name": "trilom/file-changes-action",
+   "commit": "a6ca26c14274c33b15e6499323aac178af06ad4b",
+   "version": "v1.2.4",
+   "status": "release",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  },
+  {
+   "name": "tsickert/discord-webhook",
+   "commit": "b217a69502f52803de774ded2b1ab7c282e99645",
+   "version": "v7.0.0",
+   "status": "release",
+   "usedBy": [
+    "react/react"
+   ]
+  },
+  {
+   "name": "useblacksmith/build-push-action",
+   "commit": "30c71162f16ea2c27c3e21523255d209b8b538c1",
+   "status": "unwatched",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "useblacksmith/checkout",
+   "commit": "25227e61ff9dafe400e22fa487b673eac4e4409a",
+   "status": "unwatched",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "useblacksmith/setup-docker-builder",
+   "commit": "00b770997181b0ea829a64add3dbd306fe9cfa25",
+   "status": "unwatched",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "useblacksmith/setup-docker-builder",
+   "commit": "19215110ab936351210feebdfa5b440b4493e184",
+   "status": "unwatched",
+   "usedBy": [
+    "NousResearch/hermes-agent"
+   ]
+  },
+  {
+   "name": "useblacksmith/stickydisk-delete",
+   "commit": "3bd8d43f9da764c6b80c2cd6db129bdb568c79b6",
+   "status": "unwatched",
+   "usedBy": [
+    "openclaw/openclaw"
+   ]
+  },
+  {
+   "name": "vercel/next.js/.github/actions/pr-auto-label",
+   "commit": "canary",
+   "status": "unwatched",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "vercel/next.js/.github/actions/pr-stack-ci-gate",
+   "commit": "HEAD",
+   "status": "depends",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "vercel/setup-turborepo-remote-cache-action",
+   "commit": "49d7b1b46ba4c9251e1977986bfe18336feabc8f",
+   "status": "unwatched",
+   "usedBy": [
+    "vercel/next.js"
+   ]
+  },
+  {
+   "name": "vmactions/freebsd-vm",
+   "commit": "4469451fe39bee80be4066836c5170362e9349f3",
+   "version": "v1.5.7",
+   "status": "release",
+   "usedBy": [
+    "oven-sh/bun"
+   ]
+  },
+  {
+   "name": "vmactions/omnios-vm",
+   "commit": "aeee92416495d9685b2997d954f6b063ae5b832d",
+   "status": "unwatched",
+   "usedBy": [
+    "syncthing/syncthing"
+   ]
+  },
+  {
+   "name": "voidzero-dev/setup-vp",
+   "commit": "250f29ce396baf5e8f24498e17c0dfdebabc26eb",
+   "version": "v1.15.0",
+   "status": "release",
+   "usedBy": [
+    "yangshun/tech-interview-handbook"
+   ]
+  },
+  {
+   "name": "voidzero-dev/setup-vp",
+   "commit": "cab1ab9eaff52d4857875f4f2c016e36af8f2c76",
+   "version": "v1.22.0",
+   "status": "release",
+   "usedBy": [
+    "langgenius/dify"
+   ]
+  },
+  {
+   "name": "WarpBuilds/cache/restore",
+   "commit": "v1",
+   "status": "unwatched",
+   "usedBy": [
+    "bitcoin/bitcoin"
+   ]
+  },
+  {
+   "name": "WarpBuilds/cache/save",
+   "commit": "v1",
+   "status": "unwatched",
+   "usedBy": [
+    "bitcoin/bitcoin"
+   ]
+  },
+  {
+   "name": "webfactory/ssh-agent",
+   "commit": "e83874834305fe9a4a2997156cb26c5de65a8555",
+   "version": "v0.10.0",
+   "status": "release",
+   "usedBy": [
+    "firecrawl/firecrawl"
+   ]
+  },
+  {
+   "name": "webiny/action-conventional-commits",
+   "commit": "7f91b1595ca1951cdb671ddc9f07a49081ec5b69",
+   "version": "v1.4.2",
+   "status": "release",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "xeger/post-step-action",
+   "commit": "dd56ca8a8e44c9f4e07d6ba4d2f7c00c4156eb79",
+   "status": "unwatched",
+   "usedBy": [
+    "monicahq/monica"
+   ]
+  },
+  {
+   "name": "xt0rted/pull-request-comment-branch",
+   "commit": "e8b8daa837e8ea7331c0003c9c316a64c6d8b0b1",
+   "version": "v3.0.0",
+   "status": "release",
+   "usedBy": [
+    "nextcloud/server"
+   ]
+  },
+  {
+   "name": "ydshieh/download-artifact",
+   "commit": "034d574170fc2fbcc74842d25304666dad52f1ad",
+   "status": "unwatched",
+   "usedBy": [
+    "huggingface/transformers"
+   ]
+  },
+  {
+   "name": "zofrex/mirror-branch",
+   "commit": "0be56f4c8077a288a635a491b306ba0bb1c810e6",
+   "version": "v1.0.4",
+   "status": "release",
+   "usedBy": [
+    "tensorflow/tensorflow"
+   ]
+  }
+ ]
+}

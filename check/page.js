@@ -1,4 +1,5 @@
 import { adviceFor, answerFor, count, countByStatus, distinct, everyPart, looseInside, messageFor, toPin, underReview } from './answer.js'
+import { attackOn, projectsIn, storyOf } from './attack.js'
 import { followUses } from './follow.js'
 import { jobsWithActions } from './jobs.js'
 import { loadWorkflows, parseRepo } from './load.js'
@@ -6,6 +7,7 @@ import { STATUS, judgeAll } from './verdict.js'
 
 const RECORDS = new URL('../known/', import.meta.url)
 const FIRST_SHOWN = 5
+const MOST_SPREAD = 30
 const TONE = { bad: 'bad', moved: 'bad', matches: 'good', release: 'seen', nothing: 'seen' }
 
 const form = document.getElementById('check')
@@ -79,6 +81,35 @@ function pinning(pins, loose, notCovered) {
     notCovered.length > 0 && el('p', {}, 'Your lock file doesn’t cover other workflows or container images, so pin those by hand.'))
 }
 
+function replayed(attack) {
+  const { now, other } = storyOf(attack)
+  const jobs = attack.hit
+  return [
+    el('p', { class: 'lead' }, el('strong', {}, now)),
+    el('p', {}, other),
+    jobs.length > 0 && el('ul', { class: 'spread hit' }, jobs.slice(0, MOST_SPREAD).map((job, index) => {
+      const item = el('li', {}, mono(job.workflow), ', job ', mono(job.job), el('span', { class: 'fate' }, 'runs the bad code'))
+      item.style.setProperty('--turn', index)
+      return item
+    })),
+    jobs.length > MOST_SPREAD && el('p', { class: 'quiet' }, `And ${count(jobs.length - MOST_SPREAD, 'more job')}.`),
+  ].filter(Boolean)
+}
+
+function replaySection(repo, jobs) {
+  const projects = projectsIn(repo, jobs)
+  if (!projects.length) return false
+  const choice = el('select', { id: 'project' }, projects.map(({ project, jobs, hit }) => el('option', { value: project }, `${project} (${hit ? `${hit.toLocaleString('en-US')} of ${count(jobs, 'job')} at risk` : `${count(jobs, 'job')}, pinned`})`)))
+  const outcome = el('div', { role: 'status' })
+  const button = el('button', { type: 'button' }, 'Replay the attack')
+  button.addEventListener('click', () => outcome.replaceChildren(...replayed(attackOn(choice.value, repo, jobs))))
+  choice.addEventListener('change', () => outcome.replaceChildren())
+  return el('section', { class: 'replay' }, el('h3', {}, 'What if one of these were attacked?'),
+    el('p', {}, 'In March 2025, attackers moved every version of ', mono('tj-actions/changed-files'), ' to code that leaks secrets. Choose a project to see what the same attack on it would do here. This is a simulation: nothing is run or changed. ', el('a', { href: 'replay.html' }, 'About the real attacks')),
+    el('label', { for: 'project' }, 'Project that gets attacked'),
+    el('div', { class: 'choose' }, choice, button), outcome)
+}
+
 function allActions(actions) {
   return el('section', {}, el('h3', {}, 'Every outside action'), later(`Show all ${actions.length.toLocaleString('en-US')}`, () => el('ul', { class: 'pins' },
     actions.map((action) => el('li', {}, el('p', {}, badge(action), ' ', mono(action.name), locked(action), version(action)),
@@ -119,7 +150,8 @@ function show(repo, found) {
     risky.length > 0 && el('section', {}, el('h3', {}, 'Jobs with something to lose'),
       el('p', {}, `${count(risky.length, 'job')} of ${jobs.length.toLocaleString('en-US')} can use secrets, change the repository or sign in elsewhere, and also ${risky.length === 1 ? 'runs' : 'run'} outside actions. An action can do whatever its job can. An OIDC token lets a job sign in to services like npm or AWS.`),
       jobList(risky)),
-    pinning(toPin(repo, uses, jobs), looseInside(uses), notCovered),
+    pinning(toPin(repo, uses, jobs), looseInside(repo, uses), notCovered),
+    replaySection(repo, jobs),
     actions.length > 0 && allActions(actions),
     others.length > 0 && el('section', {}, el('h3', {}, 'Other jobs'), later(`Show ${count(others.length, 'job')}`, () => el('div', {}, others.map(jobCard)))),
     unread(problems),

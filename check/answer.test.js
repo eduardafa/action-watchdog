@@ -5,11 +5,12 @@ import { CheckError } from './load.js'
 
 const sha = 'a'.repeat(40)
 const checked = '2026-12-30T00:00:00Z'
+let line = 0
 const use = (written, status, more = {}) => {
   const [name, ref] = written.split('@')
   const [owner, project, ...path] = name.split('/')
   const repo = `${owner}/${project}`
-  return { workflow: 'a.yml', job: 'build', kind: 'action', written, repo, path: path.join('/'), ref, pin: ref === sha ? 'commit' : 'short version', target: { repo, ref, path: path.join('/') }, verdict: { status, sha, version: 'v1.2.3', detail: 'x', ...more.verdict }, inside: [], ...more.use }
+  return { workflow: 'a.yml', line: ++line, job: 'build', kind: 'action', written, repo, path: path.join('/'), ref, pin: ref === sha ? 'commit' : 'short version', target: { repo, ref, path: path.join('/') }, verdict: { status, sha, version: 'v1.2.3', detail: 'x', ...more.verdict }, inside: [], ...more.use }
 }
 const answer = (uses, more) => answerFor({ uses, problems: [], checked, ...more })
 
@@ -63,10 +64,17 @@ test('pins in jobs with something to lose come first', () => {
   assert.deepEqual(toPin('me/app', uses, jobs).map((p) => [p.written, p.uses, p.exposed]), [['o/risky@v1', 1, true], ['o/often@v1', 2, false]])
 })
 test('something loose inside a fixed action is listed, but not inside a loose one', () => {
-  const inside = (written) => [{ ...use('o/inner@v1', 'matches'), path: [written] }]
+  const inside = (written) => [{ ...use('o/inner@v1', 'matches'), path: [written], action: written }]
   const fixed = `o/a@${sha}`
-  assert.deepEqual(looseInside([use(fixed, 'matches', { use: { inside: inside(fixed) } })]), [`${fixed} → o/inner@v1`])
-  assert.deepEqual(looseInside([use('o/a@v1', 'matches', { use: { inside: inside('o/a@v1') } })]), [])
+  assert.deepEqual(looseInside('me/app', [use(fixed, 'matches', { use: { inside: inside(fixed) } })]), [`${fixed} → o/inner@v1`])
+  assert.deepEqual(looseInside('me/app', [use('o/a@v1', 'matches', { use: { inside: inside('o/a@v1') } })]), [])
+})
+test('a tag inside your own local action is yours to pin, and counts once', () => {
+  const hidden = { ...use('o/inner@v1', 'matches'), path: ['./.github/actions/x'], action: 'Me/App/.github/actions/x@HEAD' }
+  const own = () => use('me/app@HEAD', 'own', { use: { written: './.github/actions/x', kind: 'local action', repo: undefined, pin: undefined, inside: [hidden] } })
+  assert.deepEqual(looseInside('me/app', [own(), own()]), [])
+  assert.deepEqual(toPin('me/app', [own(), own()], []).map((p) => [p.written, p.uses, p.replacement]), [['o/inner@v1', 1, `o/inner@${sha} # v1.2.3`]])
+  assert.equal(toPin('me/other', [own()], []).length, 0)
 })
 test('advice only where there is something to do', () => {
   for (const status of ['bad', 'moved', 'differs']) assert.ok(adviceFor(use('o/a@v1', status)), status)
