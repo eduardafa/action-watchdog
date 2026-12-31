@@ -1,0 +1,21 @@
+{
+ "name": "reactivecircus/android-emulator-runner",
+ "tag": "v2.38.0",
+ "sha": "a421e43855164a8197daf9d8d40fe71c6996bb0d",
+ "checked": "2026-12-31T09:27:03.400Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/main.js",
+   "kind": "exact match",
+   "released": "8121ea56f1c89d470071e89f80e15f932b2d8d5f711c28fc99476f34a442bc35",
+   "rebuilt": "8121ea56f1c89d470071e89f80e15f932b2d8d5f711c28fc99476f34a442bc35"
+  }
+ ]
+}

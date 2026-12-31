@@ -1,0 +1,21 @@
+{
+ "name": "nick-fields/retry",
+ "tag": "v4.0.0",
+ "sha": "ad984534de44a9489a53aefd81eb77f87c70dc60",
+ "checked": "2026-12-31T09:27:03.428Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "743d7650759af50e4918f9d0430d6e71ab93832d371dc39daf361193609c1ed6",
+   "rebuilt": "743d7650759af50e4918f9d0430d6e71ab93832d371dc39daf361193609c1ed6"
+  }
+ ]
+}
