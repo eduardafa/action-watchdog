@@ -1,0 +1,21 @@
+{
+ "name": "eps1lon/actions-label-merge-conflict",
+ "tag": "v3.1.0",
+ "sha": "0273be72a0bbd58fcd71d0d6c02c209b50d1e5e1",
+ "checked": "2026-12-31T08:34:18.651Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "0e39e9653b3dd31c93b579a27c121918b90c3fe35ac69fb590de0186927b087f",
+   "rebuilt": "0e39e9653b3dd31c93b579a27c121918b90c3fe35ac69fb590de0186927b087f"
+  }
+ ]
+}
