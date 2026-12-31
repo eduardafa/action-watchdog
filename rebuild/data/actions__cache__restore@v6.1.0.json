@@ -1,0 +1,21 @@
+{
+ "name": "actions/cache/restore",
+ "tag": "v6.1.0",
+ "sha": "55cc8345863c7cc4c66a329aec7e433d2d1c52a9",
+ "checked": "2026-12-31T05:27:04.408Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/restore-only/index.js",
+   "kind": "exact match",
+   "released": "8522c6be9a4650a3b1571f7222293f262cc4c4708fbe061d8ed04654d476cf16",
+   "rebuilt": "8522c6be9a4650a3b1571f7222293f262cc4c4708fbe061d8ed04654d476cf16"
+  }
+ ]
+}
