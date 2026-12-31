@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30T19:42:38.295Z",
+ "checked": "2026-12-31T01:07:44.513Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -4176,11 +4176,13 @@
     "v1.3.0": "385a2a0b6abf6c2efeb95adfac83d96d6f968e0c",
     "v1.4": "04e8485ecb6487243907e330d522ff60f02283ce",
     "v1.4.0": "04e8485ecb6487243907e330d522ff60f02283ce",
-    "v2": "83f26fea93bc7efcbca2eb5591f5eaaf66b8f206",
+    "v2": "07f61395d55b03e973a3efc7478607204fafd243",
     "v2.0": "61819f33034117e6c686e6a31dba995a85afc9de",
     "v2.0.0": "61819f33034117e6c686e6a31dba995a85afc9de",
     "v2.1": "83f26fea93bc7efcbca2eb5591f5eaaf66b8f206",
-    "v2.1.0": "83f26fea93bc7efcbca2eb5591f5eaaf66b8f206"
+    "v2.1.0": "83f26fea93bc7efcbca2eb5591f5eaaf66b8f206",
+    "v2.2": "07f61395d55b03e973a3efc7478607204fafd243",
+    "v2.2.0": "07f61395d55b03e973a3efc7478607204fafd243"
    },
    "waiting": {},
    "deleted": {},
@@ -7427,6 +7429,7 @@
     "chip-orb-source": "0d11499162ab416ce0a07509d770a18a6a680de6",
     "cli-rs-v0.1.0-preview.1": "11d60ec5d4ea7437eed11b064d6e405ff7572cb1",
     "cli-rs-v0.1.0-preview.10": "3e8f3b9d5a66bc01dd5794bbf14f22b4e342af30",
+    "cli-rs-v0.1.0-preview.11": "d41affef360992438c2e7df9ea20b22de4df0c10",
     "cli-rs-v0.1.0-preview.2": "23ae73e5f0a40b32547c18f94e00e7a2a0adf52d",
     "cli-rs-v0.1.0-preview.3": "40c38297ce5bdb602fd8d3a5603322b28ff51eeb",
     "cli-rs-v0.1.0-preview.4": "cd317bfd1b912bbd7d1de3dd6e519ce2f57b6fb9",
@@ -15071,9 +15074,7 @@
     "v8": "0dba9a7c30a721bd8ae3cbcdb22cc609b313bd82",
     "v9": "d15093140e9acdabc3bc489b15fb995716ab83ac"
    },
-   "waiting": {
-    "v27": ""
-   },
+   "waiting": {},
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },
@@ -22961,7 +22962,8 @@
     "v2.8": "df959fdc8913042afec8601552e991bf6010a5a9",
     "v2.8.0": "df959fdc8913042afec8601552e991bf6010a5a9",
     "v2.9": "b2b6bec48be7f7058328f8b6684c17018715885e",
-    "v2.9.0": "b2b6bec48be7f7058328f8b6684c17018715885e"
+    "v2.9.0": "b2b6bec48be7f7058328f8b6684c17018715885e",
+    "v3.0.0": "95b30c46a7dce97b6fcf8ac4b0eee296b95fedec"
    },
    "waiting": {},
    "deleted": {},
@@ -50592,6 +50594,7 @@
     "v0.5.55": "d552605a8e53b32071b062f6e8027a296d79e104",
     "v0.5.56": "f5b41186441abb21ccff3f7a74230bcfd5d2e371",
     "v0.5.57": "6f0ca430d4971362b5ead76c4c613a7875320480",
+    "v0.5.58": "4afc3de4ac24a2727829bbf6d955a5d631f975e4",
     "v0.5.6": "203ddca978d6cd37e5418dd73a2b95ba26f7ef0e",
     "v0.5.7": "725f421d6d9df834fe4bfa6d7455b35ee08ed718",
     "v0.5.8": "9881d74c3492fcba25d772177a47221c6873e210",
