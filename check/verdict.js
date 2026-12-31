@@ -61,7 +61,7 @@ export function judge(use, record, visited) {
   const version = rebuilt?.tag ?? (releases.includes(tag) ? tag : releases[0]) ?? past[0]
   const found = { sha, ...(version && { version }) }
   const status = own(FROM_REBUILD, rebuilt?.label)
-  if (status) return answer(status, status === 'differs' && rebuilt.label === 'Explained' ? `We know why: ${rebuilt.detail}` : rebuilt.detail, { ...found, ...(rebuilt.link && { link: rebuilt.link }) })
+  if (status) return answer(status, status === 'differs' && rebuilt.label === 'Explained' ? `We know why: ${rebuilt.detail}` : rebuilt.detail, { ...found, ...(rebuilt.label === 'Explained' && { explained: true }), ...(rebuilt.link && { link: rebuilt.link }) })
   const pointer = tag ?? namesOf(record.otherTags, sha)[0]
   if (!version) return answer('unrecognised', pointer ? `${pointer} points here, but no exact version like v1.2.3 does, so we can’t tell if it’s a release.` : 'This commit isn’t one of the project’s versions. It may be newer than our last check, or a commit between two versions.', found)
   if (kind.endsWith('workflow') || use.using === 'composite' || (use.using === 'docker' && !use.readyMadeImage)) return answer('nothing', 'It has no compiled file of its own. The code you can read is the code that runs.', found)

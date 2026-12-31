@@ -1,4 +1,4 @@
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { feed } from '../alerts/feed.ts'
 import { type Result, newest } from '../rebuild/release.ts'
@@ -42,12 +42,12 @@ const newestFirst = (a: string, b: string) => {
 
 const lateNotice = `<p class="notice" id="late" data-checked="${h(lastCheck)}" hidden></p>`
 
-const page = (title: string, body: string, up = '') => `<!DOCTYPE html>
+const page = (title: string, body: string, up = '', connect = '') => `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src data:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src data:${connect && `; connect-src ${connect}`}">
 <meta name="description" content="Checks whether popular GitHub Actions still run the code they were released with.">
 <title>${h(title)}</title>
 <link rel="icon" href="data:,">
@@ -55,7 +55,7 @@ const page = (title: string, body: string, up = '') => `<!DOCTYPE html>
 <link rel="stylesheet" href="${up}style.css">
 </head>
 <body>
-<header><a href="${up}index.html">Action Watchdog</a><nav><a href="${up}feed.xml">Feed of moved versions</a><a href="${SOURCE}">Code and data</a></nav></header>
+<header><a href="${up}index.html">Action Watchdog</a><nav><a href="${up}check.html">Check a repository</a><a href="${up}feed.xml">Feed of moved versions</a><a href="${SOURCE}">Code and data</a></nav></header>
 <main>
 ${body}
 </main>
@@ -76,6 +76,34 @@ type Row = (typeof repos)[number]
 const urgency = (r: Row) => (r.tags.tone === 'bad' ? 0 : r.tags.tone === 'look' || r.code.label === 'Under review' ? 1 : 2)
 const rows = [...repos].sort((a, b) => urgency(a) - urgency(b) || a.rank - b.rank)
 
+const repoForm = (button: string) => `<form id="check" class="check" action="check.html">
+<label for="repo">Check a public repository</label>
+<div><input id="repo" type="text" inputmode="url" placeholder="owner/name or its GitHub address" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="mistake"><button>${button}</button></div>
+<p id="mistake" class="mistake" role="alert" hidden></p>
+</form>`
+const checker = page('Check a repository · Action Watchdog', `<h1>Do your workflows run the code that was released?</h1>
+<p class="lead">Paste a public GitHub repository. We look up every action its workflows use, including actions inside other actions.</p>
+${repoForm('Check')}
+<p>No repository ready? <a href="#cli/cli">Try cli/cli</a>, GitHub’s own command line tool.</p>
+<noscript><p class="notice">This page needs JavaScript, because the check runs in your browser.</p></noscript>
+${lateNotice}
+<p id="progress" role="status"></p>
+<div id="result"></div>
+<section>
+<h2>What the words mean</h2>
+<dl class="words">
+<dt>Matches its source</dt><dd>We rebuilt this exact commit from its source and got the same file. That doesn’t mean the source is safe.</dd>
+<dt>Known release</dt><dd>It is a release we have on record, but we haven’t rebuilt it.</dd>
+<dt>Nothing to rebuild</dt><dd>It is a release without a compiled file. The code you can read is the code that runs.</dd>
+<dt>Differs from its source</dt><dd>Our build came out different. We say whether we know why.</dd>
+<dt>Tag moved</dt><dd>The version you use pointed at other code when we first saw it.</dd>
+<dt>Known bad</dt><dd>This exact commit was part of a published attack.</dd>
+<dt>Not watched, or commit not recognised</dt><dd>We can’t answer. That is neither good nor bad.</dd>
+</dl>
+<p>The check runs in your browser, which asks GitHub for the files directly. We never learn which repository you checked. For other workflow mistakes, such as risky triggers, try <a href="https://github.com/zizmorcore/zizmor">zizmor</a>.</p>
+</section>
+<script type="module" src="check/page.js"></script>`, '', "'self' https://api.github.com https://raw.githubusercontent.com")
+
 const replayFile = join(root, 'replay/results.json')
 const count = (n: number) => n.toLocaleString('en-US')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
@@ -83,6 +111,8 @@ const rebuilt = repos.filter((r) => r.results.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
 <p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${count(repos.length)} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
+${repoForm('Check')}
+<p>See whether its workflows run the code that was released, or <a href="check.html#cli/cli">try it with cli/cli</a>.</p>
 ${existsSync(replayFile) ? '<ul class="more"><li><a href="replay.html">See how it handles replays of six real attacks</a></li><li><a href="releases.html">What we learned from rebuilding past releases</a></li></ul>' : ''}
 ${lateNotice}
 <dl class="totals">
@@ -111,7 +141,7 @@ ${rows.map((r) => `<tr><th scope="row"><a href="a/${h(encodeURIComponent(r.file)
 </dl>
 <p>We can only see changes made after we started watching a project: ${day(WATCHING_SINCE)} at the earliest.</p>
 </section>
-<script src="search.js"></script>`)
+<script src="search.js"></script><script src="go.js"></script>`)
 
 const SHOWN = 30
 function detail(r: Row): string {
@@ -148,11 +178,13 @@ ${(x.files ?? []).map((f) => `<dl class="hash"><dt>File</dt><dd class="mono">${h
 rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, 'a'), { recursive: true })
 writeFileSync(join(out, 'index.html'), index)
+writeFileSync(join(out, 'check.html'), checker)
 writeFileSync(join(out, 'feed.xml'), feed(events, h))
 for (const r of repos) writeFileSync(join(out, 'a', r.file), detail(r))
 if (existsSync(replayFile)) writeFileSync(join(out, 'replay.html'), page('Replaying real attacks · Action Watchdog', replayBody(read('replay/results.json'), read('replay/rebuild-clean.json'), read('replay/rebuild-tampered.json'), { h, github, source: SOURCE, watched })))
 if (existsSync(join(root, 'data/past-releases.json'))) writeFileSync(join(out, 'releases.html'), page('Rebuilding past releases · Action Watchdog', releasesBody(read('data/past-releases.json'), { h, github, source: SOURCE })))
-for (const f of ['style.css', 'search.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
+for (const f of ['style.css', 'search.js', 'go.js', 'late.js']) copyFileSync(join(import.meta.dirname, f), join(out, f))
+cpSync(join(import.meta.dirname, '../check'), join(out, 'check'), { recursive: true, filter: (f) => !/(\.test|\/find)\.js$/.test(f) })
 const optional = (f: string, otherwise: any) => (existsSync(join(root, f)) ? read(f) : otherwise)
 const cases = optional('replay/cases.json', [])
 const known = { results, past: optional('data/past-releases.json', []), corrections: optional('data/corrections.json', {}), notes }

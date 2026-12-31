@@ -21,3 +21,4 @@
 | [0017](0017-verdicts.md) | A verdict for each action |
 | [0018](0018-job-reach.md) | What each job can reach |
 | [0019](0019-lock-files.md) | Reading lock files |
+| [0020](0020-check-page.md) | The page that checks a repository |

@@ -53,6 +53,35 @@ h3 .status { margin-left: .75rem; }
 .none { color: var(--quiet); }
 .look.status { color: var(--look); }
 .bad.status { color: var(--bad); font-weight: 600; }
+.seen::before { content: '○'; color: var(--quiet); }
+.check { margin: 1.75rem 0 .75rem; }
+.check label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.check div { display: flex; flex-wrap: wrap; gap: .6rem; }
+.check input { flex: 1 1 14rem; max-width: 28rem; min-width: 0; font: inherit; color: inherit; background: transparent; padding: .55rem .7rem; border: 1px solid var(--quiet); border-radius: 4px; }
+.check input[aria-invalid='true'] { border-color: var(--bad); }
+button { font: inherit; font-weight: 600; cursor: pointer; padding: .55rem 1.2rem; border: 1px solid var(--link); border-radius: 4px; background: var(--link); color: var(--bg); }
+button.plain { font-weight: 400; padding: .35rem .8rem; background: transparent; color: var(--link); }
+.mistake { color: var(--bad); margin: .5rem 0 0; }
+.about { margin: 2.5rem 0 0; }
+.answer { font-size: clamp(1.4rem, 3.5vw, 1.9rem); line-height: 1.2; letter-spacing: -.01em; max-width: 30ch; margin: .35rem 0 .75rem; text-wrap: balance; }
+.answer:focus { outline: none; }
+.answer.bad { color: var(--bad); }
+.answer::before { margin-right: .35em; }
+.answer.none { color: inherit; }
+.answer.none::before { content: none; }
+.answer.look::before, .answer.bad::before { font-weight: 700; }
+.answer.bad::before { content: '!'; }
+#result h3 { font-size: 1.2rem; margin: 2.5rem 0 .5rem; }
+#result h4 { font-size: 1rem; margin: 0; overflow-wrap: anywhere; }
+.counts { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1.75rem; padding: 0; }
+.job, .first { border-top: 1px solid var(--line); padding: .9rem 0 .3rem; }
+.job summary { padding: .35rem 0 .6rem; }
+.first p { margin: .3rem 0; }
+.reach { margin: .3rem 0; padding-left: 1.2rem; }
+.actions, .pins { list-style: none; padding: 0; }
+main .pins li { max-width: none; margin-block: .9rem; }
+.pins p { margin: 0; }
+.pins code { display: block; font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace; font-size: .85rem; overflow-wrap: anywhere; user-select: all; background: light-dark(#f2f5f8, #1a222c); border-radius: 4px; padding: .5rem .7rem; margin-top: .3rem; }
 .words dt { font-weight: 600; margin-top: .9rem; }
 .words dd { margin: 0; max-width: 65ch; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 3rem; }

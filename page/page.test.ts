@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
@@ -60,6 +60,16 @@ test('the write-ups are published, and their numbers match the data', () => {
     const rows = [...releases.matchAll(/<tr><td>[^<]+<\/td><td>(\d+)<\/td>/g)].map((m) => Number(m[1]))
     assert.equal(rows.reduce((a, b) => a + b), 461)
     for (const p of [replay, releases]) assert.doesNotMatch(p, /undefined|NaN/)
+    const checker = readFileSync(join(dir, 'check.html'), 'utf8')
+    assert.match(checker, /connect-src 'self' https:\/\/api\.github\.com https:\/\/raw\.githubusercontent\.com"/)
+    assert.doesNotMatch(home, /connect-src/)
+    const published = readdirSync(join(dir, 'check'))
+    for (const name of published.filter((f) => f.endsWith('.js'))) {
+      const code = readFileSync(join(dir, 'check', name), 'utf8')
+      for (const [, needed] of code.matchAll(/from '\.\/([^']+)'/g)) assert.ok(existsSync(join(dir, 'check', needed)), `${name} needs ${needed}`)
+      assert.doesNotMatch(code, /from 'node:|process\.|innerHTML/, name)
+    }
+    assert.ok(published.includes('page.js') && !published.some((f) => f.includes('.test.') || f === 'find.js'))
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }

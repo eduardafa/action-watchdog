@@ -1,6 +1,6 @@
 # Version 2 design
 
-Status: approved on 2026-12-30. Finding every action, following actions inside them, the verdict for each and what each job can reach are built (`check/`).
+Status: approved on 2026-12-30. Finding every action, following actions inside them, the verdict for each what each job can reach, and the page are built (`check/`).
 
 ## What it does
 Version 1 answers "is this action OK?" Version 2 answers it for your whole repository. Paste a public GitHub repository,
