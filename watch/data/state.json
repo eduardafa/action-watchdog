@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T02:05:46.535Z",
+ "checked": "2027-01-01T14:05:46.713Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -39831,7 +39831,7 @@
   },
   "reviewdog/action-hadolint": {
    "tags": {
-    "v1": "bebc46c4913984a56206be1a127c37470bc54b75",
+    "v1": "c7549a1ff4975c860733a07f160dd4024284d651",
     "v1.0": "7f596b5ab829a64a83816babc2373d6fa8ab0a84",
     "v1.0.0": "4d2cf3a12417a52584e2e251e5cc2ba97823cbdd",
     "v1.0.1": "a3ec4d70d9600d8bc79f8c808ed6ae6dfbf488f8",
@@ -39971,6 +39971,8 @@
     "v1.59.0": "bebc46c4913984a56206be1a127c37470bc54b75",
     "v1.6": "5cf6f59448898674422be225b024fa2442ac3caa",
     "v1.6.0": "5cf6f59448898674422be225b024fa2442ac3caa",
+    "v1.60": "c7549a1ff4975c860733a07f160dd4024284d651",
+    "v1.60.0": "c7549a1ff4975c860733a07f160dd4024284d651",
     "v1.7": "59fca8a0f070b7bce7012667f89de32a6b182241",
     "v1.7.0": "59fca8a0f070b7bce7012667f89de32a6b182241",
     "v1.8": "1313ccf30fe2d408f9ec087ccd6f2d6ba89ebfdc",
@@ -40113,7 +40115,7 @@
   },
   "reviewdog/action-shellcheck": {
    "tags": {
-    "v1": "39385a63cdff3dd57980aa2de7b02d88b9c5a2c8",
+    "v1": "1ebbeafedeb98309172404f0ee94807c2ccb17dc",
     "v1.0.0": "d1633401834d548d262edaf8cd57ca4910bc9282",
     "v1.0.1": "73972bd151c6de10c555888ac7af016a2ea23dea",
     "v1.1": "0c93a71745285808494ad1b57dbb38a44673189b",
@@ -40188,8 +40190,9 @@
     "v1.35": "950c9d71535c8c49e5c029c33a438ade63b9009c",
     "v1.35.0": "b4ffc0b2a69f857f82b74d1310cd3e62e932f9f7",
     "v1.35.1": "950c9d71535c8c49e5c029c33a438ade63b9009c",
-    "v1.36": "39385a63cdff3dd57980aa2de7b02d88b9c5a2c8",
+    "v1.36": "1ebbeafedeb98309172404f0ee94807c2ccb17dc",
     "v1.36.0": "39385a63cdff3dd57980aa2de7b02d88b9c5a2c8",
+    "v1.36.1": "1ebbeafedeb98309172404f0ee94807c2ccb17dc",
     "v1.4": "1d18cb8e1a7df5c7ee7b44dc757ee04099a9603a",
     "v1.4.0": "1d18cb8e1a7df5c7ee7b44dc757ee04099a9603a",
     "v1.5": "bb5be3440d752c70c5ade03b2b6bf859316db5e2",

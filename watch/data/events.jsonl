@@ -279,3 +279,9 @@
 {"time":"2027-01-01T01:05:43.706Z","repo":"crate-ci/typos","tag":"v1.54.0","what":"new","kind":"version","level":"info","to":"83ad6785b516791a8063232fa0d4d45a9a58dabb"}
 {"time":"2027-01-01T01:05:43.706Z","repo":"rui314/setup-mold","tag":"v1","what":"moved","kind":"short","level":"info","from":"339e96b4ff1f3bd865856ba4cbbe8818a7acb038","to":"994fdadcbca47d3bda98b229de2e82f050bd4bdf"}
 {"time":"2027-01-01T02:05:46.535Z","repo":"rui314/setup-mold","tag":"v1","what":"moved","kind":"short","level":"review","from":"339e96b4ff1f3bd865856ba4cbbe8818a7acb038","to":"994fdadcbca47d3bda98b229de2e82f050bd4bdf","note":"not on any version"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-hadolint","tag":"v1","what":"moved","kind":"short","level":"info","from":"bebc46c4913984a56206be1a127c37470bc54b75","to":"c7549a1ff4975c860733a07f160dd4024284d651"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-hadolint","tag":"v1.60","what":"new","kind":"short","level":"info","to":"c7549a1ff4975c860733a07f160dd4024284d651"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-hadolint","tag":"v1.60.0","what":"new","kind":"version","level":"info","to":"c7549a1ff4975c860733a07f160dd4024284d651"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1","what":"moved","kind":"short","level":"info","from":"39385a63cdff3dd57980aa2de7b02d88b9c5a2c8","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1.36","what":"moved","kind":"short","level":"info","from":"39385a63cdff3dd57980aa2de7b02d88b9c5a2c8","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
+{"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1.36.1","what":"new","kind":"version","level":"info","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
