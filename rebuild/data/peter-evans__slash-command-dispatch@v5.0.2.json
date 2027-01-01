@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/slash-command-dispatch",
+ "tag": "v5.0.2",
+ "sha": "9bdcd7914ec1b75590b790b844aa3b8eee7c683a",
+ "checked": "2027-01-01T22:26:49.572Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "aca5f445e2ad05536420cdc47ef13d8e701c98397117889cfbb2601679e09583",
+   "rebuilt": "aca5f445e2ad05536420cdc47ef13d8e701c98397117889cfbb2601679e09583"
+  }
+ ]
+}

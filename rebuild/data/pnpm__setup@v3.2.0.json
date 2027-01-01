@@ -1,0 +1,21 @@
+{
+ "name": "pnpm/setup",
+ "tag": "v3.2.0",
+ "sha": "731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1",
+ "checked": "2027-01-01T22:26:49.581Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "ccbe30a3688c87e0f761a249f5c1dc2e94536550f38c530b88f593076e6c9416",
+   "rebuilt": "ccbe30a3688c87e0f761a249f5c1dc2e94536550f38c530b88f593076e6c9416"
+  }
+ ]
+}
