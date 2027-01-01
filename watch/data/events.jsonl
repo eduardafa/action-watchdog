@@ -278,3 +278,4 @@
 {"time":"2027-01-01T01:05:43.706Z","repo":"crate-ci/typos","tag":"typos-dict-v0.14.7","what":"new","kind":"version","level":"info","to":"c895af2f50caba391362694d576844160b31e8e0"}
 {"time":"2027-01-01T01:05:43.706Z","repo":"crate-ci/typos","tag":"v1.54.0","what":"new","kind":"version","level":"info","to":"83ad6785b516791a8063232fa0d4d45a9a58dabb"}
 {"time":"2027-01-01T01:05:43.706Z","repo":"rui314/setup-mold","tag":"v1","what":"moved","kind":"short","level":"info","from":"339e96b4ff1f3bd865856ba4cbbe8818a7acb038","to":"994fdadcbca47d3bda98b229de2e82f050bd4bdf"}
+{"time":"2027-01-01T02:05:46.535Z","repo":"rui314/setup-mold","tag":"v1","what":"moved","kind":"short","level":"review","from":"339e96b4ff1f3bd865856ba4cbbe8818a7acb038","to":"994fdadcbca47d3bda98b229de2e82f050bd4bdf","note":"not on any version"}
