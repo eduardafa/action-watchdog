@@ -1,0 +1,13 @@
+{
+ "name": "nix-community/cache-nix-action",
+ "tag": "v7.0.2",
+ "sha": "7df957e333c1e5da7721f60227dbba6d06080569",
+ "checked": "2027-01-01T21:00:26.281Z",
+ "verdict": "build failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

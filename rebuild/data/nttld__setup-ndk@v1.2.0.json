@@ -1,0 +1,22 @@
+{
+ "name": "nttld/setup-ndk",
+ "tag": "v1.2.0",
+ "sha": "8c3b609ff4d54576ea420551943fd34b4d03b0dc",
+ "checked": "2027-01-01T21:00:26.273Z",
+ "verdict": "whitespace only",
+ "node": 16,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "whitespace only",
+   "released": "2faa8a7c08aa8cf13830041b6c355728efa17794f27aa60b35eba0107b383008",
+   "rebuilt": "13943b82230bb60389f6891b85be3e91b1036948eed57886c360668078ece7f5"
+  }
+ ]
+}

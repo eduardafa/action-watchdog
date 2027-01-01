@@ -1,0 +1,21 @@
+{
+ "name": "MyAlbum/purge-cache",
+ "tag": "v2.2.0",
+ "sha": "881eb5957687193fa612bf74c0042adc78ea5e54",
+ "checked": "2027-01-01T21:00:25.845Z",
+ "verdict": "different",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "1b3241bca0d529bcb1cc7b8f6b01eb0742a678589d44f335f00f1ac0ca538ed3",
+   "rebuilt": "6c74ba61a8a3b2eb2f9782785ad4dcc9fff7e866671588905f7bb29f98fb6a86"
+  }
+ ]
+}
