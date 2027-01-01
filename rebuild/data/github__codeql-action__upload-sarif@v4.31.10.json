@@ -1,0 +1,27 @@
+{
+ "name": "github/codeql-action/upload-sarif",
+ "tag": "v4.31.10",
+ "sha": "cdefb33c0f6224e58673d9004f47f7cb3e328b89",
+ "checked": "2027-01-01T13:26:55.490Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/upload-sarif-action.js",
+   "kind": "exact match",
+   "released": "95d5a397d4962586d9fa9ff14a8ad7ce89d0b6b45d0556b488a11338c7378666",
+   "rebuilt": "95d5a397d4962586d9fa9ff14a8ad7ce89d0b6b45d0556b488a11338c7378666"
+  },
+  {
+   "file": "lib/upload-sarif-action-post.js",
+   "kind": "exact match",
+   "released": "61d5614cb19d5ce9157ccff03b77e93e7d51dcbfeadf3b8d6e5fdd90cba89650",
+   "rebuilt": "61d5614cb19d5ce9157ccff03b77e93e7d51dcbfeadf3b8d6e5fdd90cba89650"
+  }
+ ]
+}

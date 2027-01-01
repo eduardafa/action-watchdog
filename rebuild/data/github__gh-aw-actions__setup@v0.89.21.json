@@ -1,0 +1,8 @@
+{
+ "name": "github/gh-aw-actions/setup",
+ "tag": "v0.89.21",
+ "sha": "924af5fdc64061cfbf66fb584c8b07e2ac230c60",
+ "checked": "2027-01-01T13:26:54.357Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
