@@ -1,0 +1,21 @@
+{
+ "name": "danielpalme/ReportGenerator-GitHub-Action",
+ "tag": "5.5.12",
+ "sha": "861674232075b2c6bd1405a04c4bb9b150653e81",
+ "checked": "2027-01-01T04:26:41.005Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "4a922eaeb585b7d3eac513923f2d0c4ab97bd8f13d7c3b5437cdf1d9831c88e1",
+   "rebuilt": "4a922eaeb585b7d3eac513923f2d0c4ab97bd8f13d7c3b5437cdf1d9831c88e1"
+  }
+ ]
+}

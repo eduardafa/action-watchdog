@@ -1,0 +1,21 @@
+{
+ "name": "crazy-max/ghaction-import-gpg",
+ "tag": "v7.1.0",
+ "sha": "a5df6135843fedd691afbe38f541d68ee155b7fb",
+ "checked": "2027-01-01T04:26:41.147Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "b0f80fa68f2710061b730ddbe71e69f2eb00fdd01b2b4df6927c9267a6cd7956",
+   "rebuilt": "b0f80fa68f2710061b730ddbe71e69f2eb00fdd01b2b4df6927c9267a6cd7956"
+  }
+ ]
+}

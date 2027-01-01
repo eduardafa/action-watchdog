@@ -1,0 +1,8 @@
+{
+ "name": "denoland/setup-deno",
+ "tag": "v2.0.5",
+ "sha": "22d081ff2d3a40755e97629de92e3bcbfa7cf2ed",
+ "checked": "2027-01-01T04:26:41.122Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
