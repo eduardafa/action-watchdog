@@ -1,0 +1,22 @@
+{
+ "name": "nwtgck/actions-netlify",
+ "tag": "v4.0.0",
+ "sha": "d22a32a27c918fe470bbc562e984f80ec48c2668",
+ "checked": "2027-01-01T21:27:20.247Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "62a4896d7814ff8c7c5e5608264655a3ed51c121695bae76c6e4e2ea6637b2db",
+   "rebuilt": "62a4896d7814ff8c7c5e5608264655a3ed51c121695bae76c6e4e2ea6637b2db"
+  }
+ ]
+}

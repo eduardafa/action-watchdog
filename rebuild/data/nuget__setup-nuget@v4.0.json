@@ -1,0 +1,22 @@
+{
+ "name": "nuget/setup-nuget",
+ "tag": "v4.0",
+ "sha": "fd55a6f3b34392fa83fde1454582407d8c714123",
+ "checked": "2027-01-01T21:27:19.088Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 1,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "7eda4afeacadadbe89aa0fa703eceec5c4c7a462ef67a9db00547d57ed3a38ed",
+   "rebuilt": "7eda4afeacadadbe89aa0fa703eceec5c4c7a462ef67a9db00547d57ed3a38ed"
+  }
+ ]
+}

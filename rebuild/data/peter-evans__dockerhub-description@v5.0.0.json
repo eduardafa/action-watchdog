@@ -1,0 +1,21 @@
+{
+ "name": "peter-evans/dockerhub-description",
+ "tag": "v5.0.0",
+ "sha": "1b9a80c056b620d92cedb9d9b5a223409c68ddfa",
+ "checked": "2027-01-01T21:27:18.890Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "169c450cf67d9e85d5267d912529d9b6af4f7af44aad2857523fda875d02ea4f",
+   "rebuilt": "169c450cf67d9e85d5267d912529d9b6af4f7af44aad2857523fda875d02ea4f"
+  }
+ ]
+}
