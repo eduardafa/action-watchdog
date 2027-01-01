@@ -1,0 +1,27 @@
+{
+ "name": "mozilla-actions/sccache-action",
+ "tag": "v0.0.11",
+ "sha": "fc920bf0ec8de6ee65d409111f7ec508035751ba",
+ "checked": "2027-01-01T20:26:58.882Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "ae580e35d67bf2e3a075c85e9cd7bc147d06579a5f95b318e29ff9ffbfabc44c",
+   "rebuilt": "ae580e35d67bf2e3a075c85e9cd7bc147d06579a5f95b318e29ff9ffbfabc44c"
+  },
+  {
+   "file": "dist/show_stats/index.js",
+   "kind": "exact match",
+   "released": "b69c7d76f2a02c472756cf8b0a73391adc9f541f43e972729aab463eba68c580",
+   "rebuilt": "b69c7d76f2a02c472756cf8b0a73391adc9f541f43e972729aab463eba68c580"
+  }
+ ]
+}

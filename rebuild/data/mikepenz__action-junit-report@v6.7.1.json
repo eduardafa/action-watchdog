@@ -1,0 +1,22 @@
+{
+ "name": "mikepenz/action-junit-report",
+ "tag": "v6.7.1",
+ "sha": "a16be3a69023e9bd7e748ede768b3282ea7b30ce",
+ "checked": "2027-01-01T20:26:59.030Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 1,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "4e8360a550ee10b7c6c9d9c1ecc2101d05f9eef32fdf0b969435f6ad749c3de5",
+   "rebuilt": "4e8360a550ee10b7c6c9d9c1ecc2101d05f9eef32fdf0b969435f6ad749c3de5"
+  }
+ ]
+}

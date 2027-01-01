@@ -1,0 +1,27 @@
+{
+ "name": "mozilla-actions/sccache-action",
+ "tag": "v0.0.10",
+ "sha": "9e7fa8a12102821edf02ca5dbea1acd0f89a2696",
+ "checked": "2027-01-01T20:26:58.918Z",
+ "verdict": "different",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "different",
+   "released": "4b7dbff42fc567bcb6bbbe7772dce1af28503de31c1f55649f46202502a8ac95",
+   "rebuilt": "ae580e35d67bf2e3a075c85e9cd7bc147d06579a5f95b318e29ff9ffbfabc44c"
+  },
+  {
+   "file": "dist/show_stats/index.js",
+   "kind": "different",
+   "released": "4e00675d17921aebb8dfaec3d029ae89c9bdee4993832e10a05f93afe1bbd370",
+   "rebuilt": "b69c7d76f2a02c472756cf8b0a73391adc9f541f43e972729aab463eba68c580"
+  }
+ ]
+}
