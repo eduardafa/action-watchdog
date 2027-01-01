@@ -292,3 +292,4 @@
 {"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17","what":"moved","kind":"short","level":"info","from":"6503b7955d5dbd166d3800b17ebdb5e0cb965443","to":"da3c53c4484cdaacd5faae5a4825243796691e2b"}
 {"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17.2","what":"new","kind":"version","level":"info","to":"da3c53c4484cdaacd5faae5a4825243796691e2b"}
 {"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17.2-src","what":"new","kind":"version","level":"info","to":"99cce0802d7bc43e8e83c77346de905421d51993"}
+{"time":"2027-01-01T19:05:45.639Z","repo":"peter-evans/slash-command-dispatch","tag":"v5","what":"moved","kind":"short","level":"info","from":"0c3925dc05de862a991a91f27754cdd0088df6e1","to":"a95627cab0f10dde9f1d3fccff3d8be14abe019c"}
