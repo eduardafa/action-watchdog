@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T00:05:45.083Z",
+ "checked": "2027-01-01T01:05:43.706Z",
  "unreachable": {},
  "repos": {
   "10up/action-wordpress-plugin-deploy": {
@@ -17800,6 +17800,7 @@
     "typos-dict-v0.14.4": "cf76c451c48e79730bef0b8f8446942aa1928e46",
     "typos-dict-v0.14.5": "2611abd15acb0c2e317fb9e45855aabb8b35a414",
     "typos-dict-v0.14.6": "ac9205aa5fb2a3f132f5f4eeccb0085667fb9f61",
+    "typos-dict-v0.14.7": "c895af2f50caba391362694d576844160b31e8e0",
     "typos-dict-v0.2.0": "0208dfadba9139592e300bc387e5b2d9fbafe5a4",
     "typos-dict-v0.3.0": "1f4c587692633bd1fae019eb127647268442d67e",
     "typos-dict-v0.4.0": "7c803681c4f9058dd5aee1ea34138725e4e6aff6",
@@ -18253,6 +18254,7 @@
     "v1.52.1": "2611abd15acb0c2e317fb9e45855aabb8b35a414",
     "v1.52.2": "276087d9a4f06398b3e04825487805e2d7375888",
     "v1.53.0": "530a344fe896d73d3051f14d9985d10463c95fba",
+    "v1.54.0": "83ad6785b516791a8063232fa0d4d45a9a58dabb",
     "v1.6.0": "3e802f810062f2448f36c2d2c5268ad86f7e70e9",
     "v1.7.0": "7d3e9bb070c23ba714d215e30d7b217453ddeaa9",
     "v1.7.1": "dcc3c0b11eba6e48b04d9e1fcf9c0e225ab2760d",
@@ -20135,9 +20137,7 @@
     "v8": "a0e064e08103c01870c6d1b05168d1b726aab119",
     "v9": "4fa6493b6e0440bfe3181ca742648222152fd12a"
    },
-   "waiting": {
-    "v12": ""
-   },
+   "waiting": {},
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },
@@ -43004,9 +43004,11 @@
   "rui314/setup-mold": {
    "tags": {
     "staging": "994fdadcbca47d3bda98b229de2e82f050bd4bdf",
+    "v1": "994fdadcbca47d3bda98b229de2e82f050bd4bdf"
+   },
+   "waiting": {
     "v1": "339e96b4ff1f3bd865856ba4cbbe8818a7acb038"
    },
-   "waiting": {},
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },

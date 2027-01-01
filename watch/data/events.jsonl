@@ -274,3 +274,7 @@
 {"time":"2026-12-31T21:05:43.848Z","repo":"taiki-e/install-action","tag":"zizmor","what":"moved","kind":"named","level":"info","from":"8c94653116c946c0fe3691a64fc188b9ddac6abe","to":"c7e987de5b0a09c05b06f30c9bd62e52b13ad591"}
 {"time":"2026-12-31T21:05:43.848Z","repo":"taiki-e/install-action","tag":"zola","what":"moved","kind":"named","level":"info","from":"b88ab3de3843de3c3eb86de320cb691f6e2071a7","to":"6f79df30026385377cce22a898f9253883e6907f"}
 {"time":"2027-01-01T00:05:45.083Z","repo":"dawidd6/action-homebrew-bump-formula","tag":"v12","what":"new","kind":"short","level":"info","to":"e75c4bf704b7c14f14327c5a0d5cb49bae2fb52c"}
+{"time":"2027-01-01T01:05:43.706Z","repo":"dawidd6/action-homebrew-bump-formula","tag":"v12","what":"moved","kind":"short","level":"review","to":"e75c4bf704b7c14f14327c5a0d5cb49bae2fb52c","note":"not on any version"}
+{"time":"2027-01-01T01:05:43.706Z","repo":"crate-ci/typos","tag":"typos-dict-v0.14.7","what":"new","kind":"version","level":"info","to":"c895af2f50caba391362694d576844160b31e8e0"}
+{"time":"2027-01-01T01:05:43.706Z","repo":"crate-ci/typos","tag":"v1.54.0","what":"new","kind":"version","level":"info","to":"83ad6785b516791a8063232fa0d4d45a9a58dabb"}
+{"time":"2027-01-01T01:05:43.706Z","repo":"rui314/setup-mold","tag":"v1","what":"moved","kind":"short","level":"info","from":"339e96b4ff1f3bd865856ba4cbbe8818a7acb038","to":"994fdadcbca47d3bda98b229de2e82f050bd4bdf"}
