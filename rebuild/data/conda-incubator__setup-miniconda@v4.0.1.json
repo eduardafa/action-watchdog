@@ -1,0 +1,27 @@
+{
+ "name": "conda-incubator/setup-miniconda",
+ "tag": "v4.0.1",
+ "sha": "8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
+ "checked": "2027-01-01T03:59:52.202Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "exact match",
+   "released": "b3385a886261fca1d766a3f69f91cc7b3a72ecb47d0b7a081c203a90f567c3c8",
+   "rebuilt": "b3385a886261fca1d766a3f69f91cc7b3a72ecb47d0b7a081c203a90f567c3c8"
+  },
+  {
+   "file": "dist/delete/index.js",
+   "kind": "exact match",
+   "released": "9bd4b593d72627d37f2b0708db6ec1236b2b30e23fc7f1b5b678982e7b08514d",
+   "rebuilt": "9bd4b593d72627d37f2b0708db6ec1236b2b30e23fc7f1b5b678982e7b08514d"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "name": "contributor-assistant/github-action",
+ "tag": "v2.6.1",
+ "sha": "ca4a40a7d1004f18d9960b404b97e5f30a505a08",
+ "checked": "2027-01-01T03:59:54.000Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "a44111084c0d4782206c04b4276292f7fec6d1f7a33525512fbeef3242079dfb",
+   "rebuilt": "a44111084c0d4782206c04b4276292f7fec6d1f7a33525512fbeef3242079dfb"
+  }
+ ]
+}

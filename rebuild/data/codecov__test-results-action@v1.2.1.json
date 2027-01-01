@@ -1,0 +1,21 @@
+{
+ "name": "codecov/test-results-action",
+ "tag": "v1.2.1",
+ "sha": "0fa95f0e1eeaafde2c782583b36b28ad0d8c77d3",
+ "checked": "2027-01-01T03:59:52.255Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "b6ce6a12bf6965d89ef5aae814649e7cdda35e5d6f4717a6ee3f4788cc79a7a0",
+   "rebuilt": "b6ce6a12bf6965d89ef5aae814649e7cdda35e5d6f4717a6ee3f4788cc79a7a0"
+  }
+ ]
+}
