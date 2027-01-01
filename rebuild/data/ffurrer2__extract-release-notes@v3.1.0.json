@@ -1,0 +1,21 @@
+{
+ "name": "ffurrer2/extract-release-notes",
+ "tag": "v3.1.0",
+ "sha": "273da39a24fb7db106a35526c8162815faffd31d",
+ "checked": "2027-01-01T09:27:38.985Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "7733e5fb78d74ecf1caabff03bc609a58147b8549a2833ecfb522cb9222a98be",
+   "rebuilt": "7733e5fb78d74ecf1caabff03bc609a58147b8549a2833ecfb522cb9222a98be"
+  }
+ ]
+}
