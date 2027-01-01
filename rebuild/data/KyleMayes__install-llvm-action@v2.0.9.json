@@ -1,0 +1,21 @@
+{
+ "name": "KyleMayes/install-llvm-action",
+ "tag": "v2.0.9",
+ "sha": "ebc0426251bc40c7cd31162802432c68818ab8f0",
+ "checked": "2027-01-01T18:27:51.478Z",
+ "verdict": "different",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/main.js",
+   "kind": "different",
+   "released": "6da04a37b3858aaa2b3a059b66c6e41261de7b6910f96871d563c1324502bca4",
+   "rebuilt": "05a7d7adcea0109f1425002bafa8017ff5a1d37a3261c95f0ef35881951d1328"
+  }
+ ]
+}

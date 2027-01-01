@@ -1,0 +1,21 @@
+{
+ "name": "JustinBeckwith/linkinator-action",
+ "tag": "v2.5.0",
+ "sha": "12f7a61a56e5e75d659f0dfd6357e2d852ede281",
+ "checked": "2027-01-01T18:27:51.665Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "17fc572140d5d984e8f09688005eb44432caeac1aa3523fc84eb418fa8ccf1e9",
+   "rebuilt": "17fc572140d5d984e8f09688005eb44432caeac1aa3523fc84eb418fa8ccf1e9"
+  }
+ ]
+}

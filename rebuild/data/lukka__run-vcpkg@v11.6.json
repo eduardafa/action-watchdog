@@ -1,0 +1,13 @@
+{
+ "name": "lukka/run-vcpkg",
+ "tag": "v11.6",
+ "sha": "b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2",
+ "checked": "2027-01-01T18:27:51.608Z",
+ "verdict": "install failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

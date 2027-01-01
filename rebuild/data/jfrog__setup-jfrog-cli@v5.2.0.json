@@ -1,0 +1,27 @@
+{
+ "name": "jfrog/setup-jfrog-cli",
+ "tag": "v5.2.0",
+ "sha": "68c0efdc951dd2359bbbfa15c48bc67b3ae8e4d6",
+ "checked": "2027-01-01T18:27:51.679Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/main.js",
+   "kind": "exact match",
+   "released": "5860caf998b80d21fe8883894dbb9494fe3c4503c66f7251f7316e8e3a5f30c4",
+   "rebuilt": "5860caf998b80d21fe8883894dbb9494fe3c4503c66f7251f7316e8e3a5f30c4"
+  },
+  {
+   "file": "lib/cleanup.js",
+   "kind": "exact match",
+   "released": "04e66976550bd3a5b9cfb38598a17a3cfcc3b7ba610905d67bcd519905079eee",
+   "rebuilt": "04e66976550bd3a5b9cfb38598a17a3cfcc3b7ba610905d67bcd519905079eee"
+  }
+ ]
+}
