@@ -1,0 +1,21 @@
+{
+ "name": "benc-uk/workflow-dispatch",
+ "tag": "v1.3.3",
+ "sha": "d004979be141727c7a17c28f603e2facc40d0855",
+ "checked": "2027-01-01T03:27:04.301Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "deb90f776415c226feb403bb4c0aa04d79e07d129761054e26e8ca2c6c33eea3",
+   "rebuilt": "deb90f776415c226feb403bb4c0aa04d79e07d129761054e26e8ca2c6c33eea3"
+  }
+ ]
+}

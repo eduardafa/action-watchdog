@@ -1,0 +1,13 @@
+{
+ "name": "biomejs/setup-biome",
+ "tag": "v2.8.0",
+ "sha": "77af1e9ce0cc32955e83b0c3e30c28ae3b81cab7",
+ "checked": "2027-01-01T03:27:03.923Z",
+ "verdict": "install failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

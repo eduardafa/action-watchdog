@@ -1,0 +1,8 @@
+{
+ "name": "chromaui/action",
+ "tag": "v18.15.0",
+ "sha": "b46fae7df99a74cc2201b00cb59ec498c3346530",
+ "checked": "2027-01-01T03:27:04.669Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
