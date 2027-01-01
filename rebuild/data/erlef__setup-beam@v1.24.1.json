@@ -1,0 +1,21 @@
+{
+ "name": "erlef/setup-beam",
+ "tag": "v1.24.1",
+ "sha": "54075bcc5e249e4758d363f27d099f55d843f124",
+ "checked": "2027-01-01T08:26:56.182Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "637d701cdbf62b7f7539244ac16c648acede545162f78a1a9c497261a326f73e",
+   "rebuilt": "637d701cdbf62b7f7539244ac16c648acede545162f78a1a9c497261a326f73e"
+  }
+ ]
+}

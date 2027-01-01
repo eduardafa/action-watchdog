@@ -1,0 +1,22 @@
+{
+ "name": "dorny/paths-filter",
+ "tag": "v3.0.4",
+ "sha": "0e4a8c6effa4802afeda77dc8d303f8176d7dfad",
+ "checked": "2027-01-01T08:26:56.066Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "57629451e7e77627629c4d6ea115eb20c7777fa0459039a4f774dea8274e0a48",
+   "rebuilt": "57629451e7e77627629c4d6ea115eb20c7777fa0459039a4f774dea8274e0a48"
+  }
+ ]
+}

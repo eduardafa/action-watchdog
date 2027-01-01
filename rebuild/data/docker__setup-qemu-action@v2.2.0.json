@@ -1,0 +1,21 @@
+{
+ "name": "docker/setup-qemu-action",
+ "tag": "v2.2.0",
+ "sha": "2b82ce82d56a2a04d2637cd93a637ae1b359c0a7",
+ "checked": "2027-01-01T08:26:56.430Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "9a77676ba49106fca31493c39605c53e1dbf80d66dab984fee8a9ee677842469",
+   "rebuilt": "9a77676ba49106fca31493c39605c53e1dbf80d66dab984fee8a9ee677842469"
+  }
+ ]
+}

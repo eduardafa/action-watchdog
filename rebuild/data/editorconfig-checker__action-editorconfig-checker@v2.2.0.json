@@ -1,0 +1,8 @@
+{
+ "name": "editorconfig-checker/action-editorconfig-checker",
+ "tag": "v2.2.0",
+ "sha": "840e866d93b8e032123c23bac69dece044d4d84c",
+ "checked": "2027-01-01T08:26:56.084Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
