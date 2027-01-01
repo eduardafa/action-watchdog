@@ -1,0 +1,8 @@
+{
+ "name": "Homebrew/actions/check-commit-format",
+ "tag": "2026.12.21.1",
+ "sha": "adc387859055a3361ce97cd8b835d79563269a3f",
+ "checked": "2027-01-01T16:26:55.298Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}

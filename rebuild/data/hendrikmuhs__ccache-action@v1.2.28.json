@@ -1,0 +1,27 @@
+{
+ "name": "hendrikmuhs/ccache-action",
+ "tag": "v1.2.28",
+ "sha": "d13549f86cd58e3d99fb3f66158fef93990948af",
+ "checked": "2027-01-01T16:26:54.713Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/restore/index.js",
+   "kind": "exact match",
+   "released": "a2483f6f363738c8e656fd024cecc621f2b439d15d5010a12f5666fef2da4d42",
+   "rebuilt": "a2483f6f363738c8e656fd024cecc621f2b439d15d5010a12f5666fef2da4d42"
+  },
+  {
+   "file": "dist/save/index.js",
+   "kind": "exact match",
+   "released": "0ba2d846ac0f07d27949046a41b21f1d1a71a0d77edae3fe25dad62841c92199",
+   "rebuilt": "0ba2d846ac0f07d27949046a41b21f1d1a71a0d77edae3fe25dad62841c92199"
+  }
+ ]
+}
