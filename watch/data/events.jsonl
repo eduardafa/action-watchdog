@@ -285,3 +285,10 @@
 {"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1","what":"moved","kind":"short","level":"info","from":"39385a63cdff3dd57980aa2de7b02d88b9c5a2c8","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
 {"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1.36","what":"moved","kind":"short","level":"info","from":"39385a63cdff3dd57980aa2de7b02d88b9c5a2c8","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
 {"time":"2027-01-01T14:05:46.713Z","repo":"reviewdog/action-shellcheck","tag":"v1.36.1","what":"new","kind":"version","level":"info","to":"1ebbeafedeb98309172404f0ee94807c2ccb17dc"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"peter-evans/create-pull-request","tag":"v8","what":"moved","kind":"short","level":"info","from":"e5b5aa8e18f676760a46ca8f5678522165749f77","to":"9f65713476493cc4f5e5936bffc153e912e103d6"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"peter-evans/create-pull-request","tag":"v8.1.6","what":"new","kind":"version","level":"info","to":"9f65713476493cc4f5e5936bffc153e912e103d6"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"peter-evans/slash-command-dispatch","tag":"v5.1.0","what":"new","kind":"version","level":"info","to":"a95627cab0f10dde9f1d3fccff3d8be14abe019c"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1","what":"moved","kind":"short","level":"info","from":"6503b7955d5dbd166d3800b17ebdb5e0cb965443","to":"da3c53c4484cdaacd5faae5a4825243796691e2b"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17","what":"moved","kind":"short","level":"info","from":"6503b7955d5dbd166d3800b17ebdb5e0cb965443","to":"da3c53c4484cdaacd5faae5a4825243796691e2b"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17.2","what":"new","kind":"version","level":"info","to":"da3c53c4484cdaacd5faae5a4825243796691e2b"}
+{"time":"2027-01-01T18:05:47.571Z","repo":"sarisia/actions-status-discord","tag":"v1.17.2-src","what":"new","kind":"version","level":"info","to":"99cce0802d7bc43e8e83c77346de905421d51993"}
