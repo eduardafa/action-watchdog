@@ -1,0 +1,27 @@
+{
+ "name": "github/codeql-action/init",
+ "tag": "v2.28.1",
+ "sha": "b8d3b6e8af63cde30bdc382c0bc28114f4346c88",
+ "checked": "2027-01-01T12:27:18.456Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/init-action.js",
+   "kind": "exact match",
+   "released": "7b6215b374b11302b7ff64a9c8a21a0a24e93ac23821331582771b42b6603cf0",
+   "rebuilt": "7b6215b374b11302b7ff64a9c8a21a0a24e93ac23821331582771b42b6603cf0"
+  },
+  {
+   "file": "lib/init-action-post.js",
+   "kind": "exact match",
+   "released": "69411fff1b24ed40acc810e2ea6d9bec81d5cd5006ff78a7edcff65ed270cf6a",
+   "rebuilt": "69411fff1b24ed40acc810e2ea6d9bec81d5cd5006ff78a7edcff65ed270cf6a"
+  }
+ ]
+}
