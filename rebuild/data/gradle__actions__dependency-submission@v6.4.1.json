@@ -1,0 +1,27 @@
+{
+ "name": "gradle/actions/dependency-submission",
+ "tag": "v6.4.1",
+ "sha": "8da46b539cd8fe6ab27ca75128919a18d757604c",
+ "checked": "2027-01-01T15:27:42.407Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/dependency-submission/main/index.js",
+   "kind": "exact match",
+   "released": "0b915ef4f14eacb49ca0119d604db37f8c6423b1055dc63b80c559d4c5e1a1ad",
+   "rebuilt": "0b915ef4f14eacb49ca0119d604db37f8c6423b1055dc63b80c559d4c5e1a1ad"
+  },
+  {
+   "file": "dist/dependency-submission/post/index.js",
+   "kind": "exact match",
+   "released": "9c94d12f675c5a7d0e22f9ddc3538366aae9bccddf03347ab7b98578a81a3e42",
+   "rebuilt": "9c94d12f675c5a7d0e22f9ddc3538366aae9bccddf03347ab7b98578a81a3e42"
+  }
+ ]
+}

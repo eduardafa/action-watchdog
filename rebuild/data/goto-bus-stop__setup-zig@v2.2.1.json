@@ -1,0 +1,13 @@
+{
+ "name": "goto-bus-stop/setup-zig",
+ "tag": "v2.2.1",
+ "sha": "abea47f85e598557f500fa1fd2ab7464fcb39406",
+ "checked": "2027-01-01T15:27:40.297Z",
+ "verdict": "install failed",
+ "node": 20,
+ "scripts": [
+  "prepare"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

@@ -1,0 +1,21 @@
+{
+ "name": "gr2m/create-or-update-pull-request-action",
+ "tag": "v1.10.1",
+ "sha": "b65137ca591da0b9f43bad7b24df13050ea45d1b",
+ "checked": "2027-01-01T15:27:40.259Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "c8fad20cadbd216dfafcc0232ec8b86362c43e28efdb0b44e775a6e08cd5f4a9",
+   "rebuilt": "c8fad20cadbd216dfafcc0232ec8b86362c43e28efdb0b44e775a6e08cd5f4a9"
+  }
+ ]
+}

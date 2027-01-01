@@ -1,0 +1,13 @@
+{
+ "name": "gradle/actions/setup-gradle",
+ "tag": "v4.4.3",
+ "sha": "ed408507eac070d1f99cc633dbcf757c94c7933a",
+ "checked": "2027-01-01T15:27:41.190Z",
+ "verdict": "build failed",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
