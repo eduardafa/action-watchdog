@@ -1,0 +1,21 @@
+{
+ "name": "ruby/setup-ruby",
+ "tag": "v1.317.0",
+ "sha": "6e5d382445ae5590b7449d8b3bc8cb1c2c27f617",
+ "checked": "2027-01-01T23:31:31.096Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "8db161ef246117ca57a4c76c5fd0c909257dbe537eddd012bfab638a1565a744",
+   "rebuilt": "8db161ef246117ca57a4c76c5fd0c909257dbe537eddd012bfab638a1565a744"
+  }
+ ]
+}

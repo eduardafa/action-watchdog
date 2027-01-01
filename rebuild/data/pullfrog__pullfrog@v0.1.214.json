@@ -1,0 +1,13 @@
+{
+ "name": "pullfrog/pullfrog",
+ "tag": "v0.1.214",
+ "sha": "40ec803566e90ddf421051726892476428764bbd",
+ "checked": "2027-01-01T23:31:31.072Z",
+ "verdict": "build failed",
+ "node": 26,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

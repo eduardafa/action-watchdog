@@ -1,0 +1,21 @@
+{
+ "name": "py-actions/flake8",
+ "tag": "v2.3.0",
+ "sha": "84ec6726560b6d5bd68f2a5bed83d62b52bb50ba",
+ "checked": "2027-01-01T23:31:30.825Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "b474c19c9803c25f46adcd6a860e39c3a2a90f518b67554fb38fed5f1b41d13a",
+   "rebuilt": "b474c19c9803c25f46adcd6a860e39c3a2a90f518b67554fb38fed5f1b41d13a"
+  }
+ ]
+}
