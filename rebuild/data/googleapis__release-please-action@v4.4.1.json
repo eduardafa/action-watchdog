@@ -1,0 +1,21 @@
+{
+ "name": "googleapis/release-please-action",
+ "tag": "v4.4.1",
+ "sha": "5c625bfb5d1ff62eadeeb3772007f7f66fdcf071",
+ "checked": "2027-01-01T14:27:10.726Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 3,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "04c6aa6cdc67f4f1be03de390c78b5558a461ab56a855dfd1b5bb15a70a11199",
+   "rebuilt": "04c6aa6cdc67f4f1be03de390c78b5558a461ab56a855dfd1b5bb15a70a11199"
+  }
+ ]
+}
