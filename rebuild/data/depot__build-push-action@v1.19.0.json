@@ -1,0 +1,13 @@
+{
+ "name": "depot/build-push-action",
+ "tag": "v1.19.0",
+ "sha": "0f27be7c41d76663a98518dfe68f1c46582242c4",
+ "checked": "2027-01-01T05:29:16.450Z",
+ "verdict": "build failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

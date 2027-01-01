@@ -1,0 +1,13 @@
+{
+ "name": "depot/setup-action",
+ "tag": "v1.7.2",
+ "sha": "91bc8495a33ebfc504ffc89e5674379ccf23c29c",
+ "checked": "2027-01-01T05:29:16.442Z",
+ "verdict": "build failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
