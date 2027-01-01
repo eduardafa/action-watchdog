@@ -1,0 +1,13 @@
+{
+ "name": "microsoft/setup-msbuild",
+ "tag": "v2.0.0",
+ "sha": "6fb02220983dee41ce7ae257b6f4d8f9bf5ed4ce",
+ "checked": "2027-01-01T19:27:00.140Z",
+ "verdict": "not rebuilt",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

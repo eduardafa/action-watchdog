@@ -1,0 +1,22 @@
+{
+ "name": "microsoft/setup-msbuild",
+ "tag": "v1.3.3",
+ "sha": "ede762b26a2de8d110bb5a3db4d7e0e080c0e917",
+ "checked": "2027-01-01T19:27:00.147Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "e0b904efe4d50c352f6629ec6c8d9e3ca71090cc6e1250bcae12f08814b213fc",
+   "rebuilt": "e0b904efe4d50c352f6629ec6c8d9e3ca71090cc6e1250bcae12f08814b213fc"
+  }
+ ]
+}
