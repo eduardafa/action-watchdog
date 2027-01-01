@@ -1,0 +1,22 @@
+{
+ "name": "anchore/sbom-action/download-syft",
+ "tag": "v0.24.4",
+ "sha": "dfcb83b97731532d72be422cbc51ee64adb6fd56",
+ "checked": "2027-01-01T01:27:06.509Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "ae70447c900ef3f0af4dcfc6c572ef0e146ea6c7dba611dfe35e1e3ede0a6894",
+   "rebuilt": "ae70447c900ef3f0af4dcfc6c572ef0e146ea6c7dba611dfe35e1e3ede0a6894"
+  }
+ ]
+}

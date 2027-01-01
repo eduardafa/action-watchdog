@@ -1,0 +1,22 @@
+{
+ "name": "apple-actions/import-codesign-certs",
+ "tag": "v1.0.4",
+ "sha": "253ddeeac23f2bdad1646faac5c8c2832e800071",
+ "checked": "2027-01-01T01:27:06.372Z",
+ "verdict": "exact match",
+ "node": 12,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "e13acbcb9fe2d2a53ea051c8d5fcb47112d67807359f7bc1922f05dbb174e1d1",
+   "rebuilt": "e13acbcb9fe2d2a53ea051c8d5fcb47112d67807359f7bc1922f05dbb174e1d1"
+  }
+ ]
+}

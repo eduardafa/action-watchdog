@@ -1,0 +1,13 @@
+{
+ "name": "apple-actions/import-codesign-certs",
+ "tag": "v3.0.0",
+ "sha": "63fff01cd422d4b7b855d40ca1e9d34d2de9427d",
+ "checked": "2027-01-01T01:27:06.381Z",
+ "verdict": "not rebuilt",
+ "node": 20,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
