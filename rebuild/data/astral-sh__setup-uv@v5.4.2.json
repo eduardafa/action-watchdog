@@ -1,0 +1,28 @@
+{
+ "name": "astral-sh/setup-uv",
+ "tag": "v5.4.2",
+ "sha": "d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86",
+ "checked": "2027-01-01T02:29:24.553Z",
+ "verdict": "whitespace only",
+ "node": 20,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/setup/index.js",
+   "kind": "whitespace only",
+   "released": "c2a60a1b28dc54b5a5f6396d076b8704053037cbe3c0ae2fc541d811482082ae",
+   "rebuilt": "6425afd387a0b6068986cea067556b24006c297d7b3cf7399ae570d2cd4cfb0e"
+  },
+  {
+   "file": "dist/save-cache/index.js",
+   "kind": "whitespace only",
+   "released": "e21e2e193ff6b6f13d5585537c644f7a0bcb549183d021d40bbf6532acf0c9df",
+   "rebuilt": "efe0219fe172c2241ea371082dba6f2b8f0ac1e746ad149e484b1b0253f71b1a"
+  }
+ ]
+}

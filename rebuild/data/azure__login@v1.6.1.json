@@ -1,0 +1,27 @@
+{
+ "name": "azure/login",
+ "tag": "v1.6.1",
+ "sha": "cb79c773a3cfa27f31f25eb3f677781210c9ce3d",
+ "checked": "2027-01-01T02:29:25.156Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/main.js",
+   "kind": "exact match",
+   "released": "3a55d62094ad9520c31285d0469a11d246257617dadd4cc2c2beb51e9e7511ab",
+   "rebuilt": "3a55d62094ad9520c31285d0469a11d246257617dadd4cc2c2beb51e9e7511ab"
+  },
+  {
+   "file": "lib/cleanup.js",
+   "kind": "exact match",
+   "released": "4681b5f7edb65d49c95dfa12399216db17514cafcda8f434674f4a222d237cfa",
+   "rebuilt": "4681b5f7edb65d49c95dfa12399216db17514cafcda8f434674f4a222d237cfa"
+  }
+ ]
+}
