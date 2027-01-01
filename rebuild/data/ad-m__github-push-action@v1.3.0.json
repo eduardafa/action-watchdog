@@ -1,0 +1,8 @@
+{
+ "name": "ad-m/github-push-action",
+ "tag": "v1.3.0",
+ "sha": "881a6320fdb16eb5318c5054f31c218aec2b324c",
+ "checked": "2027-01-01T00:26:53.624Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}

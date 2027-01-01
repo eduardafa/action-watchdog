@@ -1,0 +1,21 @@
+{
+ "name": "actions/upload-artifact",
+ "tag": "v3.2.1",
+ "sha": "ff15f0306b3f739f7b6fd43fb5d26cd321bd4de5",
+ "checked": "2027-01-01T00:26:53.570Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "release"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "234e2ac32fa481faddfcc6892c9731eb496754676b5b419368373ac691197986",
+   "rebuilt": "234e2ac32fa481faddfcc6892c9731eb496754676b5b419368373ac691197986"
+  }
+ ]
+}

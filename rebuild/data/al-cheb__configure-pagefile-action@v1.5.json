@@ -1,0 +1,21 @@
+{
+ "name": "al-cheb/configure-pagefile-action",
+ "tag": "v1.5",
+ "sha": "9b6da52fb72a3c6147c1aad2df22d8d905681adc",
+ "checked": "2027-01-01T00:26:53.620Z",
+ "verdict": "different",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "9be8c0341aa6ed8b0f0467ce91dfa989707fa5876c33c57a35e75fdca7e87dfe",
+   "rebuilt": "0ac2241996b58dc91ed47fd69ffa87c9735fd340ce15a24dd1a908e22a9f693b"
+  }
+ ]
+}
