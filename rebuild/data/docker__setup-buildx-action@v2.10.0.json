@@ -1,0 +1,21 @@
+{
+ "name": "docker/setup-buildx-action",
+ "tag": "v2.10.0",
+ "sha": "885d1462b80bc1c1c7f0b00334ad271f09369c55",
+ "checked": "2027-01-01T07:27:06.465Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "ae3f870843ced34da2cc542f1382c398976015d6eb4c542360a901bdd0f4da7a",
+   "rebuilt": "ae3f870843ced34da2cc542f1382c398976015d6eb4c542360a901bdd0f4da7a"
+  }
+ ]
+}

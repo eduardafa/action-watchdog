@@ -1,0 +1,21 @@
+{
+ "name": "docker/metadata-action",
+ "tag": "v4.6.0",
+ "sha": "818d4b7b91585d195f67373fd9cb0332e31a7175",
+ "checked": "2027-01-01T07:27:06.421Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "a3d60e39fc69bbc1f1edb9fbb69ec1ee36a4bb8ee92f03ebb979d468fb09ed2b",
+   "rebuilt": "a3d60e39fc69bbc1f1edb9fbb69ec1ee36a4bb8ee92f03ebb979d468fb09ed2b"
+  }
+ ]
+}

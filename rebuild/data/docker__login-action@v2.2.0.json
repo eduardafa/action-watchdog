@@ -1,0 +1,21 @@
+{
+ "name": "docker/login-action",
+ "tag": "v2.2.0",
+ "sha": "465a07811f14bebb1938fbed4728c6a1ff8901fc",
+ "checked": "2027-01-01T07:27:06.298Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "d2e12acda36f781d45c894115c02079b9bb7276fe582b7a129e19fa383951c29",
+   "rebuilt": "d2e12acda36f781d45c894115c02079b9bb7276fe582b7a129e19fa383951c29"
+  }
+ ]
+}
