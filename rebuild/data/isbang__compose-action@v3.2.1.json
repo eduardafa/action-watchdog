@@ -1,0 +1,28 @@
+{
+ "name": "isbang/compose-action",
+ "tag": "v3.2.1",
+ "sha": "cdaf49f2d715a87c3387e86cb35c772b14f0efe0",
+ "checked": "2027-01-01T17:27:07.456Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "9554ea29c1ec0a5fb8f76d52f1ba61f06c075baf14da139af82305e03f3650e4",
+   "rebuilt": "9554ea29c1ec0a5fb8f76d52f1ba61f06c075baf14da139af82305e03f3650e4"
+  },
+  {
+   "file": "dist/post.js",
+   "kind": "exact match",
+   "released": "7679bc40c1bdf9d3d612d794e8d34fdf978f7f58a7a6df2192cb42f17dd3836a",
+   "rebuilt": "7679bc40c1bdf9d3d612d794e8d34fdf978f7f58a7a6df2192cb42f17dd3836a"
+  }
+ ]
+}

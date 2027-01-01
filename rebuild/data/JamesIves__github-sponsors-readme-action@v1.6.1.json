@@ -1,0 +1,21 @@
+{
+ "name": "JamesIves/github-sponsors-readme-action",
+ "tag": "v1.6.1",
+ "sha": "02650b8cd445fc16dfef73195f9c406dce041623",
+ "checked": "2027-01-01T17:27:09.099Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/main.js",
+   "kind": "exact match",
+   "released": "b0cdb31bea73a0db30f34a5877475660d94888c0ebd1ce2c7a579bc54586db8d",
+   "rebuilt": "b0cdb31bea73a0db30f34a5877475660d94888c0ebd1ce2c7a579bc54586db8d"
+  }
+ ]
+}

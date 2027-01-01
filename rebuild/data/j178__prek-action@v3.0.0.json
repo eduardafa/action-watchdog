@@ -1,0 +1,22 @@
+{
+ "name": "j178/prek-action",
+ "tag": "v3.0.0",
+ "sha": "4e14d07f9231acabce116ccfca13b13dd9755ece",
+ "checked": "2027-01-01T17:27:07.079Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "bundle"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.cjs",
+   "kind": "exact match",
+   "released": "1383c0ea0822b16c829e50b63f1d5d07fe03a221e46fba8015b13d47a0bc51e0",
+   "rebuilt": "1383c0ea0822b16c829e50b63f1d5d07fe03a221e46fba8015b13d47a0bc51e0"
+  }
+ ]
+}
