@@ -1,0 +1,21 @@
+{
+ "name": "digitalocean/action-doctl",
+ "tag": "v2.5.2",
+ "sha": "3cb3953159719656269e044e0e24ca16dd2a690f",
+ "checked": "2027-01-01T06:26:46.381Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "package"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "8c7e53cfe720a20ccc31b1b8e53edf2a2fc4030757e9167773539e15f8eb4dfe",
+   "rebuilt": "8c7e53cfe720a20ccc31b1b8e53edf2a2fc4030757e9167773539e15f8eb4dfe"
+  }
+ ]
+}

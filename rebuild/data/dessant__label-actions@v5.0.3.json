@@ -1,0 +1,21 @@
+{
+ "name": "dessant/label-actions",
+ "tag": "v5.0.3",
+ "sha": "65225c179d3b2502f6eda7b3d15101a3f412366b",
+ "checked": "2027-01-01T06:26:46.343Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "165b394b6df0ca130607ba3f5d5f6360999d9049b8faa46f0f21e691fc0e20ba",
+   "rebuilt": "165b394b6df0ca130607ba3f5d5f6360999d9049b8faa46f0f21e691fc0e20ba"
+  }
+ ]
+}

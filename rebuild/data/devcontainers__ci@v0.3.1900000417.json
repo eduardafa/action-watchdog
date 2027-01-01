@@ -1,0 +1,8 @@
+{
+ "name": "devcontainers/ci",
+ "tag": "v0.3.1900000417",
+ "sha": "8bf61b26e9c3a98f69cb6ce2f88d24ff59b785c6",
+ "checked": "2027-01-01T06:26:46.407Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
