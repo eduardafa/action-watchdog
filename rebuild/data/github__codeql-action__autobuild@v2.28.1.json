@@ -1,0 +1,21 @@
+{
+ "name": "github/codeql-action/autobuild",
+ "tag": "v2.28.1",
+ "sha": "b8d3b6e8af63cde30bdc382c0bc28114f4346c88",
+ "checked": "2027-01-01T10:27:19.366Z",
+ "verdict": "exact match",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/autobuild-action.js",
+   "kind": "exact match",
+   "released": "713d0cbc3aa5303c07d450c823becd2d6419d51fbff9e1ccd6fa0051883cf3b5",
+   "rebuilt": "713d0cbc3aa5303c07d450c823becd2d6419d51fbff9e1ccd6fa0051883cf3b5"
+  }
+ ]
+}

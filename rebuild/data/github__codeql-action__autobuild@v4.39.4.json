@@ -1,0 +1,21 @@
+{
+ "name": "github/codeql-action/autobuild",
+ "tag": "v4.39.4",
+ "sha": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
+ "checked": "2027-01-01T10:27:11.392Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "lib/autobuild-entry.js",
+   "kind": "exact match",
+   "released": "5e7c320b04f35c335facb5f484059eb4489a4703864dfac163c30eb2c8639375",
+   "rebuilt": "5e7c320b04f35c335facb5f484059eb4489a4703864dfac163c30eb2c8639375"
+  }
+ ]
+}
