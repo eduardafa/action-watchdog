@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { test } from 'node:test'
 import { runInNewContext } from 'node:vm'
-import { codeStatus, latestStatus, tagStatus } from './status.ts'
+import { codeStatus, latestStatus, summaryOf, tagStatus } from './status.ts'
 
 const sha = 'a'.repeat(40)
 const result = (verdict: string): any => ({ name: 'o/r', tag: 'v1.0.0', sha, checked: '2026-12-29T00:00:00Z', verdict })
@@ -30,6 +30,18 @@ test('an older result never speaks for a newer version', () => {
   assert.equal(latestStatus('v1.1.0', sha, old, {}).label, 'Waiting for rebuild')
   assert.equal(latestStatus('v1.0.0', 'b'.repeat(40), old, {}).label, 'Waiting for rebuild', 'same version, moved')
   assert.equal(latestStatus('v1.0.0', sha, [], {}).label, 'Tags only')
+})
+test('the summary says what matters first', () => {
+  const project = (repo: string, events: any[] = [], results: any[] = []) => ({ repo, file: 'f.html', events, results })
+  const quiet = summaryOf([project('o/a'), project('o/b')], {}, '1 May')
+  assert.deepEqual([quiet.tone, quiet.title, quiet.reviews], ['good', 'No attacks found', []])
+  const short = event({ kind: 'short', level: 'review', tag: 'v1' })
+  const review = summaryOf([project('o/r', [short], [result('different'), result('exact match')])], {}, '1 May')
+  assert.equal(review.tone, 'good')
+  assert.deepEqual(review.reviews.map((r) => r.what), ['a short tag points at code without a version number', 'our build of v1.0.0 came out different'])
+  assert.equal(summaryOf([project('o/r', [], [result('different')])], { [`o/r@${sha}`]: { text: 'x' } }, '1 May').reviews.length, 0, 'an explained one is done')
+  const moved = summaryOf([project('o/r', [event({})]), project('o/a')], {}, '1 May')
+  assert.deepEqual([moved.tone, moved.title], ['bad', '1 project has a moved version'])
 })
 test('a late check shows a warning', () => {
   const script = readFileSync(join(import.meta.dirname, 'late.js'), 'utf8')

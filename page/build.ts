@@ -8,7 +8,7 @@ import { FIRST_SORT, PER_PAGE, SORTS } from './order.js'
 import { attacksOn, rebuildsOf, recordFile, recordOf } from './records.ts'
 import { releasesBody } from './releases.ts'
 import { replayBody } from './replay.ts'
-import { type Status, codeStatus, latestStatus, tagStatus } from './status.ts'
+import { type Status, codeStatus, latestStatus, summaryOf, tagStatus } from './status.ts'
 
 const out = process.argv[2]
 const root = process.argv[3] ?? join(import.meta.dirname, '..')
@@ -133,12 +133,22 @@ const count = (n: number) => n.toLocaleString('en-US')
 const moved = repos.filter((r) => r.tags.tone === 'bad').length
 const rebuilt = repos.filter((r) => r.regular.length)
 const matching = rebuilt.filter((r) => r.code.label === 'Matches').length
+const summary = summaryOf(repos, notes, day(WATCHING_SINCE))
+const summaryBox = `<section class="summary ${summary.tone}" aria-labelledby="summary">
+<h2 id="summary">${h(summary.title)}</h2>
+<p>${h(summary.text)}</p>
+${summary.reviews.length ? `<details><summary>${count(summary.reviews.length)} smaller ${summary.reviews.length === 1 ? 'thing' : 'things'} to review</summary>
+<p>These usually have a harmless cause, but nobody has confirmed it yet.</p>
+<ul>${summary.reviews.map((r) => `<li><a href="a/${h(encodeURIComponent(r.file))}">${h(r.repo)}</a>: ${h(r.what)}</li>`).join('')}</ul></details>` : ''}
+<p><a href="#words">How to read the list</a></p>
+</section>`
 const index = page('Action Watchdog', `<h1>Do popular GitHub Actions still run the code they were released with?</h1>
 <p class="lead">Attackers have hidden code in actions by quietly moving an old version to new code. We watch ${count(repos.length)} widely used projects for this, aiming for a check every hour, and rebuild ${rebuilt.length} of them from source to see if the result is the same.</p>
+${lateNotice}
+${summaryBox}
 ${repoForm('Check')}
 <p>See whether its workflows run the code that was released, or <a href="check.html#cli/cli">try it with cli/cli</a>.</p>
 ${existsSync(replayFile) ? '<ul class="more"><li><a href="replay.html">See how it handles replays of six real attacks</a></li><li><a href="releases.html">What we learned from rebuilding past releases</a></li></ul>' : ''}
-${lateNotice}
 <dl class="totals">
 <div><dt>Projects with a moved version</dt><dd class="${moved ? 'bad' : ''}">${moved} <small>of ${count(repos.length)}</small></dd></div>
 <div><dt>Match their source exactly</dt><dd>${matching} <small>of ${rebuilt.length} rebuilt</small></dd></div>
@@ -159,9 +169,10 @@ ${rows.map(listRow).join('\n')}
 <nav id="pager" class="pager" aria-label="Pages of the list" hidden><div id="numbers" class="pager"></div><form id="jump" class="pager" novalidate><label for="to">Go to page</label><input id="to" type="number" inputmode="numeric" min="1" required><button class="plain">Go</button></form></nav>
 <p id="empty" hidden>We don’t watch that action. The list covers the ${count(repos.length)} projects we picked, nearly all by how many others use them.</p>
 <section>
-<h2>What the words mean</h2>
+<h2 id="words">What the words mean</h2>
 <dl class="words">
 <dt>Moved</dt><dd>A version like v1.2.3 now points at different code. Versions shouldn’t change after release. Tags like v1 are meant to move, so they aren’t counted.</dd>
+<dt>Short tag to review</dt><dd>A tag like v1 points at code without a full version number. That is often just new work.</dd>
 <dt>Matches</dt><dd>We built the published source and got exactly the released file.</dd>
 <dt>Matches except formatting</dt><dd>Only line endings, line order or embedded package details differ.</dd>
 <dt>Under review</dt><dd>Our build came out different and nobody has looked yet. It isn’t an accusation: different tool versions are the usual cause.</dd>
@@ -199,7 +210,8 @@ ${r.results.length ? `<section><h2>Rebuilds</h2>${r.results.map((x) => {
     const s = codeStatus(x, notes)
     return `<article><h3><span class="mono">${h(x.name === r.repo ? '' : `${x.name.slice(r.repo.length + 1)} `)}${h(x.tag)}</span> ${badge(s)}</h3>
 <p>Commit ${github(r.repo, x.sha)}${x.node ? `, built with Node ${h(x.node)}` : ''}</p>
-${(x.files ?? []).map((f) => `<dl class="hash"><dt>File</dt><dd class="mono">${h(f.file)}</dd><dt>Released</dt><dd class="mono">${h(f.released)}</dd><dt>Our build</dt><dd class="mono">${h(f.rebuilt)}</dd></dl>`).join('')}</article>`
+${s.label === 'Explained' ? `<p>${h(s.detail)}${s.link ? ` <a href="${h(s.link)}">See the change</a>` : ''}</p>
+` : ''}${(x.files ?? []).map((f) => `<dl class="hash"><dt>File</dt><dd class="mono">${h(f.file)}</dd><dt>Released</dt><dd class="mono">${h(f.released)}</dd><dt>Our build</dt><dd class="mono">${h(f.rebuilt)}</dd></dl>`).join('')}</article>`
   }).join('')}</section>` : ''}
 <section><h2>Changes we’ve seen</h2>${seen.length
     ? `<ul class="events">${seen.map((e) => `<li><span class="mono">${h(e.tag)}</span> ${h(e.what)}${e.from && e.to ? ` from ${github(r.repo, e.from)} to ${github(r.repo, e.to)}` : ''}${e.note ? ` (${h(e.note)})` : ''} <span class="quiet">${when(e.time)}</span></li>`).join('')}</ul>`

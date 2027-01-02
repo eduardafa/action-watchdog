@@ -36,6 +36,13 @@ main li { max-width: 65ch; margin-block: .3rem; }
 .totals .time { font-size: 1.1rem; line-height: 2.2; }
 .totals .bad { color: var(--bad); }
 .search label { display: block; font-weight: 600; margin-bottom: .35rem; }
+.summary { margin: 1.5rem 0; padding: .9rem 1.1rem; border: 1px solid var(--line); border-left: 4px solid var(--good); border-radius: 4px; }
+.summary.bad { border-left-color: var(--bad); }
+.summary.good::before, .summary.bad::before { content: none; }
+.summary h2 { margin: 0; color: var(--good); }
+.summary.bad h2 { color: var(--bad); }
+.summary p { margin: .4rem 0; }
+.summary ul { margin: .4rem 0; padding-left: 1.2rem; }
 .tools { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .tools .search { flex: 1 1 16rem; max-width: 28rem; margin-bottom: 0; }
 .search select { width: 100%; }
