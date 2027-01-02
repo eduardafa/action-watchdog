@@ -1,0 +1,8 @@
+{
+ "name": "signpath/github-action-submit-signing-request",
+ "tag": "v2.3",
+ "sha": "c92b958760219087e01f8d67a1669ed57afe2627",
+ "checked": "2027-01-02T01:26:57.651Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}

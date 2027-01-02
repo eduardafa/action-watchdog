@@ -1,0 +1,22 @@
+{
+ "name": "shivammathur/setup-php",
+ "tag": "2.31.1",
+ "sha": "c541c155eee45413f5b09a52248675b1a2575231",
+ "checked": "2027-01-02T01:26:57.455Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "release"
+ ],
+ "attempts": 1,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "fb8725277bc09f7083c6bdaeb06e9b69012e1e07f88969a378861948799723ef",
+   "rebuilt": "fb8725277bc09f7083c6bdaeb06e9b69012e1e07f88969a378861948799723ef"
+  }
+ ]
+}
