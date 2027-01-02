@@ -1,0 +1,22 @@
+{
+ "name": "xt0rted/pull-request-comment-branch",
+ "tag": "v3.0.0",
+ "sha": "e8b8daa837e8ea7331c0003c9c316a64c6d8b0b1",
+ "checked": "2027-01-02T06:26:40.823Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "b094d1e3218693b67777049d3a80e2f4348725ef5b53eee7f5eb4968460a79cc",
+   "rebuilt": "b094d1e3218693b67777049d3a80e2f4348725ef5b53eee7f5eb4968460a79cc"
+  }
+ ]
+}
