@@ -1,0 +1,22 @@
+{
+ "name": "tsickert/discord-webhook",
+ "tag": "v7.0.0",
+ "sha": "b217a69502f52803de774ded2b1ab7c282e99645",
+ "checked": "2027-01-02T04:27:14.850Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "10ae3738fede82a9692e333e84ac93030da2688810d8ce3d935dfcad7daf0494",
+   "rebuilt": "10ae3738fede82a9692e333e84ac93030da2688810d8ce3d935dfcad7daf0494"
+  }
+ ]
+}

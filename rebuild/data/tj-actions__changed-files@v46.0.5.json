@@ -1,0 +1,22 @@
+{
+ "name": "tj-actions/changed-files",
+ "tag": "v46.0.5",
+ "sha": "ed68ef82c095e0d48ec87eccea555d944a631a4c",
+ "checked": "2027-01-02T04:27:15.098Z",
+ "verdict": "exact match",
+ "node": 20,
+ "scripts": [
+  "build",
+  "package"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "047860401b8d4c02d001100f653ac39ba3977df2fa1b4f34be7e2c741255f06b",
+   "rebuilt": "047860401b8d4c02d001100f653ac39ba3977df2fa1b4f34be7e2c741255f06b"
+  }
+ ]
+}

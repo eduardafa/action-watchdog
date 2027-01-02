@@ -1,0 +1,13 @@
+{
+ "name": "trilom/file-changes-action",
+ "tag": "v1.2.4",
+ "sha": "a6ca26c14274c33b15e6499323aac178af06ad4b",
+ "checked": "2027-01-02T04:27:14.897Z",
+ "verdict": "install failed",
+ "node": 12,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
