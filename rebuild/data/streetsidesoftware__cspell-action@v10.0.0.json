@@ -1,0 +1,13 @@
+{
+ "name": "streetsidesoftware/cspell-action",
+ "tag": "v10.0.0",
+ "sha": "8b9cb07fd664a567beafb195df6be8dd0e0aa510",
+ "checked": "2027-01-02T02:29:19.845Z",
+ "verdict": "build failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

@@ -1,0 +1,22 @@
+{
+ "name": "svenstaro/upload-release-action",
+ "tag": "2.11.5",
+ "sha": "29e53e917877a24fad85510ded594ab3c9ca12de",
+ "checked": "2027-01-02T02:29:19.465Z",
+ "verdict": "exact match",
+ "node": 24,
+ "scripts": [
+  "build",
+  "pack"
+ ],
+ "attempts": 2,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "exact match",
+   "released": "37a05e266bcd3c9398f85f8b3be4046396a53f5d35a4e72ef098bb23e960423b",
+   "rebuilt": "37a05e266bcd3c9398f85f8b3be4046396a53f5d35a4e72ef098bb23e960423b"
+  }
+ ]
+}

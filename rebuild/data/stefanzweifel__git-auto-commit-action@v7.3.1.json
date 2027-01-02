@@ -1,0 +1,8 @@
+{
+ "name": "stefanzweifel/git-auto-commit-action",
+ "tag": "v7.3.1",
+ "sha": "ba8f12b1ba51822476f48735ae8e6308bd9f8be6",
+ "checked": "2027-01-02T02:29:19.296Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
