@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T02:01:43.146Z",
+ "checked": "2027-01-02T03:05:48.777Z",
  "unreachable": {
   "brpaz/hadolint-action": "2027-01-01T17:05:44.488Z"
  },
@@ -2364,8 +2364,8 @@
   },
   "JuliaRegistries/TagBot": {
    "tags": {
-    "latest": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
-    "v1": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
+    "latest": "255c54238b9eedb6ff2e9911a9ababd5a3af495d",
+    "v1": "255c54238b9eedb6ff2e9911a9ababd5a3af495d",
     "v1.0": "7a53bf6fa7b42d7ddd166f72feaffde2e44712eb",
     "v1.0.0": "2671cc87c6e8771fbc06d4be4228f8b594439643",
     "v1.0.1": "708686e9e139a833d7f211df7adc53b69c40eef0",
@@ -2478,6 +2478,8 @@
     "v1.26.2": "682b46547e8bf5a1052e35b8ef8b457cb1449339",
     "v1.26.3": "b9a21654f9036c16c93759c70df3ddb3ed6e4286",
     "v1.26.4": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
+    "v1.27": "255c54238b9eedb6ff2e9911a9ababd5a3af495d",
+    "v1.27.0": "255c54238b9eedb6ff2e9911a9ababd5a3af495d",
     "v1.3": "cdce43a16af9cd500f0c59f0c8c70d91de7c3a48",
     "v1.3.0": "3cf8691f104fff9f2e437c50a0cf6093d20ed50a",
     "v1.3.1": "cdce43a16af9cd500f0c59f0c8c70d91de7c3a48",
@@ -17805,6 +17807,7 @@
     "typos-dict-v0.14.5": "2611abd15acb0c2e317fb9e45855aabb8b35a414",
     "typos-dict-v0.14.6": "ac9205aa5fb2a3f132f5f4eeccb0085667fb9f61",
     "typos-dict-v0.14.7": "c895af2f50caba391362694d576844160b31e8e0",
+    "typos-dict-v0.14.8": "d54990fd889907c6ba191fbe393a529b46d8fd92",
     "typos-dict-v0.2.0": "0208dfadba9139592e300bc387e5b2d9fbafe5a4",
     "typos-dict-v0.3.0": "1f4c587692633bd1fae019eb127647268442d67e",
     "typos-dict-v0.4.0": "7c803681c4f9058dd5aee1ea34138725e4e6aff6",
@@ -18259,6 +18262,7 @@
     "v1.52.2": "276087d9a4f06398b3e04825487805e2d7375888",
     "v1.53.0": "530a344fe896d73d3051f14d9985d10463c95fba",
     "v1.54.0": "83ad6785b516791a8063232fa0d4d45a9a58dabb",
+    "v1.54.1": "d54990fd889907c6ba191fbe393a529b46d8fd92",
     "v1.6.0": "3e802f810062f2448f36c2d2c5268ad86f7e70e9",
     "v1.7.0": "7d3e9bb070c23ba714d215e30d7b217453ddeaa9",
     "v1.7.1": "dcc3c0b11eba6e48b04d9e1fcf9c0e225ab2760d",
@@ -30920,7 +30924,7 @@
     "v2.4.0": "84de9c078dd9f52a50182c79c96e63a21ff1756e",
     "v2.4.1": "b8b2c9de6189471c0cdbd459b5b0b49a57844bd4",
     "v3": "6afc2e918934a5df90a14cd09fc122972fa8ff81",
-    "v4": "c445872bc57a912fb752f753abb620fd249f8f09",
+    "v4": "31b66663d01ca4724e68bead922708b2e7bbbb12",
     "v4.1.0": "7f5c380d164c69127c829e65ae84362dad3525e4",
     "v4.10.0": "2f0fe8aa13bd2da8bf4c0c75a8095222b10d448c",
     "v4.11.0": "102e7e7ab074b91eeb313b5c997667eee0e8c4b7",
@@ -31058,7 +31062,9 @@
     "vTestA": "f4529614c4d0fa2e31898ebee7f41c1ce119efbd",
     "vTestB": "8ee6f7dc1a4c429873fe5e65bba79dad9d9b9965"
    },
-   "waiting": {},
+   "waiting": {
+    "v4": "c445872bc57a912fb752f753abb620fd249f8f09"
+   },
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },
@@ -40506,6 +40512,7 @@
     "test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.74.0": "936f79c0ded1fc00a287f956e6a26e188f8e18fd",
     "test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.75.0": "26b6252f6010689cb529440a218bac34719e7b75",
     "test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.76.0": "2cef9f35bba1db9b4c217bab1b84906de02a4cf6",
+    "test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.77.0": "096365791d9b99581dd72028e303ffe043a275d6",
     "test-refs-heads-main": "bc1d14fb679eb79b4b99c1b68ccc0957a872d35c",
     "test-refs-heads-master": "3cadeb97e4fa805dd0b8c04d9722b0d25d3b0c06",
     "test-refs-heads-release-v1.0.1": "58d4baa0eb35bdc3dc8d5a91078db48c9bf96b1d",

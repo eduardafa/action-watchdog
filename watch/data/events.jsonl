@@ -415,3 +415,11 @@
 {"time":"2027-01-02T02:01:43.146Z","repo":"JuliaRegistries/TagBot","tag":"v1.26","what":"moved","kind":"short","level":"info","from":"b9a21654f9036c16c93759c70df3ddb3ed6e4286","to":"9f9af5bd4cfd9394a35f13fa355f644cfba8ed87"}
 {"time":"2027-01-02T02:01:43.146Z","repo":"JuliaRegistries/TagBot","tag":"v1.26.4","what":"new","kind":"version","level":"info","to":"9f9af5bd4cfd9394a35f13fa355f644cfba8ed87"}
 {"time":"2027-01-02T02:01:43.146Z","repo":"ultralytics/actions","tag":"v0.5.66","what":"new","kind":"version","level":"info","to":"0da59cd3fdb073b9e52df3aa735a0da9052680bf"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"JuliaRegistries/TagBot","tag":"latest","what":"moved","kind":"named","level":"info","from":"9f9af5bd4cfd9394a35f13fa355f644cfba8ed87","to":"255c54238b9eedb6ff2e9911a9ababd5a3af495d"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"JuliaRegistries/TagBot","tag":"v1","what":"moved","kind":"short","level":"info","from":"9f9af5bd4cfd9394a35f13fa355f644cfba8ed87","to":"255c54238b9eedb6ff2e9911a9ababd5a3af495d"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"JuliaRegistries/TagBot","tag":"v1.27","what":"new","kind":"short","level":"info","to":"255c54238b9eedb6ff2e9911a9ababd5a3af495d"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"JuliaRegistries/TagBot","tag":"v1.27.0","what":"new","kind":"version","level":"info","to":"255c54238b9eedb6ff2e9911a9ababd5a3af495d"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"crate-ci/typos","tag":"typos-dict-v0.14.8","what":"new","kind":"version","level":"info","to":"d54990fd889907c6ba191fbe393a529b46d8fd92"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"crate-ci/typos","tag":"v1.54.1","what":"new","kind":"version","level":"info","to":"d54990fd889907c6ba191fbe393a529b46d8fd92"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"mikefarah/yq","tag":"v4","what":"moved","kind":"short","level":"info","from":"c445872bc57a912fb752f753abb620fd249f8f09","to":"31b66663d01ca4724e68bead922708b2e7bbbb12"}
+{"time":"2027-01-02T03:05:48.777Z","repo":"richardsimko/update-tag","tag":"test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.77.0","what":"new","kind":"version","level":"info","to":"096365791d9b99581dd72028e303ffe043a275d6"}
