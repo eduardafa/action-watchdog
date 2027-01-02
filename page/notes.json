@@ -34,5 +34,9 @@
   },
   "peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1": {
     "text": "One statement is laid out on one line instead of three."
+  },
+  "tj-actions/changed-files@9426d40962ed5378910ee2e21d5f8c6fcbf2dd96": {
+    "text": "The project updated its list of libraries without rebuilding the compiled file. The released file is the one built in January 2026 with the older libraries. The project’s own code is the same in both.",
+    "link": "https://github.com/tj-actions/changed-files/commit/8c4da285a3cb8b621b4a5cc251d6282b4b0a67a5"
   }
 }

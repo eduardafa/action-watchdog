@@ -40,3 +40,23 @@ export function tagStatus(events: Event[]): Status {
   if (events.some((e) => e.level === 'review')) return { label: 'Short tag to review', detail: 'A tag like v1 points at code that isn’t any released version.', tone: 'look' }
   return { label: 'No versions moved', detail: 'Every version still points at the code it did when we first saw it.', tone: 'good' }
 }
+
+export type Project = { repo: string; file: string; events: Event[]; results: Result[] }
+export type Review = { repo: string; file: string; what: string }
+export type Summary = { tone: Tone; title: string; text: string; reviews: Review[] }
+
+export function summaryOf(projects: Project[], notes: any, since: string): Summary {
+  const count = (n: number, one: string, many: string) => `${n.toLocaleString('en-US')} ${n === 1 ? one : many}`
+  const moved = projects.filter((p) => tagStatus(p.events).tone === 'bad').length
+  const reviews = projects.flatMap(({ repo, file, events, results }) => {
+    const tags = tagStatus(events)
+    const differing = results.filter((r) => codeStatus(r, notes).label === 'Under review').map((r) => `${r.name === repo ? '' : `${r.name.slice(repo.length + 1)} `}${r.tag}`)
+    return [
+      ...(tags.tone === 'look' ? [tags.label === 'Short tag to review' ? 'a short tag points at code without a version number' : tags.label] : []),
+      ...(differing.length ? [`our build of ${differing.join(', ')} came out different`] : []),
+    ].map((what) => ({ repo, file, what }))
+  })
+  return moved
+    ? { tone: 'bad', title: `${count(moved, 'project has', 'projects have')} a moved version`, text: 'A released version now points at different code. That can be an innocent correction, but look before you use it. These projects come first in the list.', reviews }
+    : { tone: 'good', title: 'No attacks found', text: `None of the ${count(projects.length, 'project', 'projects')} we watch has moved a released version since ${since}.`, reviews }
+}
