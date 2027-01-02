@@ -423,3 +423,6 @@
 {"time":"2027-01-02T03:05:48.777Z","repo":"crate-ci/typos","tag":"v1.54.1","what":"new","kind":"version","level":"info","to":"d54990fd889907c6ba191fbe393a529b46d8fd92"}
 {"time":"2027-01-02T03:05:48.777Z","repo":"mikefarah/yq","tag":"v4","what":"moved","kind":"short","level":"info","from":"c445872bc57a912fb752f753abb620fd249f8f09","to":"31b66663d01ca4724e68bead922708b2e7bbbb12"}
 {"time":"2027-01-02T03:05:48.777Z","repo":"richardsimko/update-tag","tag":"test-refs-heads-dependabot-npm_and_yarn-typescript-eslint-parser-8.77.0","what":"new","kind":"version","level":"info","to":"096365791d9b99581dd72028e303ffe043a275d6"}
+{"time":"2027-01-02T04:05:49.138Z","repo":"mikefarah/yq","tag":"v4","what":"moved","kind":"short","level":"review","from":"c445872bc57a912fb752f753abb620fd249f8f09","to":"31b66663d01ca4724e68bead922708b2e7bbbb12","note":"not on any version"}
+{"time":"2027-01-02T04:05:49.138Z","repo":"jdx/mise-action","tag":"v5","what":"moved","kind":"short","level":"info","from":"186c1e6956aee58542de6e7351b962c1cfdb5f59","to":"bc30249b41c81d3b2b854c6d75811b645312ae9f"}
+{"time":"2027-01-02T04:05:49.138Z","repo":"jdx/mise-action","tag":"v5.9.1","what":"new","kind":"version","level":"info","to":"bc30249b41c81d3b2b854c6d75811b645312ae9f"}

@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T03:05:48.777Z",
+ "checked": "2027-01-02T04:05:49.138Z",
  "unreachable": {
   "brpaz/hadolint-action": "2027-01-01T17:05:44.488Z"
  },
@@ -27787,7 +27787,7 @@
     "v4.2.4": "7e36c90d9ab29c415a2384db3006f3ec8a8cc654",
     "v4.2.5": "3c2e0cf82a5b2e5249f0d3635a4d83d0ae861518",
     "v4.3.0": "c2a87611a18de5b3828c5652fe268e992400cb5c",
-    "v5": "186c1e6956aee58542de6e7351b962c1cfdb5f59",
+    "v5": "bc30249b41c81d3b2b854c6d75811b645312ae9f",
     "v5.0.0": "9149ea85001c7435d5a66bb127d6a1b6227cb0a5",
     "v5.0.1": "7a4e45a543138629540c9a1616d08632b893e492",
     "v5.1.0": "94c60b39bc2d90ab2f9bab27f38d3cc4812c1834",
@@ -27813,7 +27813,8 @@
     "v5.7.0": "c722c743dbd892aaee8cd40b27c07c71f159aa28",
     "v5.7.1": "a5ec3d509d64a7ab52a24d42140b1d69468bb72d",
     "v5.8.0": "52c224d3fd1306f28093070a2459b5ad26d3fcf7",
-    "v5.9.0": "186c1e6956aee58542de6e7351b962c1cfdb5f59"
+    "v5.9.0": "186c1e6956aee58542de6e7351b962c1cfdb5f59",
+    "v5.9.1": "bc30249b41c81d3b2b854c6d75811b645312ae9f"
    },
    "waiting": {},
    "deleted": {},
@@ -31062,9 +31063,7 @@
     "vTestA": "f4529614c4d0fa2e31898ebee7f41c1ce119efbd",
     "vTestB": "8ee6f7dc1a4c429873fe5e65bba79dad9d9b9965"
    },
-   "waiting": {
-    "v4": "c445872bc57a912fb752f753abb620fd249f8f09"
-   },
+   "waiting": {},
    "deleted": {},
    "since": "2026-12-30T06:13:58.114Z"
   },
