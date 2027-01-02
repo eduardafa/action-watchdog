@@ -1,0 +1,13 @@
+{
+ "name": "webiny/action-conventional-commits",
+ "tag": "v1.4.2",
+ "sha": "7f91b1595ca1951cdb671ddc9f07a49081ec5b69",
+ "checked": "2027-01-02T05:29:30.493Z",
+ "verdict": "install failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

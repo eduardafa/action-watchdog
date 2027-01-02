@@ -1,0 +1,27 @@
+{
+ "name": "webfactory/ssh-agent",
+ "tag": "v0.10.0",
+ "sha": "e83874834305fe9a4a2997156cb26c5de65a8555",
+ "checked": "2027-01-02T05:29:30.293Z",
+ "verdict": "different",
+ "node": 16,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0,
+ "files": [
+  {
+   "file": "dist/index.js",
+   "kind": "different",
+   "released": "e497c11610ee2cc0b807e0148e797ff1ab7f660ae54aad101c9210d4fcc6280d",
+   "rebuilt": "9874f9bd86795d913ee02545c128e3bb5800148a422edee9948f301fcf2f3198"
+  },
+  {
+   "file": "dist/cleanup.js",
+   "kind": "different",
+   "released": "a9c8e4784a28abd437b424e92c234188bcc89bfaa360ff40e69319edb936867f",
+   "rebuilt": "144fac114e6a7f6afe0bc5e140bf251d2f78df345d86cefdfb8ce628881b3738"
+  }
+ ]
+}

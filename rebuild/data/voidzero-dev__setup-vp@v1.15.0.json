@@ -1,0 +1,13 @@
+{
+ "name": "voidzero-dev/setup-vp",
+ "tag": "v1.15.0",
+ "sha": "250f29ce396baf5e8f24498e17c0dfdebabc26eb",
+ "checked": "2027-01-02T05:29:30.438Z",
+ "verdict": "build failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
