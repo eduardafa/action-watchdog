@@ -1,0 +1,13 @@
+{
+ "name": "SonarSource/sonarqube-scan-action",
+ "tag": "v9.0.0",
+ "sha": "df8fcbf68e4d0aa897a60b23717c13dec6bfe079",
+ "checked": "2027-01-02T02:11:59.435Z",
+ "verdict": "install failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}

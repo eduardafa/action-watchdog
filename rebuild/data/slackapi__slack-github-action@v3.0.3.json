@@ -1,0 +1,8 @@
+{
+ "name": "slackapi/slack-github-action",
+ "tag": "v3.0.3",
+ "sha": "45a88b9581bfab2566dc881e2cd66d334e621e2c",
+ "checked": "2027-01-02T02:11:59.468Z",
+ "verdict": "not checked",
+ "reason": "no build command"
+}
