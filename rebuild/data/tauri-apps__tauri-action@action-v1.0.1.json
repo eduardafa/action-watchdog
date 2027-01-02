@@ -1,0 +1,13 @@
+{
+ "name": "tauri-apps/tauri-action",
+ "tag": "action-v1.0.1",
+ "sha": "2bdb93444bec41549fade7826d20ae1631b599eb",
+ "checked": "2027-01-02T03:27:18.627Z",
+ "verdict": "install failed",
+ "node": 24,
+ "scripts": [
+  "build"
+ ],
+ "attempts": 3,
+ "leftUntouched": 0
+}
