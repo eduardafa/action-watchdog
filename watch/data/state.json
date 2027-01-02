@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T00:05:43.553Z",
+ "checked": "2027-01-02T02:01:43.146Z",
  "unreachable": {
   "brpaz/hadolint-action": "2027-01-01T17:05:44.488Z"
  },
@@ -2364,8 +2364,8 @@
   },
   "JuliaRegistries/TagBot": {
    "tags": {
-    "latest": "b9a21654f9036c16c93759c70df3ddb3ed6e4286",
-    "v1": "b9a21654f9036c16c93759c70df3ddb3ed6e4286",
+    "latest": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
+    "v1": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
     "v1.0": "7a53bf6fa7b42d7ddd166f72feaffde2e44712eb",
     "v1.0.0": "2671cc87c6e8771fbc06d4be4228f8b594439643",
     "v1.0.1": "708686e9e139a833d7f211df7adc53b69c40eef0",
@@ -2472,11 +2472,12 @@
     "v1.25.7": "6b7c22e7bc2b8f4d1c56b7199a63421cf2667ed1",
     "v1.25.8": "304fc93e4623081443fee5b6317ac73b37923574",
     "v1.25.9": "e4c81aa138ef4179bddea165bb4a9680c223aca4",
-    "v1.26": "b9a21654f9036c16c93759c70df3ddb3ed6e4286",
+    "v1.26": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
     "v1.26.0": "40702a3965563953ad1ee7cf0fd5705a9f1c9811",
     "v1.26.1": "a761b867f05e7e410011ab16b244f2fffec16c85",
     "v1.26.2": "682b46547e8bf5a1052e35b8ef8b457cb1449339",
     "v1.26.3": "b9a21654f9036c16c93759c70df3ddb3ed6e4286",
+    "v1.26.4": "9f9af5bd4cfd9394a35f13fa355f644cfba8ed87",
     "v1.3": "cdce43a16af9cd500f0c59f0c8c70d91de7c3a48",
     "v1.3.0": "3cf8691f104fff9f2e437c50a0cf6093d20ed50a",
     "v1.3.1": "cdce43a16af9cd500f0c59f0c8c70d91de7c3a48",
@@ -50626,6 +50627,7 @@
     "v0.5.62": "ec843dd76fade309a1ce64a88ad82a83cc950f54",
     "v0.5.63": "889dff4635ba1ee3832d29c54b9de9cb5a5ee995",
     "v0.5.65": "3c4828a70d2c7e7a90469cb1b635ae9529190671",
+    "v0.5.66": "0da59cd3fdb073b9e52df3aa735a0da9052680bf",
     "v0.5.7": "725f421d6d9df834fe4bfa6d7455b35ee08ed718",
     "v0.5.8": "9881d74c3492fcba25d772177a47221c6873e210",
     "v0.5.9": "4fc498bafc2ab8c571abdc65f2c3e3212a973aa8"
