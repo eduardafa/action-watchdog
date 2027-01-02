@@ -426,3 +426,5 @@
 {"time":"2027-01-02T04:05:49.138Z","repo":"mikefarah/yq","tag":"v4","what":"moved","kind":"short","level":"review","from":"c445872bc57a912fb752f753abb620fd249f8f09","to":"31b66663d01ca4724e68bead922708b2e7bbbb12","note":"not on any version"}
 {"time":"2027-01-02T04:05:49.138Z","repo":"jdx/mise-action","tag":"v5","what":"moved","kind":"short","level":"info","from":"186c1e6956aee58542de6e7351b962c1cfdb5f59","to":"bc30249b41c81d3b2b854c6d75811b645312ae9f"}
 {"time":"2027-01-02T04:05:49.138Z","repo":"jdx/mise-action","tag":"v5.9.1","what":"new","kind":"version","level":"info","to":"bc30249b41c81d3b2b854c6d75811b645312ae9f"}
+{"time":"2027-01-02T09:05:53.579Z","repo":"peter-evans/create-pull-request","tag":"v8","what":"moved","kind":"short","level":"info","from":"9f65713476493cc4f5e5936bffc153e912e103d6","to":"ed93a59139395e0bda6bede05b747788823fdab4"}
+{"time":"2027-01-02T09:05:53.579Z","repo":"peter-evans/create-pull-request","tag":"v8.1.7","what":"new","kind":"version","level":"info","to":"ed93a59139395e0bda6bede05b747788823fdab4"}
